@@ -1,0 +1,5001 @@
+product_id,nombre_producto,categoria,precio
+1,Libro Infantil,Libros,286.13
+2,Libro de Historia,Electrónica,469.69
+3,Gorra,Libros,245.09
+4,Guantes de Boxeo,Deportes,787.59
+5,Biografía,Electrónica,642.79
+6,Pantalón Vaquero,Libros,307.07
+7,Mancuernas,Hogar,604.08
+8,Poesía,Deportes,614.25
+9,Thriller,Hogar,538.57
+10,Botas de Senderismo,Electrónica,658.87
+11,Bufanda,Libros,628.98
+12,Novela de Ficción,Ropa,229.64
+13,Calcetines,Ropa,578.61
+14,Ciencia Ficción,Ropa,311.22
+15,Cámara Digital,Libros,906.12
+16,Sofá,Libros,767.77
+17,Tablet,Electrónica,234.99
+18,Biografía,Hogar,89.72
+19,Misterio,Electrónica,505.29
+20,Vestido,Libros,978.66
+21,Smartphone,Ropa,171.19
+22,Raqueta de Tenis,Libros,537.21
+23,Ciencia Ficción,Hogar,854.18
+24,Consola de Videojuegos,Ropa,718.86
+25,Novela de Ficción,Deportes,375.21
+26,Silla,Libros,368.17
+27,Zapatillas Deportivas,Electrónica,971.09
+28,Zapatillas Deportivas,Ropa,327.05
+29,Chaqueta,Deportes,863.57
+30,Raqueta de Tenis,Deportes,984.12
+31,Libro Infantil,Hogar,981.21
+32,Consola de Videojuegos,Hogar,696.03
+33,Raqueta de Tenis,Ropa,95.84
+34,Mesa de Comedor,Ropa,421.67
+35,Espejo,Ropa,588.64
+36,Zapatillas Deportivas,Deportes,805.27
+37,Libro Infantil,Electrónica,867.81
+38,Libro Infantil,Libros,786.71
+39,Traje de Baño,Electrónica,375.57
+40,Consola de Videojuegos,Ropa,947.23
+41,Smartphone,Electrónica,602.11
+42,Traje de Baño,Hogar,375.67
+43,Pantalón Vaquero,Ropa,830.48
+44,Mancuernas,Ropa,680.49
+45,Chaqueta,Ropa,660.46
+46,Cuerda de Saltar,Hogar,956.86
+47,Disco Duro Externo,Libros,232.69
+48,Auriculares Bluetooth,Hogar,185.61
+49,Guantes de Boxeo,Ropa,398.94
+50,Smartwatch,Deportes,920.17
+51,Romance,Deportes,189.36
+52,Armario,Ropa,357.56
+53,Biografía,Electrónica,381.02
+54,Gorra,Libros,588.98
+55,Pantalón Vaquero,Libros,906.68
+56,Gorra,Electrónica,830.49
+57,Libro de Historia,Hogar,447.01
+58,Vestido,Deportes,215.47
+59,Cuerda de Saltar,Hogar,496.1
+60,Mesa de Comedor,Electrónica,450.69
+61,Disco Duro Externo,Hogar,63.06
+62,Armario,Electrónica,239.64
+63,Auriculares Bluetooth,Deportes,879.67
+64,Thriller,Electrónica,926.94
+65,Jersey,Libros,477.27
+66,Libro Infantil,Libros,569.19
+67,Bufanda,Libros,671.35
+68,Vestido,Hogar,193.66
+69,Alfombra,Ropa,758.08
+70,Smartwatch,Deportes,136.85
+71,Alfombra,Ropa,162.58
+72,Tablet,Libros,527.66
+73,Vestido,Libros,474.74
+74,Espejo,Electrónica,481.66
+75,Smartphone,Electrónica,850.47
+76,Gorra,Ropa,360.37
+77,Zapatillas Deportivas,Ropa,359.39
+78,Disco Duro Externo,Libros,136.1
+79,Cortinas,Hogar,504.83
+80,Espejo,Hogar,713.68
+81,Raqueta de Tenis,Deportes,381.4
+82,Novela de Ficción,Libros,754.03
+83,Jersey,Electrónica,156.36
+84,Romance,Hogar,611.9
+85,Traje de Baño,Deportes,544.77
+86,Altavoz Inteligente,Hogar,340.01
+87,Disco Duro Externo,Libros,591.3
+88,Poesía,Electrónica,485.64
+89,Bicicleta de Montaña,Hogar,211.18
+90,Novela de Ficción,Libros,312.29
+91,Gorra,Deportes,117.84
+92,Laptop,Libros,609.84
+93,Lámpara,Electrónica,421.75
+94,Esterilla de Yoga,Deportes,728.6
+95,Misterio,Electrónica,540.24
+96,Esterilla de Yoga,Electrónica,490.74
+97,Toalla de Microfibra,Electrónica,805.92
+98,Libro Infantil,Ropa,424.47
+99,Smartwatch,Deportes,466.38
+100,Libro de Cocina,Electrónica,644.89
+101,Calcetines,Libros,918.57
+102,Gorra,Ropa,419.58
+103,Vestido,Hogar,197.02
+104,Cama,Hogar,208.85
+105,Sofá,Deportes,804.83
+106,Libro Infantil,Hogar,247.55
+107,Cama,Hogar,615.89
+108,Armario,Electrónica,902.07
+109,Bicicleta de Montaña,Hogar,427.8
+110,Silla,Hogar,644.07
+111,Bicicleta de Montaña,Deportes,823.32
+112,Thriller,Deportes,778.87
+113,Balón de Fútbol,Deportes,746.74
+114,Camiseta,Hogar,463.9
+115,Thriller,Deportes,717.7
+116,Alfombra,Libros,839.59
+117,Traje de Baño,Hogar,306.22
+118,Cámara Digital,Libros,115.57
+119,Thriller,Deportes,563.35
+120,Silla,Ropa,867.87
+121,Cortinas,Hogar,59.41
+122,Pelota de Baloncesto,Ropa,270.6
+123,Gorra,Hogar,347.95
+124,Laptop,Deportes,373.49
+125,Novela de Ficción,Hogar,596.95
+126,Auriculares Bluetooth,Libros,114.94
+127,Alfombra,Electrónica,155.03
+128,Laptop,Ropa,772.74
+129,Romance,Libros,269.21
+130,Camiseta,Deportes,41.95
+131,Televisor LED,Libros,998.64
+132,Tablet,Deportes,535.96
+133,Armario,Deportes,645.56
+134,Pelota de Baloncesto,Ropa,941.1
+135,Sofá,Libros,495.26
+136,Guantes de Boxeo,Ropa,315.24
+137,Biografía,Deportes,96.62
+138,Libro Infantil,Hogar,146.01
+139,Televisor LED,Hogar,408.68
+140,Cama,Hogar,304.21
+141,Traje de Baño,Electrónica,280.23
+142,Auriculares Bluetooth,Hogar,794.61
+143,Alfombra,Electrónica,396.26
+144,Tablet,Ropa,814.38
+145,Calcetines,Hogar,519.73
+146,Thriller,Ropa,261.34
+147,Sofá,Hogar,632.09
+148,Alfombra,Deportes,234.97
+149,Misterio,Electrónica,278.1
+150,Chaqueta,Hogar,384.62
+151,Bicicleta de Montaña,Hogar,229.33
+152,Poesía,Ropa,523.22
+153,Smartphone,Libros,823.47
+154,Sofá,Hogar,440.53
+155,Disco Duro Externo,Electrónica,264.88
+156,Libro Infantil,Deportes,393.55
+157,Zapatillas Deportivas,Ropa,588.87
+158,Smartphone,Deportes,173.03
+159,Gorra,Electrónica,370.36
+160,Bufanda,Libros,228.16
+161,Consola de Videojuegos,Hogar,671.43
+162,Libro Infantil,Hogar,608.5
+163,Bufanda,Deportes,778.67
+164,Thriller,Deportes,398.56
+165,Libro Infantil,Libros,902.88
+166,Libro de Historia,Libros,531.44
+167,Jersey,Libros,762.49
+168,Gorra,Libros,727.45
+169,Esterilla de Yoga,Hogar,794.3
+170,Toalla de Microfibra,Deportes,415.85
+171,Lámpara,Electrónica,167.57
+172,Romance,Deportes,986.36
+173,Tablet,Hogar,904.44
+174,Gorra,Hogar,574.18
+175,Botas de Senderismo,Libros,674.28
+176,Raqueta de Tenis,Libros,487.31
+177,Alfombra,Hogar,41.77
+178,Lámpara,Libros,764.04
+179,Tablet,Electrónica,157.49
+180,Ciencia Ficción,Deportes,871.64
+181,Libro de Cocina,Libros,212.12
+182,Chaqueta,Libros,356.7
+183,Bufanda,Hogar,920.45
+184,Thriller,Ropa,922.25
+185,Botas de Senderismo,Deportes,947.46
+186,Pelota de Baloncesto,Ropa,377.29
+187,Calcetines,Libros,223.59
+188,Biografía,Ropa,341.86
+189,Vestido,Deportes,484.81
+190,Espejo,Electrónica,484.45
+191,Smartwatch,Hogar,217.27
+192,Bufanda,Libros,241.44
+193,Toalla de Microfibra,Libros,636.58
+194,Bufanda,Ropa,607.15
+195,Guantes de Boxeo,Hogar,359.5
+196,Armario,Ropa,45.41
+197,Raqueta de Tenis,Electrónica,94.74
+198,Toalla de Microfibra,Libros,117.16
+199,Cortinas,Hogar,570.92
+200,Calcetines,Hogar,158.08
+201,Cuerda de Saltar,Libros,24.0
+202,Camiseta,Hogar,919.9
+203,Thriller,Deportes,307.47
+204,Cuerda de Saltar,Ropa,429.05
+205,Bufanda,Libros,881.98
+206,Pantalón Vaquero,Libros,892.01
+207,Toalla de Microfibra,Deportes,461.87
+208,Cama,Electrónica,144.38
+209,Pantalón Vaquero,Hogar,105.5
+210,Cortinas,Deportes,757.77
+211,Lámpara,Ropa,552.23
+212,Silla,Hogar,658.17
+213,Sofá,Hogar,630.78
+214,Vajilla,Ropa,105.69
+215,Guantes de Boxeo,Deportes,564.9
+216,Poesía,Electrónica,308.44
+217,Bicicleta de Montaña,Hogar,100.39
+218,Botas de Senderismo,Hogar,885.46
+219,Disco Duro Externo,Deportes,463.93
+220,Camiseta,Libros,525.6
+221,Auriculares Bluetooth,Libros,930.62
+222,Biografía,Electrónica,164.4
+223,Espejo,Electrónica,874.71
+224,Espejo,Deportes,936.48
+225,Romance,Ropa,531.23
+226,Ciencia Ficción,Libros,602.71
+227,Guantes de Boxeo,Ropa,567.68
+228,Traje de Baño,Deportes,520.06
+229,Mesa de Comedor,Hogar,898.97
+230,Consola de Videojuegos,Libros,515.85
+231,Guantes de Boxeo,Electrónica,577.71
+232,Novela de Ficción,Hogar,117.92
+233,Novela de Ficción,Ropa,250.78
+234,Thriller,Ropa,83.38
+235,Pelota de Baloncesto,Libros,674.64
+236,Cama,Deportes,347.43
+237,Auriculares Bluetooth,Hogar,74.86
+238,Mancuernas,Electrónica,740.74
+239,Tablet,Electrónica,136.16
+240,Chaqueta,Hogar,673.3
+241,Bufanda,Hogar,90.06
+242,Biografía,Deportes,126.7
+243,Esterilla de Yoga,Electrónica,131.18
+244,Cámara Digital,Deportes,618.56
+245,Vajilla,Ropa,403.54
+246,Smartwatch,Hogar,721.0
+247,Cortinas,Ropa,142.97
+248,Auriculares Bluetooth,Libros,397.32
+249,Ciencia Ficción,Deportes,990.58
+250,Silla,Electrónica,627.63
+251,Jersey,Libros,268.64
+252,Libro de Cocina,Deportes,842.81
+253,Consola de Videojuegos,Electrónica,149.33
+254,Poesía,Hogar,119.67
+255,Sofá,Electrónica,77.06
+256,Raqueta de Tenis,Libros,470.98
+257,Cámara Digital,Deportes,493.4
+258,Misterio,Hogar,961.47
+259,Altavoz Inteligente,Ropa,291.9
+260,Jersey,Ropa,39.09
+261,Guantes de Boxeo,Electrónica,693.7
+262,Thriller,Ropa,798.58
+263,Libro Infantil,Libros,875.13
+264,Laptop,Ropa,353.09
+265,Ciencia Ficción,Electrónica,753.25
+266,Libro de Historia,Libros,769.65
+267,Bufanda,Hogar,68.11
+268,Vajilla,Libros,656.27
+269,Bufanda,Ropa,494.65
+270,Poesía,Ropa,513.61
+271,Jersey,Electrónica,911.03
+272,Consola de Videojuegos,Ropa,422.57
+273,Alfombra,Libros,434.64
+274,Cortinas,Libros,200.16
+275,Alfombra,Ropa,561.25
+276,Calcetines,Electrónica,179.53
+277,Espejo,Libros,568.03
+278,Camiseta,Electrónica,25.51
+279,Jersey,Ropa,159.0
+280,Cuerda de Saltar,Deportes,197.13
+281,Disco Duro Externo,Deportes,969.48
+282,Vajilla,Electrónica,696.68
+283,Bicicleta de Montaña,Ropa,533.33
+284,Laptop,Hogar,617.78
+285,Toalla de Microfibra,Libros,990.09
+286,Pelota de Baloncesto,Electrónica,951.56
+287,Pantalón Vaquero,Ropa,395.15
+288,Cámara Digital,Ropa,835.66
+289,Vajilla,Electrónica,252.32
+290,Thriller,Libros,907.61
+291,Calcetines,Electrónica,354.19
+292,Camiseta,Electrónica,155.75
+293,Altavoz Inteligente,Hogar,655.47
+294,Silla,Libros,804.38
+295,Smartphone,Hogar,278.15
+296,Mesa de Comedor,Electrónica,62.97
+297,Misterio,Hogar,965.56
+298,Raqueta de Tenis,Libros,972.92
+299,Cuerda de Saltar,Deportes,624.26
+300,Armario,Hogar,126.28
+301,Camiseta,Deportes,563.04
+302,Poesía,Electrónica,493.1
+303,Sofá,Deportes,249.68
+304,Toalla de Microfibra,Ropa,217.17
+305,Vestido,Electrónica,59.65
+306,Thriller,Ropa,449.98
+307,Alfombra,Libros,819.82
+308,Traje de Baño,Electrónica,166.74
+309,Jersey,Libros,434.02
+310,Mancuernas,Hogar,234.49
+311,Libro de Historia,Libros,464.3
+312,Altavoz Inteligente,Deportes,771.48
+313,Novela de Ficción,Libros,850.01
+314,Lámpara,Electrónica,867.05
+315,Smartwatch,Hogar,838.25
+316,Bicicleta de Montaña,Electrónica,763.2
+317,Traje de Baño,Electrónica,352.06
+318,Botas de Senderismo,Deportes,681.99
+319,Silla,Ropa,511.21
+320,Ciencia Ficción,Deportes,707.04
+321,Altavoz Inteligente,Hogar,94.53
+322,Laptop,Libros,788.83
+323,Guantes de Boxeo,Libros,791.58
+324,Esterilla de Yoga,Electrónica,590.57
+325,Cámara Digital,Libros,843.02
+326,Vajilla,Ropa,783.61
+327,Disco Duro Externo,Ropa,136.55
+328,Bicicleta de Montaña,Hogar,249.64
+329,Esterilla de Yoga,Deportes,711.26
+330,Chaqueta,Deportes,724.15
+331,Cuerda de Saltar,Libros,829.07
+332,Camiseta,Electrónica,532.15
+333,Thriller,Electrónica,850.56
+334,Consola de Videojuegos,Libros,309.26
+335,Mesa de Comedor,Deportes,622.21
+336,Sofá,Deportes,337.31
+337,Tablet,Ropa,269.45
+338,Laptop,Deportes,893.81
+339,Alfombra,Electrónica,945.2
+340,Televisor LED,Libros,297.15
+341,Televisor LED,Ropa,988.75
+342,Misterio,Ropa,35.7
+343,Biografía,Ropa,503.62
+344,Alfombra,Libros,425.41
+345,Biografía,Electrónica,895.05
+346,Raqueta de Tenis,Ropa,701.1
+347,Traje de Baño,Libros,88.8
+348,Vestido,Libros,564.62
+349,Altavoz Inteligente,Libros,983.46
+350,Disco Duro Externo,Hogar,80.23
+351,Bufanda,Hogar,917.58
+352,Armario,Libros,739.56
+353,Altavoz Inteligente,Deportes,80.64
+354,Raqueta de Tenis,Ropa,832.4
+355,Silla,Electrónica,73.2
+356,Cámara Digital,Libros,240.29
+357,Lámpara,Hogar,142.86
+358,Guantes de Boxeo,Libros,100.59
+359,Vestido,Ropa,652.58
+360,Smartphone,Deportes,432.34
+361,Camiseta,Libros,376.87
+362,Smartwatch,Deportes,601.63
+363,Zapatillas Deportivas,Deportes,880.55
+364,Armario,Libros,321.71
+365,Altavoz Inteligente,Deportes,936.27
+366,Cuerda de Saltar,Libros,639.83
+367,Novela de Ficción,Electrónica,890.44
+368,Silla,Libros,818.99
+369,Balón de Fútbol,Ropa,259.25
+370,Raqueta de Tenis,Ropa,187.19
+371,Libro de Historia,Electrónica,21.46
+372,Libro de Historia,Libros,967.64
+373,Silla,Deportes,717.41
+374,Misterio,Electrónica,858.48
+375,Chaqueta,Libros,603.71
+376,Pantalón Vaquero,Electrónica,739.28
+377,Poesía,Ropa,503.17
+378,Esterilla de Yoga,Hogar,199.34
+379,Cámara Digital,Deportes,464.71
+380,Smartphone,Deportes,862.87
+381,Armario,Libros,639.5
+382,Pantalón Vaquero,Electrónica,13.95
+383,Romance,Libros,635.7
+384,Novela de Ficción,Libros,413.02
+385,Toalla de Microfibra,Ropa,886.9
+386,Traje de Baño,Ropa,586.85
+387,Jersey,Electrónica,585.06
+388,Zapatillas Deportivas,Electrónica,48.32
+389,Misterio,Electrónica,458.05
+390,Gorra,Deportes,744.77
+391,Armario,Libros,36.46
+392,Televisor LED,Electrónica,969.8
+393,Bicicleta de Montaña,Ropa,815.28
+394,Laptop,Deportes,53.93
+395,Raqueta de Tenis,Ropa,770.72
+396,Mesa de Comedor,Hogar,129.01
+397,Camiseta,Ropa,267.64
+398,Gorra,Ropa,925.96
+399,Libro de Historia,Hogar,560.76
+400,Vestido,Hogar,191.53
+401,Cortinas,Electrónica,577.76
+402,Toalla de Microfibra,Libros,904.38
+403,Consola de Videojuegos,Ropa,178.22
+404,Botas de Senderismo,Hogar,532.49
+405,Mesa de Comedor,Electrónica,990.7
+406,Toalla de Microfibra,Electrónica,232.06
+407,Cortinas,Deportes,731.87
+408,Balón de Fútbol,Hogar,400.79
+409,Calcetines,Ropa,257.29
+410,Smartphone,Hogar,671.3
+411,Cuerda de Saltar,Deportes,671.71
+412,Biografía,Electrónica,20.93
+413,Toalla de Microfibra,Deportes,946.01
+414,Romance,Hogar,637.68
+415,Bufanda,Electrónica,557.61
+416,Camiseta,Electrónica,927.09
+417,Tablet,Deportes,410.28
+418,Libro de Cocina,Ropa,481.74
+419,Altavoz Inteligente,Ropa,951.9
+420,Televisor LED,Libros,924.53
+421,Espejo,Ropa,965.19
+422,Tablet,Libros,378.92
+423,Consola de Videojuegos,Ropa,23.93
+424,Cuerda de Saltar,Electrónica,443.34
+425,Cortinas,Deportes,661.07
+426,Lámpara,Electrónica,881.13
+427,Lámpara,Deportes,299.16
+428,Mesa de Comedor,Hogar,874.61
+429,Pelota de Baloncesto,Electrónica,471.54
+430,Armario,Hogar,14.77
+431,Laptop,Ropa,681.11
+432,Espejo,Deportes,939.74
+433,Mancuernas,Hogar,340.78
+434,Cama,Electrónica,621.55
+435,Bufanda,Libros,42.43
+436,Vajilla,Libros,545.58
+437,Vestido,Ropa,34.1
+438,Laptop,Ropa,695.61
+439,Laptop,Ropa,947.97
+440,Pelota de Baloncesto,Electrónica,156.01
+441,Mancuernas,Deportes,414.27
+442,Smartphone,Ropa,223.88
+443,Toalla de Microfibra,Hogar,633.16
+444,Cámara Digital,Electrónica,513.31
+445,Toalla de Microfibra,Electrónica,293.21
+446,Zapatillas Deportivas,Electrónica,738.03
+447,Biografía,Ropa,663.43
+448,Cama,Electrónica,346.33
+449,Pantalón Vaquero,Hogar,246.49
+450,Libro de Cocina,Electrónica,632.07
+451,Cama,Electrónica,212.12
+452,Espejo,Ropa,702.46
+453,Biografía,Libros,439.7
+454,Libro de Cocina,Libros,594.4
+455,Botas de Senderismo,Deportes,994.6
+456,Thriller,Ropa,531.41
+457,Disco Duro Externo,Ropa,985.76
+458,Novela de Ficción,Libros,605.17
+459,Ciencia Ficción,Deportes,668.37
+460,Cuerda de Saltar,Deportes,964.14
+461,Zapatillas Deportivas,Ropa,82.79
+462,Toalla de Microfibra,Deportes,771.82
+463,Zapatillas Deportivas,Electrónica,275.99
+464,Vajilla,Deportes,495.2
+465,Ciencia Ficción,Ropa,473.5
+466,Cortinas,Electrónica,527.48
+467,Guantes de Boxeo,Hogar,334.77
+468,Misterio,Hogar,129.7
+469,Bufanda,Electrónica,698.68
+470,Cama,Deportes,858.02
+471,Balón de Fútbol,Electrónica,794.78
+472,Cama,Electrónica,68.95
+473,Cuerda de Saltar,Ropa,535.14
+474,Camiseta,Libros,748.39
+475,Calcetines,Deportes,515.49
+476,Novela de Ficción,Deportes,984.37
+477,Espejo,Hogar,600.52
+478,Laptop,Libros,163.7
+479,Guantes de Boxeo,Hogar,524.1
+480,Pantalón Vaquero,Deportes,694.4
+481,Botas de Senderismo,Deportes,661.49
+482,Mesa de Comedor,Hogar,806.53
+483,Libro de Historia,Ropa,748.57
+484,Bicicleta de Montaña,Hogar,456.68
+485,Auriculares Bluetooth,Ropa,995.46
+486,Smartwatch,Libros,201.1
+487,Guantes de Boxeo,Deportes,617.23
+488,Jersey,Libros,962.0
+489,Zapatillas Deportivas,Hogar,186.17
+490,Raqueta de Tenis,Libros,299.75
+491,Romance,Libros,774.31
+492,Bicicleta de Montaña,Deportes,520.95
+493,Biografía,Ropa,904.99
+494,Lámpara,Deportes,17.25
+495,Zapatillas Deportivas,Deportes,996.37
+496,Altavoz Inteligente,Hogar,976.31
+497,Auriculares Bluetooth,Hogar,971.59
+498,Laptop,Hogar,703.84
+499,Ciencia Ficción,Ropa,271.37
+500,Cuerda de Saltar,Ropa,782.45
+501,Gorra,Ropa,758.56
+502,Espejo,Ropa,980.15
+503,Romance,Ropa,376.96
+504,Mesa de Comedor,Hogar,18.8
+505,Vajilla,Electrónica,460.79
+506,Thriller,Ropa,754.78
+507,Traje de Baño,Ropa,393.16
+508,Libro Infantil,Hogar,853.43
+509,Libro de Historia,Hogar,733.25
+510,Cama,Electrónica,967.57
+511,Armario,Electrónica,338.66
+512,Bicicleta de Montaña,Libros,385.89
+513,Altavoz Inteligente,Deportes,640.19
+514,Vajilla,Deportes,373.63
+515,Espejo,Libros,17.77
+516,Gorra,Ropa,778.29
+517,Calcetines,Ropa,392.12
+518,Bufanda,Hogar,398.17
+519,Cortinas,Hogar,597.26
+520,Raqueta de Tenis,Deportes,911.97
+521,Zapatillas Deportivas,Electrónica,770.09
+522,Espejo,Deportes,587.94
+523,Thriller,Deportes,436.17
+524,Espejo,Hogar,440.07
+525,Libro de Cocina,Libros,359.99
+526,Vestido,Libros,945.44
+527,Raqueta de Tenis,Deportes,181.8
+528,Alfombra,Deportes,442.49
+529,Calcetines,Hogar,181.27
+530,Gorra,Ropa,979.21
+531,Toalla de Microfibra,Libros,15.45
+532,Misterio,Deportes,505.25
+533,Espejo,Electrónica,165.19
+534,Guantes de Boxeo,Deportes,401.13
+535,Pantalón Vaquero,Libros,504.13
+536,Poesía,Ropa,425.1
+537,Biografía,Electrónica,276.99
+538,Bufanda,Libros,579.91
+539,Mesa de Comedor,Electrónica,169.31
+540,Espejo,Libros,760.84
+541,Zapatillas Deportivas,Libros,360.83
+542,Thriller,Deportes,205.51
+543,Tablet,Electrónica,772.69
+544,Toalla de Microfibra,Hogar,617.99
+545,Raqueta de Tenis,Ropa,684.07
+546,Laptop,Hogar,897.5
+547,Libro de Cocina,Libros,342.32
+548,Misterio,Ropa,428.24
+549,Raqueta de Tenis,Ropa,116.98
+550,Traje de Baño,Ropa,42.33
+551,Vestido,Electrónica,858.1
+552,Smartphone,Libros,805.82
+553,Poesía,Deportes,462.1
+554,Raqueta de Tenis,Deportes,171.37
+555,Vajilla,Ropa,683.76
+556,Cama,Deportes,966.4
+557,Libro de Historia,Ropa,211.43
+558,Lámpara,Ropa,641.08
+559,Pantalón Vaquero,Electrónica,785.37
+560,Lámpara,Libros,505.96
+561,Bicicleta de Montaña,Libros,450.53
+562,Vajilla,Deportes,627.56
+563,Botas de Senderismo,Hogar,333.79
+564,Smartwatch,Ropa,563.45
+565,Vajilla,Libros,590.0
+566,Guantes de Boxeo,Electrónica,977.42
+567,Thriller,Electrónica,603.09
+568,Libro Infantil,Deportes,778.8
+569,Sofá,Deportes,902.43
+570,Jersey,Deportes,384.18
+571,Cámara Digital,Deportes,214.93
+572,Laptop,Libros,143.36
+573,Smartwatch,Deportes,904.59
+574,Raqueta de Tenis,Electrónica,773.23
+575,Televisor LED,Deportes,751.25
+576,Raqueta de Tenis,Deportes,386.51
+577,Pelota de Baloncesto,Libros,278.18
+578,Sofá,Hogar,283.12
+579,Gorra,Libros,212.55
+580,Mancuernas,Ropa,946.21
+581,Libro de Cocina,Electrónica,574.72
+582,Smartphone,Electrónica,175.16
+583,Vestido,Hogar,778.79
+584,Televisor LED,Deportes,589.17
+585,Smartwatch,Ropa,254.06
+586,Libro de Historia,Deportes,837.19
+587,Tablet,Ropa,787.62
+588,Guantes de Boxeo,Deportes,578.49
+589,Libro de Historia,Electrónica,672.8
+590,Altavoz Inteligente,Ropa,433.04
+591,Guantes de Boxeo,Ropa,164.34
+592,Calcetines,Libros,473.69
+593,Raqueta de Tenis,Deportes,517.32
+594,Biografía,Deportes,942.7
+595,Gorra,Hogar,286.24
+596,Calcetines,Ropa,713.26
+597,Cortinas,Hogar,212.36
+598,Mesa de Comedor,Deportes,770.42
+599,Mesa de Comedor,Hogar,603.65
+600,Auriculares Bluetooth,Electrónica,501.19
+601,Balón de Fútbol,Electrónica,281.3
+602,Vestido,Hogar,388.39
+603,Pantalón Vaquero,Libros,710.04
+604,Biografía,Electrónica,858.57
+605,Tablet,Electrónica,221.96
+606,Guantes de Boxeo,Libros,748.18
+607,Consola de Videojuegos,Libros,117.4
+608,Libro Infantil,Ropa,891.77
+609,Botas de Senderismo,Ropa,704.75
+610,Libro de Historia,Hogar,31.51
+611,Raqueta de Tenis,Deportes,552.2
+612,Smartphone,Electrónica,793.84
+613,Ciencia Ficción,Hogar,510.66
+614,Cuerda de Saltar,Ropa,517.29
+615,Televisor LED,Ropa,918.27
+616,Biografía,Libros,27.5
+617,Traje de Baño,Libros,697.4
+618,Smartphone,Deportes,286.6
+619,Traje de Baño,Libros,826.75
+620,Libro de Historia,Libros,829.58
+621,Romance,Libros,405.03
+622,Calcetines,Hogar,83.57
+623,Lámpara,Hogar,885.71
+624,Espejo,Libros,641.79
+625,Smartphone,Libros,90.34
+626,Vajilla,Electrónica,740.59
+627,Pelota de Baloncesto,Libros,109.71
+628,Bicicleta de Montaña,Hogar,53.97
+629,Cuerda de Saltar,Electrónica,376.79
+630,Bicicleta de Montaña,Electrónica,326.91
+631,Consola de Videojuegos,Libros,955.61
+632,Raqueta de Tenis,Ropa,341.55
+633,Ciencia Ficción,Deportes,456.0
+634,Camiseta,Hogar,322.34
+635,Ciencia Ficción,Deportes,208.81
+636,Chaqueta,Deportes,756.16
+637,Altavoz Inteligente,Ropa,569.23
+638,Bufanda,Hogar,463.31
+639,Romance,Hogar,30.7
+640,Camiseta,Electrónica,275.57
+641,Calcetines,Hogar,935.48
+642,Bicicleta de Montaña,Deportes,590.99
+643,Altavoz Inteligente,Hogar,486.19
+644,Camiseta,Deportes,535.78
+645,Armario,Libros,915.01
+646,Jersey,Electrónica,491.28
+647,Libro de Historia,Ropa,357.49
+648,Balón de Fútbol,Hogar,381.69
+649,Vajilla,Deportes,932.86
+650,Espejo,Ropa,836.58
+651,Toalla de Microfibra,Ropa,771.88
+652,Silla,Deportes,181.81
+653,Espejo,Electrónica,311.07
+654,Balón de Fútbol,Hogar,825.26
+655,Pelota de Baloncesto,Ropa,939.9
+656,Toalla de Microfibra,Hogar,203.19
+657,Bicicleta de Montaña,Deportes,940.58
+658,Jersey,Deportes,364.96
+659,Zapatillas Deportivas,Libros,265.7
+660,Camiseta,Ropa,233.65
+661,Mesa de Comedor,Libros,109.57
+662,Bicicleta de Montaña,Hogar,256.63
+663,Raqueta de Tenis,Libros,499.18
+664,Smartwatch,Libros,648.17
+665,Balón de Fútbol,Deportes,847.03
+666,Romance,Hogar,671.17
+667,Auriculares Bluetooth,Deportes,251.77
+668,Bicicleta de Montaña,Electrónica,863.25
+669,Biografía,Libros,887.21
+670,Esterilla de Yoga,Ropa,828.65
+671,Pelota de Baloncesto,Electrónica,25.81
+672,Toalla de Microfibra,Electrónica,658.01
+673,Altavoz Inteligente,Libros,964.31
+674,Vestido,Electrónica,855.54
+675,Chaqueta,Hogar,853.94
+676,Misterio,Deportes,296.87
+677,Jersey,Ropa,186.69
+678,Cortinas,Deportes,825.08
+679,Libro de Historia,Hogar,251.35
+680,Ciencia Ficción,Libros,415.99
+681,Televisor LED,Deportes,891.46
+682,Auriculares Bluetooth,Electrónica,979.81
+683,Armario,Ropa,313.89
+684,Altavoz Inteligente,Libros,889.78
+685,Cámara Digital,Hogar,62.21
+686,Gorra,Deportes,526.57
+687,Sofá,Electrónica,435.09
+688,Silla,Hogar,736.19
+689,Toalla de Microfibra,Electrónica,382.15
+690,Libro de Historia,Libros,279.64
+691,Biografía,Deportes,52.84
+692,Vestido,Hogar,594.66
+693,Biografía,Hogar,850.03
+694,Smartphone,Electrónica,876.2
+695,Thriller,Electrónica,798.79
+696,Auriculares Bluetooth,Hogar,26.16
+697,Cuerda de Saltar,Deportes,731.24
+698,Biografía,Libros,304.44
+699,Calcetines,Hogar,508.37
+700,Vestido,Ropa,971.79
+701,Disco Duro Externo,Electrónica,146.51
+702,Cuerda de Saltar,Libros,154.2
+703,Raqueta de Tenis,Ropa,442.64
+704,Vestido,Electrónica,321.44
+705,Laptop,Hogar,345.79
+706,Botas de Senderismo,Hogar,576.31
+707,Bicicleta de Montaña,Ropa,740.92
+708,Biografía,Libros,327.67
+709,Vajilla,Electrónica,173.64
+710,Botas de Senderismo,Electrónica,677.7
+711,Espejo,Ropa,744.94
+712,Raqueta de Tenis,Deportes,311.91
+713,Consola de Videojuegos,Electrónica,653.58
+714,Chaqueta,Deportes,834.43
+715,Cuerda de Saltar,Libros,131.79
+716,Vestido,Electrónica,735.96
+717,Lámpara,Libros,579.69
+718,Consola de Videojuegos,Ropa,209.66
+719,Vajilla,Deportes,700.54
+720,Laptop,Ropa,373.92
+721,Alfombra,Electrónica,159.28
+722,Alfombra,Hogar,508.42
+723,Bufanda,Libros,231.19
+724,Traje de Baño,Electrónica,723.93
+725,Disco Duro Externo,Deportes,252.67
+726,Ciencia Ficción,Ropa,883.33
+727,Novela de Ficción,Libros,844.31
+728,Armario,Deportes,515.65
+729,Tablet,Electrónica,473.73
+730,Botas de Senderismo,Deportes,719.29
+731,Balón de Fútbol,Electrónica,66.94
+732,Bicicleta de Montaña,Hogar,988.94
+733,Lámpara,Deportes,417.51
+734,Biografía,Deportes,920.25
+735,Camiseta,Ropa,58.78
+736,Cuerda de Saltar,Electrónica,543.76
+737,Toalla de Microfibra,Electrónica,821.56
+738,Televisor LED,Ropa,289.25
+739,Lámpara,Libros,129.53
+740,Mancuernas,Libros,13.0
+741,Esterilla de Yoga,Ropa,439.77
+742,Vestido,Deportes,299.7
+743,Cortinas,Hogar,282.75
+744,Cuerda de Saltar,Hogar,820.79
+745,Zapatillas Deportivas,Electrónica,729.22
+746,Smartwatch,Electrónica,136.16
+747,Smartwatch,Deportes,949.29
+748,Libro de Cocina,Electrónica,433.76
+749,Lámpara,Deportes,871.81
+750,Misterio,Libros,493.99
+751,Biografía,Libros,812.07
+752,Smartphone,Ropa,10.88
+753,Televisor LED,Ropa,720.71
+754,Pelota de Baloncesto,Deportes,378.21
+755,Guantes de Boxeo,Ropa,541.27
+756,Cuerda de Saltar,Hogar,492.17
+757,Laptop,Deportes,135.91
+758,Consola de Videojuegos,Ropa,961.45
+759,Libro de Cocina,Hogar,298.68
+760,Guantes de Boxeo,Deportes,363.25
+761,Misterio,Hogar,970.47
+762,Smartwatch,Hogar,173.47
+763,Balón de Fútbol,Deportes,727.52
+764,Guantes de Boxeo,Libros,90.71
+765,Cámara Digital,Deportes,749.7
+766,Poesía,Ropa,182.67
+767,Romance,Ropa,254.7
+768,Mancuernas,Libros,21.49
+769,Esterilla de Yoga,Electrónica,691.56
+770,Raqueta de Tenis,Libros,23.12
+771,Botas de Senderismo,Electrónica,208.68
+772,Guantes de Boxeo,Libros,174.73
+773,Botas de Senderismo,Ropa,905.35
+774,Bicicleta de Montaña,Electrónica,550.7
+775,Jersey,Electrónica,869.51
+776,Camiseta,Libros,905.78
+777,Chaqueta,Libros,623.73
+778,Pantalón Vaquero,Deportes,275.86
+779,Misterio,Ropa,873.58
+780,Tablet,Electrónica,983.5
+781,Esterilla de Yoga,Ropa,32.51
+782,Bicicleta de Montaña,Deportes,844.01
+783,Televisor LED,Deportes,555.61
+784,Camiseta,Ropa,977.04
+785,Laptop,Hogar,442.09
+786,Biografía,Hogar,895.13
+787,Libro de Cocina,Electrónica,242.19
+788,Cama,Ropa,974.22
+789,Poesía,Ropa,565.39
+790,Cámara Digital,Ropa,848.17
+791,Televisor LED,Hogar,42.94
+792,Auriculares Bluetooth,Libros,720.6
+793,Bufanda,Electrónica,597.8
+794,Chaqueta,Ropa,840.86
+795,Bicicleta de Montaña,Ropa,614.23
+796,Smartphone,Libros,502.18
+797,Vajilla,Electrónica,304.95
+798,Vajilla,Hogar,623.96
+799,Alfombra,Deportes,87.46
+800,Esterilla de Yoga,Ropa,635.46
+801,Bufanda,Hogar,910.34
+802,Laptop,Hogar,469.87
+803,Toalla de Microfibra,Hogar,511.15
+804,Raqueta de Tenis,Ropa,536.04
+805,Libro Infantil,Hogar,114.24
+806,Smartwatch,Ropa,394.46
+807,Camiseta,Ropa,504.59
+808,Bicicleta de Montaña,Libros,531.47
+809,Ciencia Ficción,Electrónica,787.15
+810,Balón de Fútbol,Ropa,855.52
+811,Sofá,Ropa,934.75
+812,Auriculares Bluetooth,Electrónica,629.22
+813,Pantalón Vaquero,Libros,386.44
+814,Vajilla,Ropa,753.15
+815,Balón de Fútbol,Libros,143.92
+816,Toalla de Microfibra,Hogar,122.23
+817,Silla,Hogar,111.75
+818,Mancuernas,Libros,114.11
+819,Cuerda de Saltar,Deportes,136.97
+820,Balón de Fútbol,Libros,594.89
+821,Espejo,Libros,42.17
+822,Auriculares Bluetooth,Hogar,942.89
+823,Smartwatch,Ropa,648.86
+824,Armario,Deportes,180.81
+825,Altavoz Inteligente,Electrónica,589.73
+826,Traje de Baño,Ropa,746.91
+827,Pantalón Vaquero,Deportes,436.76
+828,Cámara Digital,Electrónica,376.11
+829,Ciencia Ficción,Libros,202.53
+830,Smartwatch,Hogar,270.94
+831,Alfombra,Libros,495.85
+832,Bufanda,Ropa,90.99
+833,Chaqueta,Electrónica,237.52
+834,Tablet,Deportes,475.8
+835,Pantalón Vaquero,Deportes,77.8
+836,Biografía,Electrónica,413.89
+837,Toalla de Microfibra,Deportes,496.12
+838,Chaqueta,Ropa,155.38
+839,Silla,Ropa,117.12
+840,Sofá,Libros,433.21
+841,Novela de Ficción,Libros,880.44
+842,Disco Duro Externo,Ropa,756.12
+843,Laptop,Deportes,475.62
+844,Cortinas,Hogar,942.31
+845,Esterilla de Yoga,Hogar,699.92
+846,Jersey,Electrónica,121.49
+847,Thriller,Ropa,268.92
+848,Thriller,Ropa,815.02
+849,Ciencia Ficción,Hogar,250.88
+850,Lámpara,Electrónica,311.96
+851,Smartwatch,Libros,308.01
+852,Traje de Baño,Ropa,189.17
+853,Laptop,Hogar,422.32
+854,Libro de Cocina,Ropa,446.27
+855,Vajilla,Hogar,424.33
+856,Espejo,Ropa,430.7
+857,Alfombra,Ropa,332.7
+858,Calcetines,Electrónica,99.46
+859,Poesía,Hogar,614.95
+860,Espejo,Libros,812.3
+861,Balón de Fútbol,Deportes,809.09
+862,Altavoz Inteligente,Ropa,415.89
+863,Traje de Baño,Deportes,27.87
+864,Cama,Hogar,337.68
+865,Espejo,Electrónica,791.14
+866,Calcetines,Hogar,776.14
+867,Alfombra,Deportes,189.53
+868,Libro de Cocina,Deportes,548.46
+869,Botas de Senderismo,Ropa,161.71
+870,Mesa de Comedor,Libros,88.55
+871,Televisor LED,Ropa,219.61
+872,Misterio,Deportes,348.74
+873,Altavoz Inteligente,Hogar,384.22
+874,Armario,Hogar,683.8
+875,Romance,Deportes,535.36
+876,Disco Duro Externo,Hogar,718.59
+877,Alfombra,Hogar,441.63
+878,Gorra,Deportes,230.68
+879,Lámpara,Hogar,873.84
+880,Calcetines,Electrónica,62.96
+881,Vestido,Hogar,693.66
+882,Novela de Ficción,Deportes,952.33
+883,Pelota de Baloncesto,Ropa,302.6
+884,Ciencia Ficción,Hogar,984.39
+885,Espejo,Libros,533.33
+886,Consola de Videojuegos,Hogar,142.92
+887,Silla,Deportes,137.53
+888,Gorra,Deportes,150.56
+889,Laptop,Hogar,145.38
+890,Laptop,Hogar,90.79
+891,Espejo,Deportes,502.37
+892,Biografía,Electrónica,912.47
+893,Alfombra,Hogar,814.6
+894,Cortinas,Electrónica,179.33
+895,Traje de Baño,Hogar,788.24
+896,Tablet,Hogar,773.1
+897,Consola de Videojuegos,Ropa,315.21
+898,Bicicleta de Montaña,Ropa,181.3
+899,Silla,Electrónica,243.46
+900,Auriculares Bluetooth,Libros,857.81
+901,Smartwatch,Libros,741.39
+902,Chaqueta,Hogar,585.66
+903,Espejo,Electrónica,558.93
+904,Espejo,Ropa,749.38
+905,Libro de Historia,Electrónica,902.0
+906,Guantes de Boxeo,Hogar,666.49
+907,Romance,Ropa,761.82
+908,Calcetines,Deportes,566.19
+909,Bufanda,Electrónica,689.38
+910,Televisor LED,Electrónica,815.68
+911,Ciencia Ficción,Electrónica,626.06
+912,Tablet,Libros,761.56
+913,Traje de Baño,Hogar,348.88
+914,Lámpara,Libros,923.04
+915,Traje de Baño,Ropa,750.67
+916,Romance,Hogar,772.02
+917,Cámara Digital,Deportes,771.93
+918,Armario,Libros,368.68
+919,Thriller,Libros,772.75
+920,Guantes de Boxeo,Hogar,708.29
+921,Thriller,Libros,361.4
+922,Alfombra,Ropa,158.72
+923,Televisor LED,Ropa,102.33
+924,Pelota de Baloncesto,Hogar,91.38
+925,Auriculares Bluetooth,Electrónica,404.38
+926,Camiseta,Hogar,380.14
+927,Traje de Baño,Deportes,265.2
+928,Cama,Hogar,668.16
+929,Ciencia Ficción,Ropa,82.25
+930,Televisor LED,Ropa,284.62
+931,Auriculares Bluetooth,Libros,180.11
+932,Zapatillas Deportivas,Hogar,533.86
+933,Chaqueta,Libros,391.71
+934,Disco Duro Externo,Hogar,430.55
+935,Libro Infantil,Ropa,151.75
+936,Libro de Historia,Electrónica,938.24
+937,Biografía,Electrónica,686.45
+938,Televisor LED,Deportes,33.65
+939,Sofá,Hogar,453.73
+940,Sofá,Deportes,838.1
+941,Disco Duro Externo,Deportes,462.98
+942,Zapatillas Deportivas,Deportes,851.25
+943,Zapatillas Deportivas,Libros,570.65
+944,Armario,Deportes,402.64
+945,Cortinas,Deportes,379.17
+946,Guantes de Boxeo,Electrónica,225.77
+947,Vestido,Deportes,791.3
+948,Cama,Libros,58.74
+949,Libro Infantil,Deportes,990.11
+950,Laptop,Libros,90.8
+951,Botas de Senderismo,Hogar,146.56
+952,Calcetines,Libros,291.76
+953,Balón de Fútbol,Libros,896.88
+954,Silla,Electrónica,24.32
+955,Cama,Electrónica,346.06
+956,Biografía,Electrónica,119.66
+957,Laptop,Deportes,556.99
+958,Libro de Historia,Electrónica,55.61
+959,Misterio,Deportes,267.45
+960,Bicicleta de Montaña,Electrónica,669.63
+961,Smartwatch,Deportes,689.46
+962,Toalla de Microfibra,Electrónica,344.69
+963,Esterilla de Yoga,Hogar,811.99
+964,Vajilla,Ropa,957.12
+965,Misterio,Hogar,227.3
+966,Mesa de Comedor,Hogar,358.38
+967,Calcetines,Libros,830.75
+968,Pantalón Vaquero,Deportes,283.95
+969,Laptop,Electrónica,372.3
+970,Libro Infantil,Libros,368.71
+971,Bufanda,Deportes,405.31
+972,Libro de Cocina,Deportes,148.86
+973,Lámpara,Hogar,342.38
+974,Alfombra,Hogar,937.46
+975,Raqueta de Tenis,Hogar,536.05
+976,Gorra,Libros,312.26
+977,Ciencia Ficción,Libros,747.51
+978,Novela de Ficción,Deportes,987.59
+979,Romance,Ropa,928.9
+980,Romance,Electrónica,414.73
+981,Sofá,Ropa,726.34
+982,Chaqueta,Hogar,37.36
+983,Sofá,Libros,582.14
+984,Ciencia Ficción,Ropa,245.97
+985,Zapatillas Deportivas,Libros,862.54
+986,Silla,Deportes,352.13
+987,Romance,Ropa,96.87
+988,Calcetines,Ropa,18.33
+989,Thriller,Deportes,127.25
+990,Raqueta de Tenis,Electrónica,822.28
+991,Disco Duro Externo,Deportes,597.05
+992,Cortinas,Deportes,343.04
+993,Sofá,Hogar,888.53
+994,Botas de Senderismo,Libros,521.77
+995,Cama,Hogar,153.29
+996,Pelota de Baloncesto,Libros,545.61
+997,Novela de Ficción,Deportes,830.98
+998,Gorra,Hogar,696.38
+999,Televisor LED,Ropa,980.34
+1000,Cámara Digital,Ropa,117.8
+1001,Sofá,Deportes,560.03
+1002,Thriller,Deportes,601.84
+1003,Raqueta de Tenis,Deportes,540.52
+1004,Chaqueta,Deportes,298.16
+1005,Camiseta,Hogar,347.99
+1006,Esterilla de Yoga,Hogar,297.71
+1007,Cámara Digital,Hogar,631.97
+1008,Cámara Digital,Deportes,608.29
+1009,Vajilla,Hogar,270.21
+1010,Cuerda de Saltar,Electrónica,756.81
+1011,Ciencia Ficción,Libros,380.6
+1012,Pelota de Baloncesto,Hogar,220.23
+1013,Cama,Electrónica,739.13
+1014,Televisor LED,Ropa,38.27
+1015,Smartwatch,Libros,869.92
+1016,Toalla de Microfibra,Ropa,875.61
+1017,Lámpara,Hogar,21.93
+1018,Esterilla de Yoga,Libros,718.52
+1019,Silla,Ropa,744.32
+1020,Misterio,Electrónica,134.42
+1021,Esterilla de Yoga,Hogar,634.43
+1022,Espejo,Deportes,999.99
+1023,Libro de Historia,Hogar,844.91
+1024,Romance,Electrónica,983.55
+1025,Zapatillas Deportivas,Ropa,434.18
+1026,Libro Infantil,Deportes,923.34
+1027,Cama,Electrónica,477.88
+1028,Smartwatch,Ropa,881.1
+1029,Libro de Historia,Libros,382.69
+1030,Smartwatch,Hogar,937.44
+1031,Auriculares Bluetooth,Hogar,616.86
+1032,Sofá,Ropa,126.31
+1033,Bicicleta de Montaña,Electrónica,268.71
+1034,Bufanda,Hogar,829.64
+1035,Televisor LED,Hogar,843.57
+1036,Bufanda,Libros,924.32
+1037,Tablet,Electrónica,97.04
+1038,Pelota de Baloncesto,Libros,723.62
+1039,Disco Duro Externo,Electrónica,554.18
+1040,Pantalón Vaquero,Deportes,550.83
+1041,Cuerda de Saltar,Libros,875.9
+1042,Thriller,Ropa,585.84
+1043,Cama,Libros,343.8
+1044,Chaqueta,Electrónica,249.9
+1045,Pelota de Baloncesto,Libros,520.77
+1046,Silla,Hogar,310.99
+1047,Camiseta,Hogar,136.77
+1048,Cortinas,Ropa,736.56
+1049,Lámpara,Libros,584.46
+1050,Cuerda de Saltar,Deportes,632.99
+1051,Pelota de Baloncesto,Libros,851.16
+1052,Mesa de Comedor,Hogar,739.14
+1053,Cuerda de Saltar,Deportes,65.88
+1054,Jersey,Electrónica,792.07
+1055,Sofá,Libros,398.9
+1056,Calcetines,Deportes,114.34
+1057,Armario,Libros,523.72
+1058,Smartwatch,Deportes,316.48
+1059,Traje de Baño,Electrónica,22.23
+1060,Novela de Ficción,Libros,878.98
+1061,Vestido,Electrónica,735.06
+1062,Traje de Baño,Hogar,792.19
+1063,Armario,Libros,380.37
+1064,Cámara Digital,Ropa,476.39
+1065,Sofá,Libros,577.4
+1066,Consola de Videojuegos,Electrónica,244.35
+1067,Guantes de Boxeo,Ropa,583.34
+1068,Silla,Ropa,144.66
+1069,Vestido,Ropa,85.42
+1070,Calcetines,Libros,367.43
+1071,Pantalón Vaquero,Deportes,651.89
+1072,Laptop,Hogar,157.19
+1073,Biografía,Electrónica,490.26
+1074,Ciencia Ficción,Hogar,620.77
+1075,Jersey,Libros,887.06
+1076,Zapatillas Deportivas,Hogar,241.2
+1077,Jersey,Ropa,466.03
+1078,Calcetines,Deportes,503.47
+1079,Ciencia Ficción,Deportes,777.2
+1080,Mancuernas,Electrónica,601.51
+1081,Tablet,Libros,945.54
+1082,Pelota de Baloncesto,Ropa,945.35
+1083,Disco Duro Externo,Hogar,362.69
+1084,Calcetines,Ropa,190.57
+1085,Cortinas,Hogar,755.82
+1086,Poesía,Electrónica,336.51
+1087,Poesía,Deportes,959.38
+1088,Toalla de Microfibra,Ropa,631.94
+1089,Altavoz Inteligente,Hogar,571.97
+1090,Lámpara,Hogar,755.74
+1091,Sofá,Libros,727.06
+1092,Biografía,Libros,733.84
+1093,Botas de Senderismo,Hogar,702.07
+1094,Tablet,Hogar,246.58
+1095,Sofá,Electrónica,584.21
+1096,Libro de Cocina,Electrónica,724.65
+1097,Mancuernas,Electrónica,525.43
+1098,Laptop,Electrónica,177.88
+1099,Calcetines,Ropa,351.89
+1100,Toalla de Microfibra,Libros,899.66
+1101,Novela de Ficción,Ropa,697.85
+1102,Poesía,Deportes,67.45
+1103,Bufanda,Hogar,620.65
+1104,Smartwatch,Ropa,131.98
+1105,Consola de Videojuegos,Libros,288.12
+1106,Traje de Baño,Deportes,723.42
+1107,Pelota de Baloncesto,Ropa,661.52
+1108,Mesa de Comedor,Hogar,710.32
+1109,Alfombra,Deportes,187.76
+1110,Cuerda de Saltar,Libros,113.66
+1111,Pantalón Vaquero,Deportes,955.69
+1112,Silla,Deportes,410.11
+1113,Lámpara,Hogar,222.77
+1114,Bicicleta de Montaña,Libros,723.53
+1115,Calcetines,Ropa,564.3
+1116,Cuerda de Saltar,Libros,103.81
+1117,Traje de Baño,Deportes,481.93
+1118,Cama,Hogar,984.99
+1119,Bicicleta de Montaña,Deportes,503.57
+1120,Smartphone,Electrónica,565.86
+1121,Silla,Ropa,245.38
+1122,Chaqueta,Libros,405.07
+1123,Auriculares Bluetooth,Electrónica,451.25
+1124,Traje de Baño,Ropa,671.39
+1125,Mancuernas,Libros,426.06
+1126,Traje de Baño,Ropa,749.42
+1127,Poesía,Electrónica,113.09
+1128,Calcetines,Deportes,430.21
+1129,Mesa de Comedor,Deportes,994.67
+1130,Traje de Baño,Deportes,976.32
+1131,Chaqueta,Electrónica,510.39
+1132,Bufanda,Libros,518.98
+1133,Esterilla de Yoga,Deportes,562.91
+1134,Biografía,Hogar,734.8
+1135,Libro Infantil,Deportes,165.81
+1136,Libro Infantil,Ropa,573.25
+1137,Romance,Deportes,462.03
+1138,Pelota de Baloncesto,Ropa,942.19
+1139,Televisor LED,Hogar,455.53
+1140,Mancuernas,Libros,80.68
+1141,Balón de Fútbol,Ropa,113.63
+1142,Balón de Fútbol,Deportes,235.65
+1143,Botas de Senderismo,Hogar,995.78
+1144,Bicicleta de Montaña,Deportes,377.75
+1145,Cama,Deportes,161.06
+1146,Poesía,Libros,538.57
+1147,Camiseta,Electrónica,255.54
+1148,Balón de Fútbol,Electrónica,821.44
+1149,Vestido,Ropa,153.15
+1150,Thriller,Ropa,956.15
+1151,Traje de Baño,Hogar,563.07
+1152,Calcetines,Hogar,995.19
+1153,Cama,Deportes,644.4
+1154,Bicicleta de Montaña,Deportes,905.25
+1155,Alfombra,Libros,184.47
+1156,Alfombra,Hogar,941.69
+1157,Disco Duro Externo,Hogar,142.46
+1158,Traje de Baño,Ropa,337.18
+1159,Silla,Deportes,927.03
+1160,Thriller,Libros,98.51
+1161,Consola de Videojuegos,Ropa,885.8
+1162,Chaqueta,Hogar,592.25
+1163,Novela de Ficción,Hogar,831.62
+1164,Toalla de Microfibra,Ropa,422.93
+1165,Auriculares Bluetooth,Electrónica,716.58
+1166,Silla,Ropa,76.91
+1167,Smartphone,Libros,357.48
+1168,Mancuernas,Hogar,677.31
+1169,Sofá,Deportes,454.46
+1170,Ciencia Ficción,Hogar,736.82
+1171,Guantes de Boxeo,Libros,326.25
+1172,Armario,Electrónica,270.08
+1173,Guantes de Boxeo,Libros,484.97
+1174,Balón de Fútbol,Hogar,603.7
+1175,Jersey,Deportes,251.78
+1176,Camiseta,Ropa,867.5
+1177,Misterio,Libros,306.82
+1178,Balón de Fútbol,Electrónica,368.69
+1179,Libro de Cocina,Deportes,754.15
+1180,Jersey,Deportes,720.97
+1181,Mancuernas,Electrónica,197.28
+1182,Balón de Fútbol,Electrónica,981.83
+1183,Balón de Fútbol,Deportes,817.56
+1184,Gorra,Ropa,538.41
+1185,Pantalón Vaquero,Deportes,762.55
+1186,Silla,Deportes,321.45
+1187,Zapatillas Deportivas,Electrónica,411.08
+1188,Consola de Videojuegos,Ropa,335.52
+1189,Traje de Baño,Deportes,240.86
+1190,Raqueta de Tenis,Libros,71.79
+1191,Traje de Baño,Ropa,253.59
+1192,Botas de Senderismo,Ropa,74.31
+1193,Thriller,Libros,986.23
+1194,Vestido,Hogar,790.27
+1195,Romance,Deportes,925.66
+1196,Jersey,Hogar,175.08
+1197,Libro Infantil,Ropa,341.38
+1198,Altavoz Inteligente,Hogar,282.67
+1199,Zapatillas Deportivas,Hogar,896.56
+1200,Zapatillas Deportivas,Hogar,941.45
+1201,Libro Infantil,Libros,611.72
+1202,Camiseta,Deportes,595.37
+1203,Alfombra,Libros,822.04
+1204,Alfombra,Hogar,472.19
+1205,Esterilla de Yoga,Ropa,117.58
+1206,Botas de Senderismo,Electrónica,999.21
+1207,Altavoz Inteligente,Hogar,313.47
+1208,Gorra,Libros,642.15
+1209,Calcetines,Libros,524.87
+1210,Novela de Ficción,Hogar,810.77
+1211,Botas de Senderismo,Libros,66.42
+1212,Espejo,Hogar,193.35
+1213,Esterilla de Yoga,Ropa,621.06
+1214,Altavoz Inteligente,Hogar,478.26
+1215,Esterilla de Yoga,Electrónica,386.65
+1216,Cortinas,Ropa,137.41
+1217,Tablet,Hogar,81.54
+1218,Libro de Historia,Deportes,944.68
+1219,Poesía,Libros,613.65
+1220,Libro de Cocina,Deportes,246.67
+1221,Armario,Libros,826.92
+1222,Poesía,Electrónica,721.15
+1223,Thriller,Libros,429.97
+1224,Romance,Electrónica,315.68
+1225,Biografía,Hogar,988.67
+1226,Espejo,Ropa,932.49
+1227,Esterilla de Yoga,Hogar,278.22
+1228,Traje de Baño,Hogar,733.19
+1229,Poesía,Electrónica,608.26
+1230,Ciencia Ficción,Hogar,477.84
+1231,Laptop,Libros,479.42
+1232,Cortinas,Ropa,895.41
+1233,Bicicleta de Montaña,Deportes,325.84
+1234,Mesa de Comedor,Hogar,146.11
+1235,Novela de Ficción,Deportes,161.62
+1236,Calcetines,Ropa,499.43
+1237,Libro Infantil,Libros,177.72
+1238,Chaqueta,Libros,257.07
+1239,Gorra,Hogar,270.71
+1240,Toalla de Microfibra,Libros,769.39
+1241,Thriller,Libros,976.45
+1242,Jersey,Ropa,500.7
+1243,Armario,Electrónica,997.03
+1244,Consola de Videojuegos,Ropa,415.61
+1245,Bufanda,Ropa,835.52
+1246,Misterio,Ropa,316.17
+1247,Romance,Hogar,660.41
+1248,Botas de Senderismo,Hogar,653.73
+1249,Auriculares Bluetooth,Electrónica,878.22
+1250,Traje de Baño,Electrónica,905.94
+1251,Guantes de Boxeo,Hogar,265.2
+1252,Bicicleta de Montaña,Ropa,229.26
+1253,Thriller,Electrónica,18.14
+1254,Televisor LED,Libros,911.1
+1255,Auriculares Bluetooth,Electrónica,514.92
+1256,Vestido,Ropa,127.21
+1257,Ciencia Ficción,Deportes,201.84
+1258,Armario,Libros,32.94
+1259,Bufanda,Ropa,167.37
+1260,Alfombra,Ropa,552.7
+1261,Cuerda de Saltar,Deportes,547.75
+1262,Bicicleta de Montaña,Hogar,855.43
+1263,Libro de Historia,Deportes,810.81
+1264,Chaqueta,Deportes,683.47
+1265,Misterio,Libros,136.98
+1266,Bicicleta de Montaña,Electrónica,420.79
+1267,Laptop,Ropa,138.74
+1268,Esterilla de Yoga,Hogar,834.69
+1269,Vajilla,Ropa,18.08
+1270,Vajilla,Electrónica,33.13
+1271,Jersey,Ropa,992.17
+1272,Vajilla,Hogar,894.4
+1273,Disco Duro Externo,Hogar,610.34
+1274,Auriculares Bluetooth,Libros,440.0
+1275,Mancuernas,Ropa,236.96
+1276,Traje de Baño,Hogar,884.2
+1277,Vestido,Electrónica,941.35
+1278,Cortinas,Libros,710.37
+1279,Lámpara,Hogar,975.89
+1280,Jersey,Hogar,136.97
+1281,Calcetines,Libros,474.16
+1282,Ciencia Ficción,Ropa,907.26
+1283,Consola de Videojuegos,Deportes,527.95
+1284,Smartwatch,Hogar,233.25
+1285,Smartphone,Electrónica,746.99
+1286,Auriculares Bluetooth,Ropa,820.93
+1287,Jersey,Deportes,411.04
+1288,Raqueta de Tenis,Libros,233.59
+1289,Romance,Libros,991.87
+1290,Camiseta,Libros,956.29
+1291,Zapatillas Deportivas,Deportes,75.28
+1292,Toalla de Microfibra,Ropa,967.46
+1293,Esterilla de Yoga,Libros,843.02
+1294,Altavoz Inteligente,Libros,877.49
+1295,Televisor LED,Ropa,25.04
+1296,Cortinas,Libros,498.37
+1297,Poesía,Deportes,837.45
+1298,Armario,Hogar,71.45
+1299,Zapatillas Deportivas,Hogar,989.63
+1300,Libro Infantil,Ropa,912.86
+1301,Calcetines,Hogar,682.36
+1302,Cuerda de Saltar,Libros,380.9
+1303,Pantalón Vaquero,Hogar,585.95
+1304,Mesa de Comedor,Deportes,652.77
+1305,Smartwatch,Libros,759.4
+1306,Silla,Hogar,437.6
+1307,Tablet,Hogar,803.5
+1308,Romance,Libros,131.6
+1309,Mancuernas,Electrónica,956.54
+1310,Esterilla de Yoga,Ropa,611.58
+1311,Balón de Fútbol,Ropa,554.26
+1312,Libro Infantil,Electrónica,203.18
+1313,Toalla de Microfibra,Libros,924.05
+1314,Silla,Deportes,334.66
+1315,Raqueta de Tenis,Ropa,173.67
+1316,Mesa de Comedor,Hogar,546.08
+1317,Cortinas,Electrónica,245.5
+1318,Gorra,Hogar,244.81
+1319,Bicicleta de Montaña,Hogar,790.74
+1320,Guantes de Boxeo,Deportes,438.65
+1321,Lámpara,Deportes,993.27
+1322,Romance,Deportes,618.86
+1323,Romance,Libros,763.11
+1324,Esterilla de Yoga,Libros,169.77
+1325,Smartphone,Hogar,866.53
+1326,Thriller,Hogar,429.2
+1327,Smartphone,Electrónica,655.43
+1328,Guantes de Boxeo,Hogar,305.12
+1329,Altavoz Inteligente,Electrónica,82.8
+1330,Chaqueta,Ropa,625.22
+1331,Pantalón Vaquero,Ropa,426.44
+1332,Novela de Ficción,Libros,339.72
+1333,Disco Duro Externo,Electrónica,208.67
+1334,Alfombra,Ropa,650.99
+1335,Vestido,Deportes,816.99
+1336,Bicicleta de Montaña,Ropa,396.43
+1337,Thriller,Ropa,379.45
+1338,Vajilla,Hogar,975.41
+1339,Guantes de Boxeo,Libros,883.73
+1340,Smartwatch,Ropa,236.64
+1341,Jersey,Deportes,201.52
+1342,Cortinas,Deportes,823.07
+1343,Bicicleta de Montaña,Libros,149.74
+1344,Camiseta,Hogar,188.09
+1345,Camiseta,Libros,609.71
+1346,Zapatillas Deportivas,Hogar,582.98
+1347,Poesía,Ropa,19.84
+1348,Lámpara,Deportes,397.07
+1349,Pelota de Baloncesto,Ropa,156.33
+1350,Mesa de Comedor,Electrónica,547.95
+1351,Jersey,Libros,413.13
+1352,Ciencia Ficción,Electrónica,350.52
+1353,Pantalón Vaquero,Deportes,536.66
+1354,Pelota de Baloncesto,Electrónica,177.71
+1355,Vajilla,Electrónica,887.2
+1356,Cortinas,Libros,959.28
+1357,Vajilla,Deportes,922.16
+1358,Bufanda,Electrónica,884.04
+1359,Vajilla,Deportes,828.04
+1360,Esterilla de Yoga,Deportes,975.27
+1361,Chaqueta,Libros,413.26
+1362,Consola de Videojuegos,Libros,330.52
+1363,Mesa de Comedor,Deportes,438.02
+1364,Smartwatch,Hogar,873.91
+1365,Cuerda de Saltar,Electrónica,321.14
+1366,Disco Duro Externo,Electrónica,991.23
+1367,Laptop,Ropa,778.67
+1368,Laptop,Libros,511.82
+1369,Lámpara,Ropa,511.32
+1370,Laptop,Ropa,586.25
+1371,Chaqueta,Ropa,902.72
+1372,Gorra,Hogar,28.07
+1373,Libro Infantil,Hogar,93.97
+1374,Laptop,Libros,471.38
+1375,Romance,Ropa,521.39
+1376,Cámara Digital,Libros,529.47
+1377,Bicicleta de Montaña,Ropa,270.14
+1378,Espejo,Libros,394.76
+1379,Auriculares Bluetooth,Deportes,450.65
+1380,Libro Infantil,Deportes,642.9
+1381,Romance,Electrónica,78.97
+1382,Libro de Cocina,Deportes,38.52
+1383,Novela de Ficción,Ropa,99.17
+1384,Bicicleta de Montaña,Ropa,362.47
+1385,Toalla de Microfibra,Hogar,166.84
+1386,Libro de Historia,Libros,983.8
+1387,Bicicleta de Montaña,Electrónica,256.89
+1388,Poesía,Libros,471.78
+1389,Vajilla,Electrónica,414.29
+1390,Bicicleta de Montaña,Hogar,382.24
+1391,Espejo,Hogar,693.46
+1392,Televisor LED,Libros,92.36
+1393,Camiseta,Deportes,195.77
+1394,Thriller,Hogar,182.4
+1395,Bufanda,Electrónica,239.21
+1396,Alfombra,Deportes,729.77
+1397,Thriller,Deportes,435.73
+1398,Vestido,Hogar,607.97
+1399,Televisor LED,Electrónica,810.17
+1400,Consola de Videojuegos,Libros,753.56
+1401,Cortinas,Libros,207.85
+1402,Cámara Digital,Electrónica,317.87
+1403,Smartwatch,Libros,439.03
+1404,Romance,Deportes,562.82
+1405,Consola de Videojuegos,Libros,501.74
+1406,Pelota de Baloncesto,Libros,465.74
+1407,Pantalón Vaquero,Electrónica,123.91
+1408,Sofá,Deportes,233.68
+1409,Libro de Historia,Ropa,720.74
+1410,Raqueta de Tenis,Libros,288.28
+1411,Gorra,Hogar,694.23
+1412,Cámara Digital,Libros,154.04
+1413,Smartwatch,Electrónica,426.21
+1414,Botas de Senderismo,Libros,515.69
+1415,Pantalón Vaquero,Ropa,858.07
+1416,Silla,Libros,312.61
+1417,Altavoz Inteligente,Ropa,668.67
+1418,Laptop,Libros,595.45
+1419,Ciencia Ficción,Ropa,647.98
+1420,Gorra,Deportes,976.37
+1421,Cortinas,Libros,844.56
+1422,Cortinas,Ropa,51.13
+1423,Pantalón Vaquero,Hogar,539.72
+1424,Botas de Senderismo,Hogar,583.42
+1425,Biografía,Ropa,691.74
+1426,Mancuernas,Deportes,133.2
+1427,Misterio,Ropa,873.22
+1428,Botas de Senderismo,Deportes,989.83
+1429,Alfombra,Electrónica,253.22
+1430,Smartwatch,Deportes,916.22
+1431,Traje de Baño,Hogar,331.76
+1432,Esterilla de Yoga,Ropa,172.91
+1433,Thriller,Libros,532.1
+1434,Vestido,Deportes,999.87
+1435,Mesa de Comedor,Electrónica,311.88
+1436,Disco Duro Externo,Ropa,714.06
+1437,Espejo,Deportes,89.22
+1438,Balón de Fútbol,Libros,344.82
+1439,Bicicleta de Montaña,Hogar,508.8
+1440,Bufanda,Hogar,876.57
+1441,Libro Infantil,Deportes,40.45
+1442,Pelota de Baloncesto,Libros,634.45
+1443,Sofá,Ropa,83.37
+1444,Vajilla,Hogar,948.65
+1445,Sofá,Hogar,394.88
+1446,Chaqueta,Libros,59.17
+1447,Mancuernas,Libros,895.54
+1448,Toalla de Microfibra,Hogar,998.97
+1449,Libro Infantil,Electrónica,326.58
+1450,Botas de Senderismo,Libros,985.38
+1451,Camiseta,Libros,180.64
+1452,Cama,Deportes,559.91
+1453,Biografía,Electrónica,275.71
+1454,Traje de Baño,Electrónica,570.85
+1455,Traje de Baño,Ropa,332.99
+1456,Laptop,Hogar,343.47
+1457,Botas de Senderismo,Electrónica,449.71
+1458,Raqueta de Tenis,Hogar,866.86
+1459,Cama,Ropa,323.63
+1460,Poesía,Ropa,916.92
+1461,Zapatillas Deportivas,Libros,911.03
+1462,Sofá,Deportes,697.03
+1463,Mesa de Comedor,Ropa,221.38
+1464,Ciencia Ficción,Ropa,200.62
+1465,Toalla de Microfibra,Ropa,423.8
+1466,Pantalón Vaquero,Libros,215.22
+1467,Pelota de Baloncesto,Deportes,708.76
+1468,Smartphone,Libros,573.95
+1469,Alfombra,Electrónica,610.58
+1470,Consola de Videojuegos,Electrónica,709.1
+1471,Poesía,Libros,641.89
+1472,Alfombra,Ropa,339.42
+1473,Cortinas,Libros,612.33
+1474,Gorra,Electrónica,58.96
+1475,Cuerda de Saltar,Hogar,410.38
+1476,Laptop,Deportes,302.83
+1477,Libro de Cocina,Electrónica,574.51
+1478,Armario,Ropa,139.46
+1479,Esterilla de Yoga,Libros,278.01
+1480,Altavoz Inteligente,Hogar,755.59
+1481,Ciencia Ficción,Deportes,525.45
+1482,Poesía,Ropa,581.76
+1483,Misterio,Deportes,863.52
+1484,Disco Duro Externo,Libros,123.57
+1485,Alfombra,Ropa,129.78
+1486,Televisor LED,Deportes,304.14
+1487,Disco Duro Externo,Electrónica,650.27
+1488,Jersey,Deportes,354.82
+1489,Altavoz Inteligente,Electrónica,178.99
+1490,Cuerda de Saltar,Hogar,931.05
+1491,Novela de Ficción,Hogar,775.94
+1492,Chaqueta,Electrónica,280.99
+1493,Camiseta,Ropa,840.37
+1494,Vajilla,Libros,944.57
+1495,Pantalón Vaquero,Hogar,82.7
+1496,Vestido,Electrónica,30.63
+1497,Smartwatch,Ropa,632.58
+1498,Sofá,Hogar,874.19
+1499,Cámara Digital,Ropa,985.53
+1500,Laptop,Libros,191.27
+1501,Misterio,Ropa,656.56
+1502,Thriller,Libros,518.88
+1503,Consola de Videojuegos,Libros,756.52
+1504,Chaqueta,Hogar,777.81
+1505,Cámara Digital,Deportes,292.24
+1506,Vestido,Deportes,605.09
+1507,Altavoz Inteligente,Electrónica,757.4
+1508,Botas de Senderismo,Hogar,115.75
+1509,Camiseta,Ropa,238.44
+1510,Raqueta de Tenis,Hogar,294.01
+1511,Ciencia Ficción,Electrónica,716.81
+1512,Traje de Baño,Deportes,861.73
+1513,Botas de Senderismo,Electrónica,442.4
+1514,Armario,Electrónica,574.66
+1515,Balón de Fútbol,Libros,551.14
+1516,Guantes de Boxeo,Ropa,884.08
+1517,Misterio,Deportes,837.01
+1518,Misterio,Deportes,129.94
+1519,Chaqueta,Libros,141.33
+1520,Lámpara,Hogar,883.37
+1521,Esterilla de Yoga,Hogar,186.67
+1522,Chaqueta,Electrónica,31.6
+1523,Libro Infantil,Deportes,961.75
+1524,Cama,Electrónica,580.43
+1525,Camiseta,Hogar,432.6
+1526,Libro de Cocina,Hogar,775.01
+1527,Lámpara,Libros,631.07
+1528,Traje de Baño,Electrónica,669.32
+1529,Pelota de Baloncesto,Hogar,362.14
+1530,Alfombra,Hogar,128.62
+1531,Sofá,Ropa,836.88
+1532,Romance,Ropa,416.04
+1533,Lámpara,Deportes,648.3
+1534,Vajilla,Deportes,933.7
+1535,Lámpara,Hogar,227.34
+1536,Cuerda de Saltar,Deportes,515.57
+1537,Vajilla,Hogar,861.22
+1538,Smartwatch,Ropa,403.06
+1539,Sofá,Hogar,832.32
+1540,Novela de Ficción,Deportes,80.56
+1541,Laptop,Ropa,832.56
+1542,Cuerda de Saltar,Electrónica,31.93
+1543,Misterio,Libros,400.69
+1544,Cámara Digital,Deportes,218.53
+1545,Vestido,Ropa,624.06
+1546,Traje de Baño,Hogar,886.2
+1547,Libro de Cocina,Ropa,201.26
+1548,Botas de Senderismo,Deportes,793.13
+1549,Disco Duro Externo,Libros,554.26
+1550,Biografía,Ropa,331.48
+1551,Traje de Baño,Hogar,208.63
+1552,Televisor LED,Libros,844.85
+1553,Mancuernas,Electrónica,798.28
+1554,Armario,Libros,964.29
+1555,Balón de Fútbol,Hogar,293.88
+1556,Silla,Libros,845.28
+1557,Romance,Ropa,218.03
+1558,Camiseta,Electrónica,606.79
+1559,Guantes de Boxeo,Electrónica,546.16
+1560,Consola de Videojuegos,Hogar,570.77
+1561,Espejo,Deportes,212.43
+1562,Altavoz Inteligente,Libros,411.31
+1563,Consola de Videojuegos,Libros,985.32
+1564,Espejo,Ropa,510.24
+1565,Bufanda,Ropa,100.86
+1566,Mesa de Comedor,Libros,565.8
+1567,Zapatillas Deportivas,Hogar,910.18
+1568,Calcetines,Deportes,996.49
+1569,Zapatillas Deportivas,Deportes,982.69
+1570,Mancuernas,Ropa,822.71
+1571,Bufanda,Hogar,564.17
+1572,Bufanda,Hogar,859.51
+1573,Libro de Historia,Ropa,164.34
+1574,Vestido,Ropa,444.45
+1575,Ciencia Ficción,Libros,33.06
+1576,Bicicleta de Montaña,Deportes,799.6
+1577,Bufanda,Ropa,724.9
+1578,Misterio,Ropa,778.27
+1579,Cortinas,Electrónica,214.73
+1580,Raqueta de Tenis,Libros,140.78
+1581,Smartwatch,Libros,143.83
+1582,Tablet,Libros,896.4
+1583,Misterio,Libros,356.11
+1584,Libro Infantil,Libros,150.55
+1585,Vestido,Libros,928.9
+1586,Botas de Senderismo,Hogar,155.75
+1587,Pelota de Baloncesto,Electrónica,956.5
+1588,Libro Infantil,Ropa,700.14
+1589,Romance,Hogar,632.65
+1590,Thriller,Ropa,535.11
+1591,Libro Infantil,Hogar,451.9
+1592,Botas de Senderismo,Hogar,715.21
+1593,Zapatillas Deportivas,Hogar,983.63
+1594,Misterio,Deportes,774.57
+1595,Cuerda de Saltar,Electrónica,462.22
+1596,Traje de Baño,Ropa,177.24
+1597,Silla,Hogar,249.76
+1598,Sofá,Libros,197.91
+1599,Mancuernas,Electrónica,400.08
+1600,Cuerda de Saltar,Ropa,138.09
+1601,Alfombra,Hogar,572.34
+1602,Auriculares Bluetooth,Deportes,112.61
+1603,Laptop,Deportes,954.48
+1604,Poesía,Deportes,327.79
+1605,Libro de Cocina,Libros,445.41
+1606,Guantes de Boxeo,Ropa,46.97
+1607,Disco Duro Externo,Hogar,548.81
+1608,Bufanda,Electrónica,973.55
+1609,Smartwatch,Electrónica,805.86
+1610,Raqueta de Tenis,Libros,322.79
+1611,Novela de Ficción,Electrónica,108.18
+1612,Thriller,Electrónica,478.99
+1613,Cortinas,Electrónica,238.67
+1614,Silla,Electrónica,613.28
+1615,Libro Infantil,Hogar,875.46
+1616,Bicicleta de Montaña,Deportes,961.63
+1617,Cuerda de Saltar,Electrónica,639.03
+1618,Ciencia Ficción,Deportes,971.92
+1619,Auriculares Bluetooth,Hogar,720.81
+1620,Pantalón Vaquero,Ropa,781.54
+1621,Libro de Historia,Hogar,14.48
+1622,Tablet,Electrónica,417.89
+1623,Cámara Digital,Libros,67.0
+1624,Gorra,Hogar,981.39
+1625,Calcetines,Electrónica,508.84
+1626,Camiseta,Libros,66.06
+1627,Poesía,Ropa,719.29
+1628,Televisor LED,Deportes,481.19
+1629,Esterilla de Yoga,Ropa,650.7
+1630,Esterilla de Yoga,Ropa,967.18
+1631,Disco Duro Externo,Ropa,634.77
+1632,Cortinas,Electrónica,66.84
+1633,Silla,Ropa,989.99
+1634,Guantes de Boxeo,Ropa,940.76
+1635,Jersey,Hogar,321.8
+1636,Laptop,Electrónica,245.24
+1637,Cama,Hogar,35.74
+1638,Mancuernas,Deportes,860.65
+1639,Tablet,Ropa,136.45
+1640,Pantalón Vaquero,Ropa,341.52
+1641,Auriculares Bluetooth,Ropa,25.92
+1642,Biografía,Libros,414.76
+1643,Misterio,Hogar,185.99
+1644,Libro de Cocina,Electrónica,590.43
+1645,Smartwatch,Hogar,652.77
+1646,Bicicleta de Montaña,Deportes,525.68
+1647,Vajilla,Electrónica,472.21
+1648,Calcetines,Deportes,788.91
+1649,Gorra,Hogar,738.21
+1650,Auriculares Bluetooth,Libros,598.51
+1651,Misterio,Electrónica,298.07
+1652,Calcetines,Electrónica,673.06
+1653,Consola de Videojuegos,Electrónica,296.28
+1654,Televisor LED,Libros,220.98
+1655,Misterio,Electrónica,302.1
+1656,Misterio,Electrónica,259.46
+1657,Laptop,Hogar,443.21
+1658,Smartphone,Electrónica,509.22
+1659,Vestido,Hogar,208.16
+1660,Lámpara,Deportes,765.78
+1661,Bicicleta de Montaña,Libros,627.36
+1662,Cámara Digital,Libros,90.56
+1663,Alfombra,Libros,594.84
+1664,Gorra,Hogar,703.77
+1665,Cortinas,Libros,305.03
+1666,Smartwatch,Hogar,690.31
+1667,Pelota de Baloncesto,Hogar,862.94
+1668,Jersey,Hogar,452.49
+1669,Calcetines,Ropa,871.13
+1670,Libro de Cocina,Deportes,647.75
+1671,Bicicleta de Montaña,Hogar,548.47
+1672,Cámara Digital,Libros,486.16
+1673,Novela de Ficción,Electrónica,88.15
+1674,Vajilla,Hogar,45.02
+1675,Cortinas,Ropa,121.77
+1676,Televisor LED,Ropa,758.99
+1677,Vestido,Hogar,665.16
+1678,Biografía,Ropa,594.85
+1679,Guantes de Boxeo,Ropa,783.95
+1680,Calcetines,Deportes,971.54
+1681,Cámara Digital,Deportes,269.14
+1682,Laptop,Libros,645.29
+1683,Poesía,Electrónica,971.92
+1684,Televisor LED,Hogar,596.77
+1685,Pantalón Vaquero,Hogar,439.29
+1686,Cuerda de Saltar,Deportes,811.62
+1687,Camiseta,Hogar,462.94
+1688,Toalla de Microfibra,Ropa,737.87
+1689,Traje de Baño,Hogar,665.78
+1690,Poesía,Ropa,180.02
+1691,Esterilla de Yoga,Ropa,695.48
+1692,Laptop,Ropa,886.27
+1693,Camiseta,Deportes,98.75
+1694,Silla,Ropa,504.66
+1695,Guantes de Boxeo,Deportes,842.85
+1696,Alfombra,Libros,527.01
+1697,Gorra,Deportes,753.45
+1698,Libro Infantil,Hogar,905.02
+1699,Smartphone,Ropa,729.79
+1700,Novela de Ficción,Hogar,254.18
+1701,Novela de Ficción,Libros,677.69
+1702,Altavoz Inteligente,Deportes,378.22
+1703,Botas de Senderismo,Deportes,596.23
+1704,Espejo,Electrónica,638.34
+1705,Altavoz Inteligente,Ropa,774.95
+1706,Camiseta,Hogar,560.21
+1707,Pantalón Vaquero,Hogar,138.66
+1708,Tablet,Libros,54.79
+1709,Smartwatch,Deportes,831.2
+1710,Alfombra,Ropa,718.1
+1711,Romance,Libros,19.63
+1712,Sofá,Electrónica,204.08
+1713,Bicicleta de Montaña,Hogar,672.93
+1714,Libro de Historia,Hogar,865.05
+1715,Esterilla de Yoga,Ropa,402.76
+1716,Novela de Ficción,Ropa,299.07
+1717,Smartphone,Deportes,560.89
+1718,Thriller,Electrónica,842.14
+1719,Cuerda de Saltar,Deportes,934.27
+1720,Mesa de Comedor,Deportes,373.29
+1721,Libro de Cocina,Hogar,641.0
+1722,Gorra,Ropa,84.61
+1723,Zapatillas Deportivas,Hogar,722.74
+1724,Mancuernas,Deportes,258.04
+1725,Calcetines,Libros,64.34
+1726,Zapatillas Deportivas,Hogar,443.24
+1727,Botas de Senderismo,Deportes,672.08
+1728,Cuerda de Saltar,Libros,217.37
+1729,Poesía,Electrónica,203.47
+1730,Bufanda,Libros,377.95
+1731,Esterilla de Yoga,Libros,457.98
+1732,Lámpara,Deportes,237.89
+1733,Pantalón Vaquero,Hogar,902.63
+1734,Biografía,Electrónica,468.05
+1735,Cama,Ropa,39.95
+1736,Biografía,Ropa,883.42
+1737,Vajilla,Libros,800.09
+1738,Chaqueta,Electrónica,642.16
+1739,Armario,Hogar,846.53
+1740,Lámpara,Electrónica,474.68
+1741,Jersey,Hogar,89.69
+1742,Auriculares Bluetooth,Deportes,220.81
+1743,Consola de Videojuegos,Ropa,976.47
+1744,Altavoz Inteligente,Hogar,141.1
+1745,Cuerda de Saltar,Deportes,599.19
+1746,Espejo,Deportes,733.66
+1747,Consola de Videojuegos,Ropa,650.04
+1748,Espejo,Electrónica,53.68
+1749,Vajilla,Ropa,431.75
+1750,Silla,Libros,103.93
+1751,Pelota de Baloncesto,Ropa,389.96
+1752,Toalla de Microfibra,Libros,352.42
+1753,Esterilla de Yoga,Electrónica,577.74
+1754,Cuerda de Saltar,Deportes,695.32
+1755,Botas de Senderismo,Deportes,28.36
+1756,Misterio,Libros,871.55
+1757,Mesa de Comedor,Electrónica,266.63
+1758,Novela de Ficción,Ropa,284.03
+1759,Lámpara,Hogar,96.64
+1760,Cama,Ropa,88.27
+1761,Bicicleta de Montaña,Ropa,867.09
+1762,Chaqueta,Deportes,801.65
+1763,Laptop,Hogar,923.61
+1764,Cámara Digital,Hogar,628.75
+1765,Misterio,Hogar,557.12
+1766,Disco Duro Externo,Libros,720.98
+1767,Silla,Deportes,551.77
+1768,Consola de Videojuegos,Deportes,746.44
+1769,Espejo,Libros,598.61
+1770,Cuerda de Saltar,Ropa,437.95
+1771,Gorra,Libros,875.06
+1772,Ciencia Ficción,Libros,961.55
+1773,Cuerda de Saltar,Ropa,101.48
+1774,Traje de Baño,Ropa,505.5
+1775,Smartwatch,Deportes,374.1
+1776,Novela de Ficción,Hogar,460.15
+1777,Consola de Videojuegos,Electrónica,629.12
+1778,Smartwatch,Electrónica,491.12
+1779,Gorra,Electrónica,289.32
+1780,Libro de Historia,Electrónica,439.09
+1781,Cuerda de Saltar,Electrónica,481.52
+1782,Romance,Ropa,303.7
+1783,Espejo,Libros,314.44
+1784,Laptop,Ropa,373.64
+1785,Smartwatch,Ropa,78.9
+1786,Camiseta,Electrónica,111.01
+1787,Libro de Cocina,Hogar,70.65
+1788,Jersey,Electrónica,614.39
+1789,Gorra,Libros,943.77
+1790,Toalla de Microfibra,Electrónica,439.95
+1791,Consola de Videojuegos,Deportes,52.03
+1792,Jersey,Ropa,192.22
+1793,Vajilla,Ropa,590.65
+1794,Pantalón Vaquero,Hogar,894.51
+1795,Silla,Ropa,413.42
+1796,Armario,Libros,710.69
+1797,Esterilla de Yoga,Hogar,269.33
+1798,Smartwatch,Ropa,856.79
+1799,Mesa de Comedor,Ropa,337.21
+1800,Mancuernas,Electrónica,788.62
+1801,Botas de Senderismo,Ropa,181.37
+1802,Biografía,Libros,87.56
+1803,Gorra,Libros,284.97
+1804,Toalla de Microfibra,Ropa,874.41
+1805,Guantes de Boxeo,Electrónica,114.4
+1806,Consola de Videojuegos,Libros,919.02
+1807,Calcetines,Libros,662.25
+1808,Smartphone,Hogar,466.65
+1809,Thriller,Hogar,86.98
+1810,Cámara Digital,Hogar,29.84
+1811,Lámpara,Deportes,280.05
+1812,Balón de Fútbol,Electrónica,135.99
+1813,Zapatillas Deportivas,Electrónica,820.21
+1814,Armario,Electrónica,471.61
+1815,Libro de Cocina,Electrónica,932.98
+1816,Thriller,Deportes,953.8
+1817,Smartwatch,Hogar,726.21
+1818,Sofá,Electrónica,305.9
+1819,Libro de Cocina,Ropa,371.36
+1820,Disco Duro Externo,Hogar,688.16
+1821,Zapatillas Deportivas,Libros,983.72
+1822,Auriculares Bluetooth,Deportes,529.57
+1823,Mesa de Comedor,Electrónica,221.64
+1824,Silla,Ropa,163.29
+1825,Cama,Ropa,884.96
+1826,Cortinas,Ropa,68.09
+1827,Biografía,Libros,449.37
+1828,Libro de Cocina,Ropa,59.29
+1829,Tablet,Deportes,384.95
+1830,Vestido,Libros,583.25
+1831,Altavoz Inteligente,Electrónica,438.99
+1832,Guantes de Boxeo,Hogar,482.81
+1833,Toalla de Microfibra,Electrónica,98.23
+1834,Disco Duro Externo,Electrónica,838.23
+1835,Televisor LED,Hogar,149.86
+1836,Biografía,Hogar,848.67
+1837,Jersey,Ropa,179.62
+1838,Romance,Electrónica,606.27
+1839,Esterilla de Yoga,Electrónica,371.58
+1840,Novela de Ficción,Libros,993.67
+1841,Ciencia Ficción,Hogar,938.24
+1842,Libro de Historia,Ropa,231.83
+1843,Mancuernas,Ropa,800.04
+1844,Raqueta de Tenis,Ropa,186.99
+1845,Poesía,Deportes,752.65
+1846,Espejo,Electrónica,354.35
+1847,Misterio,Hogar,640.24
+1848,Auriculares Bluetooth,Ropa,238.85
+1849,Libro de Cocina,Libros,575.45
+1850,Raqueta de Tenis,Deportes,364.29
+1851,Esterilla de Yoga,Deportes,563.08
+1852,Lámpara,Libros,426.49
+1853,Camiseta,Electrónica,399.64
+1854,Disco Duro Externo,Hogar,79.17
+1855,Televisor LED,Ropa,546.22
+1856,Balón de Fútbol,Libros,524.47
+1857,Disco Duro Externo,Libros,141.51
+1858,Libro de Cocina,Hogar,801.08
+1859,Altavoz Inteligente,Libros,631.43
+1860,Bicicleta de Montaña,Deportes,766.05
+1861,Traje de Baño,Deportes,753.1
+1862,Televisor LED,Ropa,179.33
+1863,Esterilla de Yoga,Deportes,920.69
+1864,Poesía,Hogar,357.49
+1865,Raqueta de Tenis,Electrónica,366.7
+1866,Libro de Historia,Libros,37.44
+1867,Cámara Digital,Electrónica,403.0
+1868,Romance,Electrónica,641.43
+1869,Smartphone,Electrónica,427.35
+1870,Cámara Digital,Deportes,91.49
+1871,Camiseta,Ropa,400.45
+1872,Libro Infantil,Hogar,670.51
+1873,Chaqueta,Electrónica,276.83
+1874,Silla,Deportes,196.55
+1875,Televisor LED,Ropa,332.94
+1876,Disco Duro Externo,Ropa,759.64
+1877,Romance,Hogar,753.07
+1878,Biografía,Hogar,66.52
+1879,Jersey,Ropa,798.11
+1880,Cámara Digital,Ropa,220.04
+1881,Disco Duro Externo,Electrónica,424.64
+1882,Bufanda,Ropa,359.46
+1883,Vajilla,Deportes,421.45
+1884,Cuerda de Saltar,Libros,477.57
+1885,Auriculares Bluetooth,Deportes,274.79
+1886,Vestido,Libros,688.81
+1887,Libro Infantil,Ropa,219.34
+1888,Pantalón Vaquero,Ropa,984.37
+1889,Novela de Ficción,Libros,124.62
+1890,Toalla de Microfibra,Electrónica,994.63
+1891,Romance,Deportes,110.73
+1892,Poesía,Ropa,407.99
+1893,Pantalón Vaquero,Ropa,640.58
+1894,Poesía,Libros,199.89
+1895,Espejo,Hogar,685.91
+1896,Smartphone,Deportes,425.36
+1897,Esterilla de Yoga,Deportes,142.1
+1898,Zapatillas Deportivas,Electrónica,829.38
+1899,Botas de Senderismo,Libros,326.75
+1900,Libro de Cocina,Libros,707.31
+1901,Auriculares Bluetooth,Electrónica,994.31
+1902,Jersey,Libros,683.9
+1903,Vajilla,Deportes,59.83
+1904,Calcetines,Electrónica,958.59
+1905,Bicicleta de Montaña,Deportes,540.69
+1906,Botas de Senderismo,Electrónica,331.49
+1907,Chaqueta,Electrónica,142.67
+1908,Smartwatch,Electrónica,398.5
+1909,Bicicleta de Montaña,Libros,171.95
+1910,Televisor LED,Hogar,412.86
+1911,Cortinas,Libros,199.51
+1912,Cámara Digital,Ropa,64.96
+1913,Libro de Historia,Hogar,483.01
+1914,Disco Duro Externo,Ropa,730.41
+1915,Alfombra,Deportes,930.87
+1916,Mesa de Comedor,Hogar,585.63
+1917,Novela de Ficción,Ropa,931.52
+1918,Jersey,Hogar,994.28
+1919,Cámara Digital,Deportes,838.28
+1920,Guantes de Boxeo,Hogar,415.73
+1921,Smartphone,Electrónica,715.62
+1922,Cámara Digital,Deportes,158.16
+1923,Mancuernas,Deportes,794.28
+1924,Toalla de Microfibra,Hogar,148.11
+1925,Bicicleta de Montaña,Electrónica,70.5
+1926,Espejo,Electrónica,326.18
+1927,Smartwatch,Hogar,126.79
+1928,Altavoz Inteligente,Ropa,596.48
+1929,Chaqueta,Ropa,234.82
+1930,Poesía,Electrónica,340.8
+1931,Mancuernas,Deportes,633.2
+1932,Esterilla de Yoga,Hogar,799.97
+1933,Consola de Videojuegos,Hogar,573.75
+1934,Tablet,Deportes,445.83
+1935,Esterilla de Yoga,Ropa,379.56
+1936,Auriculares Bluetooth,Hogar,581.03
+1937,Poesía,Electrónica,870.5
+1938,Esterilla de Yoga,Electrónica,292.89
+1939,Botas de Senderismo,Electrónica,280.18
+1940,Cama,Ropa,955.58
+1941,Biografía,Electrónica,532.86
+1942,Romance,Deportes,163.48
+1943,Misterio,Electrónica,654.0
+1944,Guantes de Boxeo,Libros,595.31
+1945,Lámpara,Deportes,532.16
+1946,Lámpara,Deportes,28.44
+1947,Cámara Digital,Electrónica,423.31
+1948,Calcetines,Libros,955.58
+1949,Traje de Baño,Ropa,306.44
+1950,Laptop,Ropa,823.21
+1951,Smartwatch,Libros,176.67
+1952,Toalla de Microfibra,Deportes,155.3
+1953,Gorra,Libros,95.76
+1954,Libro de Historia,Hogar,241.14
+1955,Pelota de Baloncesto,Ropa,846.31
+1956,Gorra,Hogar,169.35
+1957,Alfombra,Hogar,725.87
+1958,Cámara Digital,Hogar,106.66
+1959,Armario,Libros,752.69
+1960,Libro de Cocina,Electrónica,929.09
+1961,Guantes de Boxeo,Ropa,957.82
+1962,Botas de Senderismo,Hogar,273.7
+1963,Chaqueta,Deportes,119.99
+1964,Pelota de Baloncesto,Libros,319.36
+1965,Disco Duro Externo,Ropa,670.71
+1966,Calcetines,Hogar,670.67
+1967,Zapatillas Deportivas,Ropa,802.72
+1968,Thriller,Hogar,827.28
+1969,Guantes de Boxeo,Libros,257.97
+1970,Silla,Libros,524.22
+1971,Smartphone,Hogar,102.42
+1972,Misterio,Hogar,792.01
+1973,Thriller,Electrónica,744.74
+1974,Libro de Cocina,Libros,370.5
+1975,Cama,Hogar,865.86
+1976,Jersey,Hogar,816.83
+1977,Libro Infantil,Ropa,119.13
+1978,Libro de Cocina,Electrónica,814.57
+1979,Alfombra,Libros,125.69
+1980,Bufanda,Hogar,21.34
+1981,Bufanda,Hogar,258.93
+1982,Vajilla,Deportes,242.9
+1983,Romance,Deportes,417.79
+1984,Mancuernas,Libros,437.99
+1985,Bicicleta de Montaña,Libros,686.35
+1986,Libro de Historia,Libros,568.44
+1987,Tablet,Hogar,790.27
+1988,Balón de Fútbol,Hogar,856.43
+1989,Cama,Libros,298.05
+1990,Espejo,Ropa,171.62
+1991,Zapatillas Deportivas,Electrónica,169.47
+1992,Botas de Senderismo,Hogar,403.32
+1993,Balón de Fútbol,Hogar,762.01
+1994,Bicicleta de Montaña,Electrónica,179.57
+1995,Lámpara,Libros,573.37
+1996,Cortinas,Libros,362.29
+1997,Jersey,Libros,140.19
+1998,Zapatillas Deportivas,Hogar,491.06
+1999,Vestido,Libros,227.11
+2000,Cámara Digital,Electrónica,519.7
+2001,Chaqueta,Hogar,343.4
+2002,Chaqueta,Ropa,96.0
+2003,Traje de Baño,Deportes,550.99
+2004,Cámara Digital,Electrónica,287.06
+2005,Poesía,Electrónica,601.53
+2006,Esterilla de Yoga,Hogar,336.17
+2007,Ciencia Ficción,Electrónica,714.17
+2008,Cuerda de Saltar,Hogar,499.2
+2009,Toalla de Microfibra,Hogar,926.62
+2010,Tablet,Libros,287.31
+2011,Altavoz Inteligente,Electrónica,964.19
+2012,Cama,Electrónica,404.83
+2013,Raqueta de Tenis,Ropa,437.16
+2014,Libro de Cocina,Ropa,224.83
+2015,Ciencia Ficción,Electrónica,479.51
+2016,Biografía,Electrónica,664.0
+2017,Novela de Ficción,Ropa,750.4
+2018,Bicicleta de Montaña,Hogar,111.29
+2019,Novela de Ficción,Deportes,990.78
+2020,Bufanda,Ropa,476.0
+2021,Tablet,Ropa,213.62
+2022,Vestido,Libros,120.74
+2023,Pantalón Vaquero,Hogar,629.03
+2024,Smartwatch,Electrónica,773.56
+2025,Alfombra,Ropa,535.93
+2026,Consola de Videojuegos,Ropa,243.95
+2027,Espejo,Deportes,577.78
+2028,Altavoz Inteligente,Deportes,337.51
+2029,Armario,Hogar,663.15
+2030,Vajilla,Libros,295.36
+2031,Zapatillas Deportivas,Deportes,617.89
+2032,Mesa de Comedor,Deportes,106.47
+2033,Silla,Deportes,383.9
+2034,Espejo,Hogar,524.87
+2035,Cama,Libros,258.87
+2036,Ciencia Ficción,Hogar,133.83
+2037,Camiseta,Libros,811.46
+2038,Pelota de Baloncesto,Deportes,443.68
+2039,Thriller,Deportes,273.21
+2040,Pantalón Vaquero,Ropa,528.62
+2041,Pantalón Vaquero,Hogar,557.79
+2042,Pantalón Vaquero,Electrónica,554.35
+2043,Esterilla de Yoga,Ropa,660.16
+2044,Sofá,Deportes,270.89
+2045,Gorra,Deportes,383.21
+2046,Romance,Libros,939.23
+2047,Cama,Libros,384.14
+2048,Misterio,Hogar,191.45
+2049,Zapatillas Deportivas,Deportes,32.73
+2050,Camiseta,Libros,847.88
+2051,Libro de Historia,Deportes,435.42
+2052,Biografía,Ropa,155.15
+2053,Lámpara,Hogar,810.87
+2054,Balón de Fútbol,Hogar,253.61
+2055,Ciencia Ficción,Deportes,746.26
+2056,Botas de Senderismo,Hogar,833.0
+2057,Pantalón Vaquero,Libros,536.02
+2058,Gorra,Libros,481.36
+2059,Televisor LED,Deportes,974.94
+2060,Sofá,Hogar,873.71
+2061,Vestido,Libros,994.7
+2062,Balón de Fútbol,Deportes,370.02
+2063,Alfombra,Electrónica,393.22
+2064,Espejo,Hogar,417.29
+2065,Calcetines,Libros,757.54
+2066,Mancuernas,Electrónica,120.08
+2067,Tablet,Hogar,535.86
+2068,Smartwatch,Libros,804.83
+2069,Tablet,Libros,672.39
+2070,Romance,Hogar,932.56
+2071,Traje de Baño,Electrónica,366.29
+2072,Auriculares Bluetooth,Deportes,908.58
+2073,Pelota de Baloncesto,Libros,42.14
+2074,Poesía,Electrónica,919.49
+2075,Camiseta,Ropa,160.84
+2076,Romance,Libros,444.1
+2077,Altavoz Inteligente,Hogar,471.97
+2078,Espejo,Ropa,989.13
+2079,Pelota de Baloncesto,Electrónica,890.44
+2080,Mesa de Comedor,Deportes,118.14
+2081,Novela de Ficción,Hogar,758.65
+2082,Libro de Cocina,Ropa,238.2
+2083,Raqueta de Tenis,Ropa,410.95
+2084,Botas de Senderismo,Electrónica,438.53
+2085,Balón de Fútbol,Deportes,876.7
+2086,Chaqueta,Libros,390.67
+2087,Espejo,Libros,90.28
+2088,Libro de Cocina,Hogar,926.08
+2089,Libro Infantil,Hogar,444.47
+2090,Raqueta de Tenis,Deportes,162.22
+2091,Novela de Ficción,Deportes,200.83
+2092,Cámara Digital,Libros,433.86
+2093,Altavoz Inteligente,Libros,931.67
+2094,Lámpara,Electrónica,271.15
+2095,Calcetines,Hogar,240.07
+2096,Silla,Ropa,787.09
+2097,Raqueta de Tenis,Libros,755.37
+2098,Balón de Fútbol,Ropa,481.93
+2099,Libro de Historia,Ropa,152.48
+2100,Vajilla,Ropa,368.26
+2101,Auriculares Bluetooth,Libros,613.37
+2102,Disco Duro Externo,Hogar,536.7
+2103,Esterilla de Yoga,Hogar,674.17
+2104,Cama,Electrónica,454.72
+2105,Vestido,Hogar,866.8
+2106,Disco Duro Externo,Ropa,329.5
+2107,Romance,Hogar,742.18
+2108,Cama,Ropa,593.61
+2109,Calcetines,Deportes,143.39
+2110,Disco Duro Externo,Libros,371.65
+2111,Bicicleta de Montaña,Hogar,365.27
+2112,Alfombra,Electrónica,557.9
+2113,Guantes de Boxeo,Hogar,917.9
+2114,Disco Duro Externo,Hogar,226.03
+2115,Armario,Hogar,61.18
+2116,Cama,Libros,651.66
+2117,Thriller,Electrónica,511.92
+2118,Bicicleta de Montaña,Hogar,23.22
+2119,Disco Duro Externo,Libros,193.97
+2120,Lámpara,Ropa,771.92
+2121,Vestido,Libros,83.97
+2122,Poesía,Hogar,590.23
+2123,Jersey,Hogar,495.91
+2124,Chaqueta,Electrónica,755.23
+2125,Smartwatch,Deportes,647.32
+2126,Silla,Libros,773.07
+2127,Biografía,Electrónica,890.41
+2128,Traje de Baño,Hogar,860.45
+2129,Cortinas,Hogar,56.05
+2130,Pantalón Vaquero,Hogar,134.91
+2131,Mancuernas,Ropa,363.63
+2132,Botas de Senderismo,Ropa,954.63
+2133,Espejo,Hogar,974.22
+2134,Vajilla,Hogar,919.97
+2135,Esterilla de Yoga,Ropa,282.36
+2136,Alfombra,Deportes,448.39
+2137,Vestido,Ropa,39.56
+2138,Traje de Baño,Libros,299.73
+2139,Cámara Digital,Electrónica,985.79
+2140,Auriculares Bluetooth,Electrónica,339.55
+2141,Balón de Fútbol,Ropa,807.3
+2142,Smartphone,Electrónica,602.25
+2143,Romance,Hogar,919.61
+2144,Cuerda de Saltar,Libros,282.83
+2145,Cámara Digital,Libros,915.25
+2146,Novela de Ficción,Ropa,167.26
+2147,Consola de Videojuegos,Libros,104.54
+2148,Laptop,Ropa,652.27
+2149,Lámpara,Libros,501.18
+2150,Vestido,Electrónica,898.41
+2151,Televisor LED,Libros,915.11
+2152,Mancuernas,Electrónica,90.45
+2153,Novela de Ficción,Ropa,237.55
+2154,Jersey,Hogar,956.43
+2155,Silla,Electrónica,737.68
+2156,Botas de Senderismo,Hogar,23.78
+2157,Consola de Videojuegos,Electrónica,267.27
+2158,Guantes de Boxeo,Hogar,327.39
+2159,Silla,Ropa,462.48
+2160,Cámara Digital,Deportes,911.51
+2161,Bufanda,Ropa,641.45
+2162,Vajilla,Electrónica,671.14
+2163,Mesa de Comedor,Libros,239.93
+2164,Consola de Videojuegos,Electrónica,108.39
+2165,Mesa de Comedor,Libros,644.17
+2166,Smartphone,Hogar,570.22
+2167,Auriculares Bluetooth,Electrónica,432.77
+2168,Disco Duro Externo,Libros,523.93
+2169,Jersey,Electrónica,961.15
+2170,Ciencia Ficción,Hogar,197.94
+2171,Camiseta,Electrónica,119.74
+2172,Balón de Fútbol,Deportes,177.56
+2173,Libro Infantil,Electrónica,372.44
+2174,Mancuernas,Hogar,576.29
+2175,Lámpara,Deportes,225.5
+2176,Vestido,Hogar,32.36
+2177,Novela de Ficción,Ropa,998.0
+2178,Tablet,Ropa,646.68
+2179,Jersey,Ropa,692.2
+2180,Esterilla de Yoga,Deportes,676.14
+2181,Camiseta,Deportes,666.37
+2182,Romance,Electrónica,204.32
+2183,Smartwatch,Electrónica,603.61
+2184,Poesía,Libros,101.35
+2185,Sofá,Libros,279.29
+2186,Vestido,Deportes,58.97
+2187,Chaqueta,Electrónica,631.41
+2188,Libro de Historia,Electrónica,491.43
+2189,Libro de Historia,Libros,238.63
+2190,Gorra,Ropa,703.31
+2191,Biografía,Electrónica,143.44
+2192,Silla,Deportes,499.58
+2193,Botas de Senderismo,Ropa,315.93
+2194,Thriller,Electrónica,198.95
+2195,Misterio,Deportes,280.85
+2196,Vajilla,Libros,560.94
+2197,Toalla de Microfibra,Electrónica,180.7
+2198,Consola de Videojuegos,Hogar,92.7
+2199,Consola de Videojuegos,Hogar,895.93
+2200,Laptop,Ropa,135.35
+2201,Biografía,Hogar,983.95
+2202,Gorra,Libros,419.31
+2203,Cámara Digital,Hogar,284.45
+2204,Armario,Hogar,479.43
+2205,Gorra,Ropa,95.07
+2206,Altavoz Inteligente,Ropa,73.88
+2207,Raqueta de Tenis,Deportes,971.59
+2208,Thriller,Deportes,480.94
+2209,Auriculares Bluetooth,Hogar,537.34
+2210,Armario,Electrónica,411.84
+2211,Bufanda,Electrónica,541.24
+2212,Libro de Cocina,Electrónica,933.45
+2213,Calcetines,Deportes,237.54
+2214,Cama,Deportes,819.58
+2215,Raqueta de Tenis,Libros,346.15
+2216,Disco Duro Externo,Electrónica,781.48
+2217,Pantalón Vaquero,Electrónica,401.74
+2218,Televisor LED,Ropa,413.37
+2219,Smartwatch,Ropa,938.5
+2220,Balón de Fútbol,Ropa,391.65
+2221,Botas de Senderismo,Hogar,821.64
+2222,Tablet,Electrónica,466.58
+2223,Traje de Baño,Deportes,685.45
+2224,Pelota de Baloncesto,Hogar,139.98
+2225,Cama,Libros,573.63
+2226,Armario,Deportes,569.88
+2227,Libro de Cocina,Electrónica,161.83
+2228,Romance,Libros,301.86
+2229,Misterio,Ropa,620.95
+2230,Calcetines,Ropa,901.85
+2231,Jersey,Ropa,483.06
+2232,Vestido,Electrónica,842.7
+2233,Sofá,Hogar,394.29
+2234,Altavoz Inteligente,Hogar,771.56
+2235,Cama,Libros,69.86
+2236,Sofá,Electrónica,690.6
+2237,Laptop,Hogar,918.55
+2238,Gorra,Electrónica,405.11
+2239,Altavoz Inteligente,Hogar,490.82
+2240,Pelota de Baloncesto,Deportes,437.24
+2241,Raqueta de Tenis,Ropa,512.97
+2242,Alfombra,Hogar,698.57
+2243,Gorra,Deportes,776.28
+2244,Cortinas,Hogar,728.03
+2245,Cámara Digital,Ropa,717.58
+2246,Zapatillas Deportivas,Deportes,916.81
+2247,Mesa de Comedor,Deportes,320.29
+2248,Bufanda,Ropa,243.07
+2249,Biografía,Deportes,929.85
+2250,Vestido,Libros,568.46
+2251,Zapatillas Deportivas,Deportes,158.22
+2252,Raqueta de Tenis,Electrónica,712.4
+2253,Pelota de Baloncesto,Electrónica,126.06
+2254,Cortinas,Deportes,658.62
+2255,Lámpara,Ropa,961.78
+2256,Alfombra,Electrónica,423.81
+2257,Smartphone,Libros,80.66
+2258,Disco Duro Externo,Hogar,384.94
+2259,Altavoz Inteligente,Deportes,105.54
+2260,Silla,Hogar,487.56
+2261,Traje de Baño,Ropa,53.39
+2262,Cama,Hogar,108.08
+2263,Balón de Fútbol,Libros,474.64
+2264,Novela de Ficción,Electrónica,808.64
+2265,Laptop,Libros,504.83
+2266,Cortinas,Electrónica,200.07
+2267,Esterilla de Yoga,Libros,284.04
+2268,Cama,Hogar,488.61
+2269,Esterilla de Yoga,Electrónica,452.71
+2270,Jersey,Electrónica,264.75
+2271,Bicicleta de Montaña,Electrónica,129.84
+2272,Consola de Videojuegos,Electrónica,33.38
+2273,Novela de Ficción,Hogar,255.07
+2274,Libro de Cocina,Deportes,364.29
+2275,Vestido,Deportes,811.05
+2276,Armario,Hogar,358.25
+2277,Bufanda,Libros,724.6
+2278,Auriculares Bluetooth,Electrónica,692.52
+2279,Tablet,Ropa,453.36
+2280,Cortinas,Libros,377.03
+2281,Toalla de Microfibra,Deportes,811.07
+2282,Camiseta,Deportes,73.75
+2283,Smartwatch,Libros,725.04
+2284,Cámara Digital,Electrónica,937.72
+2285,Lámpara,Deportes,561.14
+2286,Espejo,Deportes,214.29
+2287,Botas de Senderismo,Hogar,862.85
+2288,Jersey,Electrónica,161.47
+2289,Laptop,Hogar,634.51
+2290,Jersey,Ropa,458.9
+2291,Televisor LED,Hogar,139.31
+2292,Vestido,Libros,549.7
+2293,Alfombra,Libros,722.75
+2294,Mancuernas,Deportes,994.85
+2295,Cuerda de Saltar,Electrónica,885.14
+2296,Sofá,Hogar,392.35
+2297,Auriculares Bluetooth,Electrónica,951.35
+2298,Libro de Cocina,Deportes,89.18
+2299,Altavoz Inteligente,Ropa,206.56
+2300,Esterilla de Yoga,Electrónica,647.77
+2301,Cámara Digital,Libros,791.51
+2302,Tablet,Electrónica,969.41
+2303,Sofá,Libros,478.39
+2304,Consola de Videojuegos,Ropa,306.5
+2305,Raqueta de Tenis,Electrónica,14.82
+2306,Libro de Cocina,Deportes,538.75
+2307,Esterilla de Yoga,Libros,175.06
+2308,Misterio,Deportes,918.53
+2309,Balón de Fútbol,Libros,161.06
+2310,Disco Duro Externo,Deportes,164.66
+2311,Gorra,Libros,830.17
+2312,Calcetines,Deportes,18.18
+2313,Guantes de Boxeo,Deportes,186.15
+2314,Consola de Videojuegos,Deportes,281.14
+2315,Novela de Ficción,Libros,189.21
+2316,Cámara Digital,Electrónica,134.3
+2317,Cama,Libros,49.5
+2318,Novela de Ficción,Deportes,288.26
+2319,Pantalón Vaquero,Libros,461.02
+2320,Vestido,Deportes,965.89
+2321,Toalla de Microfibra,Electrónica,736.5
+2322,Cámara Digital,Libros,561.34
+2323,Biografía,Electrónica,591.8
+2324,Misterio,Electrónica,502.25
+2325,Gorra,Ropa,44.03
+2326,Traje de Baño,Electrónica,477.58
+2327,Toalla de Microfibra,Libros,234.94
+2328,Consola de Videojuegos,Libros,747.28
+2329,Libro de Cocina,Hogar,376.25
+2330,Vestido,Deportes,74.56
+2331,Libro Infantil,Ropa,907.46
+2332,Balón de Fútbol,Hogar,867.32
+2333,Gorra,Ropa,611.54
+2334,Altavoz Inteligente,Ropa,587.16
+2335,Romance,Ropa,340.57
+2336,Botas de Senderismo,Deportes,832.0
+2337,Cuerda de Saltar,Hogar,305.4
+2338,Raqueta de Tenis,Electrónica,450.91
+2339,Calcetines,Hogar,108.5
+2340,Sofá,Deportes,662.53
+2341,Cámara Digital,Ropa,551.67
+2342,Chaqueta,Deportes,441.91
+2343,Cámara Digital,Electrónica,944.56
+2344,Vajilla,Hogar,642.42
+2345,Jersey,Electrónica,838.25
+2346,Camiseta,Electrónica,988.77
+2347,Misterio,Libros,662.26
+2348,Guantes de Boxeo,Hogar,593.42
+2349,Raqueta de Tenis,Libros,938.62
+2350,Novela de Ficción,Ropa,464.73
+2351,Espejo,Libros,329.36
+2352,Ciencia Ficción,Hogar,143.33
+2353,Alfombra,Ropa,467.12
+2354,Cámara Digital,Libros,928.81
+2355,Zapatillas Deportivas,Ropa,585.85
+2356,Bufanda,Libros,906.02
+2357,Bicicleta de Montaña,Hogar,341.83
+2358,Tablet,Libros,473.9
+2359,Chaqueta,Electrónica,724.82
+2360,Toalla de Microfibra,Hogar,62.88
+2361,Tablet,Hogar,212.9
+2362,Armario,Deportes,154.84
+2363,Poesía,Hogar,20.28
+2364,Alfombra,Deportes,972.05
+2365,Calcetines,Ropa,55.08
+2366,Romance,Deportes,724.12
+2367,Lámpara,Hogar,344.87
+2368,Vestido,Libros,406.96
+2369,Raqueta de Tenis,Libros,944.44
+2370,Silla,Ropa,99.38
+2371,Toalla de Microfibra,Electrónica,980.48
+2372,Cama,Ropa,121.17
+2373,Biografía,Libros,30.16
+2374,Mancuernas,Ropa,334.64
+2375,Misterio,Ropa,919.21
+2376,Sofá,Deportes,344.86
+2377,Misterio,Deportes,125.99
+2378,Chaqueta,Electrónica,316.79
+2379,Bicicleta de Montaña,Libros,646.23
+2380,Gorra,Ropa,833.1
+2381,Misterio,Deportes,197.81
+2382,Cámara Digital,Hogar,389.51
+2383,Bufanda,Ropa,140.17
+2384,Toalla de Microfibra,Libros,448.27
+2385,Esterilla de Yoga,Deportes,82.94
+2386,Calcetines,Deportes,639.19
+2387,Alfombra,Libros,973.46
+2388,Cama,Electrónica,995.63
+2389,Ciencia Ficción,Deportes,673.7
+2390,Laptop,Libros,330.07
+2391,Misterio,Electrónica,963.1
+2392,Romance,Libros,640.37
+2393,Tablet,Electrónica,466.12
+2394,Sofá,Hogar,406.75
+2395,Televisor LED,Electrónica,415.45
+2396,Mancuernas,Libros,782.13
+2397,Bicicleta de Montaña,Electrónica,622.94
+2398,Cama,Ropa,986.92
+2399,Toalla de Microfibra,Deportes,948.5
+2400,Poesía,Deportes,440.49
+2401,Televisor LED,Electrónica,645.06
+2402,Libro Infantil,Hogar,302.84
+2403,Traje de Baño,Hogar,368.24
+2404,Camiseta,Ropa,89.45
+2405,Libro de Cocina,Libros,950.66
+2406,Toalla de Microfibra,Ropa,593.13
+2407,Cortinas,Hogar,114.6
+2408,Televisor LED,Electrónica,354.72
+2409,Vestido,Libros,661.14
+2410,Pantalón Vaquero,Electrónica,54.78
+2411,Vajilla,Libros,824.47
+2412,Romance,Libros,87.91
+2413,Televisor LED,Deportes,693.65
+2414,Cortinas,Libros,445.53
+2415,Alfombra,Electrónica,967.89
+2416,Mancuernas,Libros,563.12
+2417,Botas de Senderismo,Ropa,512.43
+2418,Smartphone,Ropa,107.05
+2419,Armario,Electrónica,336.56
+2420,Tablet,Hogar,370.77
+2421,Silla,Deportes,629.64
+2422,Guantes de Boxeo,Electrónica,460.5
+2423,Cámara Digital,Hogar,962.37
+2424,Poesía,Hogar,154.69
+2425,Smartwatch,Hogar,226.39
+2426,Bufanda,Libros,518.21
+2427,Cortinas,Deportes,788.22
+2428,Lámpara,Hogar,366.76
+2429,Bicicleta de Montaña,Electrónica,559.9
+2430,Tablet,Ropa,116.48
+2431,Laptop,Hogar,105.72
+2432,Esterilla de Yoga,Electrónica,566.66
+2433,Chaqueta,Deportes,705.95
+2434,Televisor LED,Ropa,932.53
+2435,Mesa de Comedor,Electrónica,527.16
+2436,Pantalón Vaquero,Ropa,857.26
+2437,Mesa de Comedor,Deportes,552.91
+2438,Smartphone,Electrónica,243.01
+2439,Espejo,Deportes,857.06
+2440,Mancuernas,Libros,151.89
+2441,Vajilla,Hogar,333.79
+2442,Esterilla de Yoga,Libros,481.86
+2443,Silla,Libros,314.66
+2444,Romance,Deportes,767.79
+2445,Romance,Electrónica,845.96
+2446,Smartphone,Hogar,655.37
+2447,Auriculares Bluetooth,Deportes,342.59
+2448,Libro Infantil,Libros,697.29
+2449,Smartphone,Hogar,217.12
+2450,Thriller,Libros,178.6
+2451,Alfombra,Deportes,637.98
+2452,Silla,Ropa,784.17
+2453,Jersey,Electrónica,778.98
+2454,Cortinas,Hogar,743.8
+2455,Guantes de Boxeo,Hogar,419.61
+2456,Cama,Deportes,688.52
+2457,Gorra,Electrónica,339.17
+2458,Bicicleta de Montaña,Libros,535.53
+2459,Camiseta,Electrónica,932.65
+2460,Smartwatch,Ropa,592.52
+2461,Romance,Electrónica,344.71
+2462,Alfombra,Hogar,733.03
+2463,Libro de Historia,Libros,483.11
+2464,Libro de Historia,Deportes,848.89
+2465,Esterilla de Yoga,Deportes,377.99
+2466,Bufanda,Deportes,949.84
+2467,Altavoz Inteligente,Deportes,913.59
+2468,Libro de Historia,Hogar,287.22
+2469,Libro de Cocina,Ropa,86.71
+2470,Guantes de Boxeo,Libros,857.04
+2471,Cama,Deportes,808.36
+2472,Altavoz Inteligente,Libros,635.31
+2473,Zapatillas Deportivas,Libros,491.55
+2474,Jersey,Deportes,719.62
+2475,Balón de Fútbol,Deportes,253.2
+2476,Pantalón Vaquero,Deportes,729.32
+2477,Smartwatch,Hogar,238.47
+2478,Calcetines,Hogar,825.1
+2479,Silla,Libros,352.31
+2480,Chaqueta,Hogar,935.47
+2481,Cama,Ropa,232.63
+2482,Botas de Senderismo,Electrónica,533.89
+2483,Pantalón Vaquero,Hogar,326.95
+2484,Ciencia Ficción,Hogar,245.93
+2485,Thriller,Ropa,358.28
+2486,Cuerda de Saltar,Libros,538.22
+2487,Biografía,Electrónica,324.05
+2488,Balón de Fútbol,Electrónica,110.04
+2489,Lámpara,Libros,966.03
+2490,Mesa de Comedor,Libros,677.11
+2491,Calcetines,Libros,213.56
+2492,Gorra,Hogar,243.21
+2493,Romance,Electrónica,349.24
+2494,Poesía,Electrónica,550.41
+2495,Balón de Fútbol,Deportes,892.67
+2496,Cuerda de Saltar,Electrónica,608.41
+2497,Toalla de Microfibra,Hogar,167.3
+2498,Jersey,Ropa,725.2
+2499,Camiseta,Electrónica,191.9
+2500,Traje de Baño,Electrónica,921.91
+2501,Disco Duro Externo,Electrónica,377.96
+2502,Biografía,Deportes,259.46
+2503,Altavoz Inteligente,Hogar,456.23
+2504,Armario,Electrónica,471.8
+2505,Guantes de Boxeo,Electrónica,928.59
+2506,Tablet,Deportes,575.28
+2507,Lámpara,Ropa,44.82
+2508,Silla,Ropa,853.83
+2509,Silla,Libros,865.44
+2510,Espejo,Electrónica,294.91
+2511,Libro Infantil,Electrónica,944.91
+2512,Poesía,Ropa,843.49
+2513,Cortinas,Libros,760.98
+2514,Espejo,Electrónica,310.7
+2515,Libro Infantil,Libros,718.93
+2516,Alfombra,Electrónica,155.24
+2517,Consola de Videojuegos,Ropa,905.4
+2518,Ciencia Ficción,Deportes,564.51
+2519,Camiseta,Ropa,481.37
+2520,Novela de Ficción,Electrónica,851.64
+2521,Biografía,Deportes,248.55
+2522,Camiseta,Libros,237.35
+2523,Pantalón Vaquero,Electrónica,213.24
+2524,Cámara Digital,Electrónica,551.87
+2525,Espejo,Electrónica,890.93
+2526,Cortinas,Libros,324.16
+2527,Laptop,Ropa,81.83
+2528,Guantes de Boxeo,Hogar,677.71
+2529,Traje de Baño,Libros,147.15
+2530,Silla,Libros,645.34
+2531,Biografía,Ropa,259.07
+2532,Alfombra,Ropa,203.87
+2533,Misterio,Libros,573.67
+2534,Zapatillas Deportivas,Ropa,669.58
+2535,Libro de Historia,Libros,755.73
+2536,Camiseta,Deportes,593.02
+2537,Thriller,Deportes,697.53
+2538,Chaqueta,Electrónica,971.46
+2539,Balón de Fútbol,Ropa,137.11
+2540,Bicicleta de Montaña,Hogar,340.62
+2541,Tablet,Libros,913.06
+2542,Libro de Historia,Electrónica,123.97
+2543,Chaqueta,Hogar,590.49
+2544,Raqueta de Tenis,Libros,260.91
+2545,Tablet,Electrónica,499.93
+2546,Botas de Senderismo,Electrónica,232.9
+2547,Romance,Deportes,916.26
+2548,Balón de Fútbol,Ropa,316.02
+2549,Mesa de Comedor,Electrónica,457.69
+2550,Romance,Electrónica,962.09
+2551,Calcetines,Deportes,10.16
+2552,Pelota de Baloncesto,Electrónica,242.37
+2553,Calcetines,Electrónica,803.27
+2554,Guantes de Boxeo,Deportes,552.45
+2555,Televisor LED,Libros,913.52
+2556,Cortinas,Hogar,27.25
+2557,Toalla de Microfibra,Electrónica,680.15
+2558,Espejo,Ropa,131.57
+2559,Alfombra,Libros,379.35
+2560,Vestido,Hogar,732.37
+2561,Thriller,Libros,692.18
+2562,Lámpara,Deportes,557.6
+2563,Traje de Baño,Libros,578.08
+2564,Raqueta de Tenis,Deportes,939.03
+2565,Libro Infantil,Electrónica,243.03
+2566,Guantes de Boxeo,Electrónica,611.44
+2567,Thriller,Ropa,606.27
+2568,Guantes de Boxeo,Electrónica,70.74
+2569,Poesía,Electrónica,483.95
+2570,Jersey,Libros,41.72
+2571,Smartwatch,Electrónica,75.27
+2572,Raqueta de Tenis,Hogar,615.77
+2573,Bicicleta de Montaña,Libros,432.59
+2574,Cama,Deportes,389.3
+2575,Libro de Cocina,Electrónica,727.19
+2576,Televisor LED,Deportes,707.41
+2577,Esterilla de Yoga,Electrónica,912.36
+2578,Smartphone,Electrónica,400.06
+2579,Misterio,Ropa,200.91
+2580,Altavoz Inteligente,Ropa,654.59
+2581,Bicicleta de Montaña,Deportes,74.51
+2582,Libro de Cocina,Deportes,140.33
+2583,Consola de Videojuegos,Libros,177.79
+2584,Tablet,Electrónica,488.16
+2585,Pelota de Baloncesto,Electrónica,696.82
+2586,Raqueta de Tenis,Deportes,359.04
+2587,Libro Infantil,Deportes,409.24
+2588,Altavoz Inteligente,Electrónica,173.21
+2589,Armario,Deportes,978.71
+2590,Jersey,Libros,10.94
+2591,Libro de Historia,Libros,533.58
+2592,Cama,Deportes,510.16
+2593,Cuerda de Saltar,Libros,592.49
+2594,Balón de Fútbol,Hogar,178.46
+2595,Biografía,Ropa,343.27
+2596,Consola de Videojuegos,Libros,89.56
+2597,Cuerda de Saltar,Deportes,635.77
+2598,Thriller,Ropa,423.03
+2599,Libro de Historia,Libros,150.45
+2600,Altavoz Inteligente,Electrónica,673.01
+2601,Bicicleta de Montaña,Electrónica,784.81
+2602,Traje de Baño,Hogar,441.5
+2603,Chaqueta,Hogar,59.53
+2604,Cortinas,Hogar,138.82
+2605,Lámpara,Electrónica,877.38
+2606,Vajilla,Libros,341.6
+2607,Bufanda,Ropa,600.4
+2608,Mesa de Comedor,Hogar,895.56
+2609,Gorra,Deportes,346.27
+2610,Sofá,Ropa,53.81
+2611,Toalla de Microfibra,Libros,46.1
+2612,Bufanda,Hogar,551.71
+2613,Chaqueta,Electrónica,135.76
+2614,Romance,Electrónica,828.87
+2615,Cortinas,Deportes,705.34
+2616,Libro de Historia,Hogar,598.08
+2617,Silla,Ropa,233.69
+2618,Mancuernas,Deportes,678.66
+2619,Ciencia Ficción,Libros,921.61
+2620,Sofá,Ropa,876.22
+2621,Smartwatch,Libros,113.07
+2622,Chaqueta,Deportes,623.24
+2623,Biografía,Deportes,812.84
+2624,Botas de Senderismo,Ropa,184.51
+2625,Pantalón Vaquero,Hogar,252.89
+2626,Smartphone,Libros,455.92
+2627,Tablet,Deportes,502.1
+2628,Raqueta de Tenis,Electrónica,162.71
+2629,Cama,Ropa,343.04
+2630,Smartwatch,Electrónica,959.37
+2631,Alfombra,Electrónica,40.7
+2632,Televisor LED,Deportes,827.0
+2633,Disco Duro Externo,Hogar,913.7
+2634,Toalla de Microfibra,Deportes,62.88
+2635,Pantalón Vaquero,Hogar,303.72
+2636,Zapatillas Deportivas,Hogar,715.83
+2637,Cámara Digital,Hogar,412.57
+2638,Balón de Fútbol,Libros,966.95
+2639,Toalla de Microfibra,Libros,143.67
+2640,Cuerda de Saltar,Ropa,501.74
+2641,Poesía,Libros,712.78
+2642,Silla,Electrónica,358.61
+2643,Toalla de Microfibra,Libros,150.3
+2644,Balón de Fútbol,Electrónica,548.89
+2645,Alfombra,Ropa,893.6
+2646,Disco Duro Externo,Libros,701.66
+2647,Libro de Cocina,Electrónica,606.68
+2648,Novela de Ficción,Hogar,101.53
+2649,Armario,Libros,71.62
+2650,Novela de Ficción,Hogar,439.79
+2651,Cama,Deportes,353.62
+2652,Vajilla,Ropa,117.51
+2653,Novela de Ficción,Deportes,889.64
+2654,Pelota de Baloncesto,Ropa,171.74
+2655,Mesa de Comedor,Electrónica,57.15
+2656,Chaqueta,Ropa,585.5
+2657,Altavoz Inteligente,Libros,153.95
+2658,Smartphone,Libros,59.75
+2659,Vajilla,Hogar,863.57
+2660,Altavoz Inteligente,Deportes,289.81
+2661,Mesa de Comedor,Hogar,241.93
+2662,Cuerda de Saltar,Libros,730.36
+2663,Camiseta,Hogar,869.13
+2664,Vestido,Hogar,136.87
+2665,Armario,Libros,418.15
+2666,Camiseta,Ropa,522.31
+2667,Smartwatch,Libros,770.38
+2668,Pelota de Baloncesto,Libros,713.59
+2669,Biografía,Deportes,872.46
+2670,Poesía,Electrónica,557.06
+2671,Libro Infantil,Ropa,35.64
+2672,Botas de Senderismo,Hogar,932.12
+2673,Libro de Historia,Ropa,225.68
+2674,Jersey,Electrónica,201.45
+2675,Guantes de Boxeo,Ropa,574.74
+2676,Misterio,Hogar,399.68
+2677,Cámara Digital,Libros,950.31
+2678,Lámpara,Ropa,167.88
+2679,Biografía,Hogar,202.05
+2680,Televisor LED,Ropa,195.43
+2681,Vajilla,Ropa,53.24
+2682,Vajilla,Electrónica,22.21
+2683,Auriculares Bluetooth,Electrónica,227.0
+2684,Poesía,Electrónica,956.52
+2685,Poesía,Ropa,337.21
+2686,Misterio,Deportes,988.67
+2687,Altavoz Inteligente,Libros,727.82
+2688,Novela de Ficción,Electrónica,779.41
+2689,Chaqueta,Libros,863.77
+2690,Traje de Baño,Deportes,904.9
+2691,Libro de Historia,Ropa,526.12
+2692,Smartphone,Libros,765.29
+2693,Jersey,Deportes,990.21
+2694,Cortinas,Ropa,983.48
+2695,Tablet,Deportes,728.41
+2696,Altavoz Inteligente,Electrónica,876.3
+2697,Botas de Senderismo,Ropa,764.79
+2698,Zapatillas Deportivas,Deportes,543.23
+2699,Botas de Senderismo,Libros,559.09
+2700,Altavoz Inteligente,Ropa,143.4
+2701,Auriculares Bluetooth,Libros,519.17
+2702,Televisor LED,Ropa,242.61
+2703,Poesía,Ropa,684.38
+2704,Consola de Videojuegos,Hogar,126.98
+2705,Disco Duro Externo,Hogar,27.33
+2706,Novela de Ficción,Hogar,524.09
+2707,Toalla de Microfibra,Ropa,293.65
+2708,Altavoz Inteligente,Ropa,401.17
+2709,Vestido,Libros,223.15
+2710,Cortinas,Libros,271.89
+2711,Mesa de Comedor,Hogar,104.43
+2712,Cuerda de Saltar,Libros,580.41
+2713,Espejo,Ropa,965.98
+2714,Mancuernas,Ropa,270.03
+2715,Laptop,Deportes,979.56
+2716,Jersey,Deportes,486.12
+2717,Cuerda de Saltar,Electrónica,188.91
+2718,Auriculares Bluetooth,Electrónica,216.01
+2719,Novela de Ficción,Ropa,481.87
+2720,Romance,Hogar,524.22
+2721,Biografía,Deportes,513.53
+2722,Bufanda,Electrónica,297.99
+2723,Sofá,Ropa,755.27
+2724,Gorra,Electrónica,485.84
+2725,Vajilla,Libros,838.63
+2726,Zapatillas Deportivas,Deportes,747.67
+2727,Libro Infantil,Deportes,462.6
+2728,Esterilla de Yoga,Libros,264.44
+2729,Calcetines,Ropa,544.81
+2730,Biografía,Libros,410.45
+2731,Botas de Senderismo,Hogar,971.02
+2732,Poesía,Deportes,715.81
+2733,Laptop,Libros,730.16
+2734,Auriculares Bluetooth,Libros,73.37
+2735,Cortinas,Libros,871.38
+2736,Toalla de Microfibra,Hogar,337.64
+2737,Calcetines,Ropa,697.69
+2738,Auriculares Bluetooth,Hogar,443.6
+2739,Cama,Deportes,377.13
+2740,Tablet,Deportes,28.64
+2741,Mancuernas,Deportes,378.99
+2742,Esterilla de Yoga,Deportes,132.01
+2743,Gorra,Ropa,988.62
+2744,Ciencia Ficción,Hogar,343.11
+2745,Laptop,Ropa,300.25
+2746,Espejo,Ropa,446.48
+2747,Esterilla de Yoga,Hogar,115.35
+2748,Bicicleta de Montaña,Hogar,273.8
+2749,Biografía,Ropa,329.39
+2750,Auriculares Bluetooth,Electrónica,46.69
+2751,Smartphone,Hogar,795.93
+2752,Botas de Senderismo,Electrónica,172.64
+2753,Traje de Baño,Electrónica,524.44
+2754,Libro de Cocina,Hogar,530.09
+2755,Disco Duro Externo,Libros,273.44
+2756,Bicicleta de Montaña,Deportes,949.87
+2757,Laptop,Deportes,516.71
+2758,Raqueta de Tenis,Deportes,652.71
+2759,Cama,Libros,762.24
+2760,Zapatillas Deportivas,Hogar,266.12
+2761,Traje de Baño,Hogar,396.98
+2762,Chaqueta,Deportes,466.11
+2763,Silla,Hogar,660.79
+2764,Toalla de Microfibra,Libros,698.63
+2765,Sofá,Electrónica,667.57
+2766,Balón de Fútbol,Ropa,101.95
+2767,Libro de Cocina,Libros,84.45
+2768,Guantes de Boxeo,Deportes,255.11
+2769,Auriculares Bluetooth,Libros,249.64
+2770,Altavoz Inteligente,Libros,651.76
+2771,Espejo,Hogar,39.49
+2772,Cámara Digital,Deportes,691.48
+2773,Silla,Hogar,362.73
+2774,Smartwatch,Electrónica,160.85
+2775,Cámara Digital,Ropa,45.22
+2776,Libro de Historia,Deportes,502.69
+2777,Alfombra,Deportes,262.21
+2778,Cama,Hogar,722.08
+2779,Alfombra,Deportes,688.57
+2780,Cámara Digital,Ropa,152.58
+2781,Mancuernas,Libros,860.63
+2782,Pelota de Baloncesto,Libros,306.4
+2783,Libro de Historia,Deportes,935.37
+2784,Raqueta de Tenis,Libros,607.96
+2785,Libro de Cocina,Deportes,122.9
+2786,Romance,Ropa,844.6
+2787,Disco Duro Externo,Electrónica,843.34
+2788,Traje de Baño,Hogar,639.46
+2789,Cuerda de Saltar,Hogar,180.05
+2790,Smartphone,Ropa,177.81
+2791,Calcetines,Deportes,530.54
+2792,Televisor LED,Hogar,23.88
+2793,Altavoz Inteligente,Hogar,981.87
+2794,Sofá,Deportes,229.44
+2795,Traje de Baño,Ropa,776.8
+2796,Laptop,Ropa,998.85
+2797,Misterio,Deportes,289.68
+2798,Cama,Ropa,24.71
+2799,Libro de Historia,Deportes,848.69
+2800,Cuerda de Saltar,Libros,657.63
+2801,Pelota de Baloncesto,Electrónica,485.02
+2802,Botas de Senderismo,Ropa,798.6
+2803,Televisor LED,Hogar,541.28
+2804,Disco Duro Externo,Deportes,460.83
+2805,Smartphone,Libros,461.6
+2806,Libro Infantil,Electrónica,96.86
+2807,Misterio,Libros,86.07
+2808,Cámara Digital,Ropa,833.21
+2809,Misterio,Electrónica,856.6
+2810,Botas de Senderismo,Deportes,610.98
+2811,Silla,Electrónica,262.0
+2812,Cortinas,Libros,791.14
+2813,Altavoz Inteligente,Hogar,904.91
+2814,Camiseta,Libros,542.47
+2815,Misterio,Ropa,849.57
+2816,Ciencia Ficción,Electrónica,863.36
+2817,Laptop,Electrónica,671.06
+2818,Libro de Historia,Deportes,957.64
+2819,Pantalón Vaquero,Hogar,462.32
+2820,Armario,Hogar,656.82
+2821,Jersey,Ropa,323.12
+2822,Poesía,Libros,533.75
+2823,Consola de Videojuegos,Deportes,32.47
+2824,Tablet,Deportes,596.08
+2825,Smartphone,Hogar,339.17
+2826,Espejo,Deportes,34.5
+2827,Lámpara,Libros,866.62
+2828,Alfombra,Electrónica,984.19
+2829,Televisor LED,Deportes,989.77
+2830,Esterilla de Yoga,Libros,587.3
+2831,Altavoz Inteligente,Hogar,443.09
+2832,Disco Duro Externo,Hogar,811.48
+2833,Mesa de Comedor,Libros,15.14
+2834,Mancuernas,Electrónica,86.0
+2835,Televisor LED,Ropa,371.66
+2836,Cortinas,Ropa,395.71
+2837,Altavoz Inteligente,Electrónica,88.13
+2838,Balón de Fútbol,Libros,21.06
+2839,Silla,Ropa,724.87
+2840,Tablet,Ropa,31.2
+2841,Guantes de Boxeo,Ropa,580.03
+2842,Altavoz Inteligente,Libros,39.09
+2843,Thriller,Libros,694.03
+2844,Esterilla de Yoga,Ropa,541.09
+2845,Toalla de Microfibra,Hogar,393.88
+2846,Mesa de Comedor,Ropa,947.56
+2847,Botas de Senderismo,Ropa,198.98
+2848,Tablet,Hogar,654.17
+2849,Zapatillas Deportivas,Electrónica,741.21
+2850,Disco Duro Externo,Deportes,613.86
+2851,Toalla de Microfibra,Libros,985.2
+2852,Mesa de Comedor,Deportes,976.14
+2853,Bufanda,Ropa,240.87
+2854,Guantes de Boxeo,Electrónica,439.44
+2855,Espejo,Hogar,497.31
+2856,Cama,Libros,253.42
+2857,Cama,Deportes,951.44
+2858,Jersey,Libros,114.11
+2859,Smartphone,Deportes,31.4
+2860,Zapatillas Deportivas,Electrónica,633.43
+2861,Botas de Senderismo,Hogar,526.71
+2862,Cortinas,Hogar,111.0
+2863,Biografía,Deportes,865.0
+2864,Consola de Videojuegos,Hogar,567.19
+2865,Lámpara,Electrónica,781.56
+2866,Auriculares Bluetooth,Deportes,360.22
+2867,Lámpara,Ropa,675.5
+2868,Mancuernas,Deportes,792.16
+2869,Ciencia Ficción,Deportes,618.47
+2870,Armario,Ropa,377.79
+2871,Altavoz Inteligente,Libros,355.39
+2872,Pantalón Vaquero,Electrónica,85.76
+2873,Esterilla de Yoga,Ropa,214.04
+2874,Traje de Baño,Deportes,931.49
+2875,Silla,Deportes,904.74
+2876,Libro de Historia,Deportes,69.56
+2877,Espejo,Electrónica,179.43
+2878,Novela de Ficción,Hogar,439.4
+2879,Ciencia Ficción,Hogar,250.81
+2880,Tablet,Ropa,250.7
+2881,Alfombra,Deportes,598.55
+2882,Smartphone,Ropa,557.36
+2883,Chaqueta,Ropa,601.29
+2884,Esterilla de Yoga,Electrónica,883.15
+2885,Libro de Cocina,Hogar,539.47
+2886,Altavoz Inteligente,Ropa,360.82
+2887,Pantalón Vaquero,Libros,652.78
+2888,Pantalón Vaquero,Hogar,85.19
+2889,Camiseta,Libros,607.95
+2890,Smartphone,Libros,55.69
+2891,Lámpara,Electrónica,775.7
+2892,Bicicleta de Montaña,Libros,805.66
+2893,Toalla de Microfibra,Ropa,825.65
+2894,Silla,Electrónica,723.26
+2895,Mancuernas,Ropa,214.45
+2896,Pantalón Vaquero,Libros,567.67
+2897,Armario,Ropa,356.46
+2898,Cámara Digital,Libros,594.67
+2899,Libro de Cocina,Electrónica,66.46
+2900,Disco Duro Externo,Libros,618.26
+2901,Smartwatch,Hogar,56.11
+2902,Toalla de Microfibra,Hogar,230.73
+2903,Silla,Electrónica,604.01
+2904,Jersey,Deportes,650.65
+2905,Disco Duro Externo,Deportes,613.64
+2906,Zapatillas Deportivas,Libros,236.04
+2907,Chaqueta,Libros,477.4
+2908,Sofá,Libros,414.52
+2909,Pantalón Vaquero,Deportes,343.38
+2910,Alfombra,Deportes,701.69
+2911,Tablet,Electrónica,913.53
+2912,Calcetines,Libros,448.57
+2913,Smartwatch,Deportes,903.06
+2914,Smartwatch,Deportes,778.13
+2915,Laptop,Libros,552.0
+2916,Libro de Cocina,Electrónica,857.67
+2917,Poesía,Hogar,456.41
+2918,Bicicleta de Montaña,Electrónica,760.18
+2919,Misterio,Libros,612.58
+2920,Libro de Historia,Ropa,293.25
+2921,Silla,Hogar,292.55
+2922,Jersey,Electrónica,258.85
+2923,Libro de Historia,Deportes,645.27
+2924,Esterilla de Yoga,Electrónica,457.9
+2925,Misterio,Electrónica,689.28
+2926,Botas de Senderismo,Deportes,962.44
+2927,Camiseta,Electrónica,53.79
+2928,Smartphone,Deportes,768.26
+2929,Balón de Fútbol,Deportes,171.84
+2930,Mancuernas,Electrónica,859.86
+2931,Camiseta,Electrónica,846.88
+2932,Disco Duro Externo,Libros,437.2
+2933,Silla,Hogar,767.13
+2934,Esterilla de Yoga,Libros,14.61
+2935,Cortinas,Libros,738.44
+2936,Cortinas,Libros,104.86
+2937,Balón de Fútbol,Electrónica,331.08
+2938,Disco Duro Externo,Libros,995.28
+2939,Traje de Baño,Libros,247.38
+2940,Jersey,Hogar,375.07
+2941,Alfombra,Hogar,311.82
+2942,Romance,Libros,172.71
+2943,Novela de Ficción,Libros,847.63
+2944,Tablet,Deportes,825.96
+2945,Lámpara,Libros,607.17
+2946,Cama,Ropa,676.22
+2947,Cama,Electrónica,54.87
+2948,Guantes de Boxeo,Hogar,612.45
+2949,Cámara Digital,Hogar,447.49
+2950,Lámpara,Electrónica,584.06
+2951,Cortinas,Hogar,790.41
+2952,Traje de Baño,Deportes,934.45
+2953,Silla,Libros,917.12
+2954,Alfombra,Electrónica,899.21
+2955,Calcetines,Libros,288.28
+2956,Tablet,Electrónica,212.03
+2957,Smartphone,Ropa,422.78
+2958,Botas de Senderismo,Ropa,516.53
+2959,Smartwatch,Electrónica,728.52
+2960,Balón de Fútbol,Electrónica,724.87
+2961,Biografía,Hogar,564.85
+2962,Toalla de Microfibra,Hogar,773.84
+2963,Altavoz Inteligente,Libros,674.04
+2964,Pelota de Baloncesto,Electrónica,764.96
+2965,Cuerda de Saltar,Libros,571.77
+2966,Lámpara,Hogar,331.34
+2967,Gorra,Hogar,275.74
+2968,Libro de Cocina,Hogar,930.75
+2969,Disco Duro Externo,Ropa,553.9
+2970,Sofá,Libros,255.17
+2971,Traje de Baño,Ropa,382.31
+2972,Traje de Baño,Deportes,231.36
+2973,Esterilla de Yoga,Electrónica,569.12
+2974,Cámara Digital,Hogar,786.62
+2975,Consola de Videojuegos,Deportes,254.61
+2976,Libro de Historia,Electrónica,300.43
+2977,Ciencia Ficción,Libros,152.33
+2978,Libro de Cocina,Deportes,345.13
+2979,Biografía,Deportes,900.78
+2980,Camiseta,Deportes,139.9
+2981,Tablet,Deportes,152.84
+2982,Cámara Digital,Ropa,585.77
+2983,Botas de Senderismo,Deportes,999.23
+2984,Mesa de Comedor,Libros,314.15
+2985,Lámpara,Libros,86.65
+2986,Botas de Senderismo,Libros,332.57
+2987,Armario,Ropa,562.62
+2988,Armario,Electrónica,540.41
+2989,Smartwatch,Libros,683.48
+2990,Raqueta de Tenis,Libros,937.17
+2991,Espejo,Electrónica,314.1
+2992,Thriller,Ropa,619.88
+2993,Mancuernas,Electrónica,41.8
+2994,Misterio,Hogar,543.25
+2995,Smartwatch,Hogar,999.15
+2996,Pelota de Baloncesto,Ropa,640.75
+2997,Botas de Senderismo,Libros,358.23
+2998,Mancuernas,Hogar,231.57
+2999,Calcetines,Ropa,423.84
+3000,Pantalón Vaquero,Electrónica,495.55
+3001,Vestido,Deportes,860.55
+3002,Esterilla de Yoga,Deportes,388.76
+3003,Botas de Senderismo,Electrónica,986.75
+3004,Jersey,Deportes,427.47
+3005,Altavoz Inteligente,Hogar,61.59
+3006,Libro Infantil,Hogar,752.59
+3007,Cuerda de Saltar,Electrónica,601.23
+3008,Calcetines,Libros,908.9
+3009,Auriculares Bluetooth,Ropa,206.11
+3010,Pantalón Vaquero,Electrónica,584.3
+3011,Biografía,Ropa,607.89
+3012,Cama,Deportes,666.26
+3013,Tablet,Libros,174.16
+3014,Novela de Ficción,Hogar,940.49
+3015,Libro de Cocina,Deportes,267.27
+3016,Camiseta,Hogar,878.89
+3017,Auriculares Bluetooth,Libros,104.38
+3018,Biografía,Hogar,347.53
+3019,Poesía,Deportes,559.14
+3020,Mancuernas,Electrónica,266.83
+3021,Raqueta de Tenis,Libros,598.1
+3022,Cámara Digital,Electrónica,992.09
+3023,Balón de Fútbol,Hogar,534.46
+3024,Guantes de Boxeo,Hogar,954.2
+3025,Sofá,Ropa,821.48
+3026,Chaqueta,Deportes,740.26
+3027,Libro de Cocina,Electrónica,500.2
+3028,Libro de Cocina,Electrónica,395.49
+3029,Novela de Ficción,Deportes,204.81
+3030,Raqueta de Tenis,Ropa,966.99
+3031,Lámpara,Electrónica,171.15
+3032,Televisor LED,Hogar,160.28
+3033,Laptop,Ropa,871.66
+3034,Gorra,Hogar,608.18
+3035,Espejo,Libros,824.49
+3036,Poesía,Hogar,153.12
+3037,Mesa de Comedor,Libros,454.32
+3038,Bicicleta de Montaña,Electrónica,28.24
+3039,Biografía,Electrónica,745.93
+3040,Mesa de Comedor,Ropa,134.54
+3041,Tablet,Ropa,831.13
+3042,Laptop,Electrónica,562.06
+3043,Armario,Hogar,430.37
+3044,Libro de Historia,Hogar,778.23
+3045,Lámpara,Deportes,153.25
+3046,Raqueta de Tenis,Deportes,791.65
+3047,Balón de Fútbol,Libros,837.5
+3048,Pantalón Vaquero,Ropa,240.52
+3049,Ciencia Ficción,Ropa,515.1
+3050,Bicicleta de Montaña,Hogar,789.29
+3051,Guantes de Boxeo,Deportes,403.89
+3052,Disco Duro Externo,Ropa,772.93
+3053,Ciencia Ficción,Deportes,467.83
+3054,Gorra,Libros,650.34
+3055,Sofá,Electrónica,867.28
+3056,Calcetines,Deportes,636.31
+3057,Jersey,Hogar,961.6
+3058,Tablet,Ropa,214.16
+3059,Lámpara,Electrónica,729.71
+3060,Calcetines,Ropa,922.36
+3061,Mancuernas,Hogar,602.01
+3062,Toalla de Microfibra,Electrónica,931.16
+3063,Laptop,Ropa,513.98
+3064,Balón de Fútbol,Ropa,554.77
+3065,Guantes de Boxeo,Ropa,288.88
+3066,Vajilla,Electrónica,140.8
+3067,Sofá,Libros,264.08
+3068,Balón de Fútbol,Electrónica,845.99
+3069,Sofá,Hogar,695.12
+3070,Biografía,Hogar,638.7
+3071,Laptop,Ropa,285.85
+3072,Guantes de Boxeo,Electrónica,129.08
+3073,Sofá,Libros,557.8
+3074,Laptop,Hogar,740.67
+3075,Laptop,Electrónica,235.79
+3076,Vajilla,Deportes,625.19
+3077,Espejo,Libros,553.61
+3078,Vajilla,Deportes,101.3
+3079,Gorra,Deportes,679.3
+3080,Pelota de Baloncesto,Deportes,823.11
+3081,Armario,Deportes,627.68
+3082,Consola de Videojuegos,Electrónica,485.67
+3083,Cámara Digital,Hogar,148.4
+3084,Gorra,Hogar,918.94
+3085,Traje de Baño,Electrónica,818.64
+3086,Toalla de Microfibra,Ropa,14.99
+3087,Silla,Deportes,910.97
+3088,Cuerda de Saltar,Ropa,977.36
+3089,Altavoz Inteligente,Electrónica,113.62
+3090,Novela de Ficción,Electrónica,76.55
+3091,Libro de Historia,Libros,956.34
+3092,Raqueta de Tenis,Ropa,605.47
+3093,Espejo,Libros,882.0
+3094,Disco Duro Externo,Libros,385.86
+3095,Calcetines,Deportes,652.07
+3096,Poesía,Hogar,344.61
+3097,Misterio,Libros,805.25
+3098,Armario,Deportes,80.87
+3099,Tablet,Libros,519.94
+3100,Pantalón Vaquero,Ropa,912.67
+3101,Ciencia Ficción,Deportes,712.02
+3102,Vajilla,Deportes,17.35
+3103,Toalla de Microfibra,Hogar,952.86
+3104,Camiseta,Libros,414.85
+3105,Smartphone,Libros,321.83
+3106,Smartwatch,Electrónica,135.98
+3107,Ciencia Ficción,Hogar,87.86
+3108,Laptop,Ropa,709.98
+3109,Zapatillas Deportivas,Hogar,279.55
+3110,Lámpara,Ropa,275.12
+3111,Consola de Videojuegos,Hogar,570.47
+3112,Auriculares Bluetooth,Deportes,852.71
+3113,Balón de Fútbol,Deportes,146.73
+3114,Pelota de Baloncesto,Hogar,892.72
+3115,Auriculares Bluetooth,Electrónica,354.78
+3116,Poesía,Ropa,403.17
+3117,Raqueta de Tenis,Electrónica,675.98
+3118,Armario,Hogar,602.06
+3119,Thriller,Ropa,731.37
+3120,Consola de Videojuegos,Deportes,67.78
+3121,Calcetines,Libros,581.94
+3122,Guantes de Boxeo,Deportes,578.56
+3123,Esterilla de Yoga,Ropa,696.98
+3124,Televisor LED,Hogar,660.13
+3125,Bufanda,Deportes,64.17
+3126,Lámpara,Deportes,929.02
+3127,Libro de Cocina,Ropa,424.82
+3128,Espejo,Electrónica,923.27
+3129,Vestido,Electrónica,267.75
+3130,Novela de Ficción,Deportes,93.33
+3131,Libro de Historia,Ropa,518.11
+3132,Raqueta de Tenis,Electrónica,809.77
+3133,Thriller,Libros,274.87
+3134,Botas de Senderismo,Deportes,376.93
+3135,Chaqueta,Libros,233.24
+3136,Cortinas,Ropa,863.69
+3137,Cuerda de Saltar,Ropa,731.37
+3138,Alfombra,Electrónica,561.59
+3139,Thriller,Deportes,747.41
+3140,Vestido,Libros,332.45
+3141,Esterilla de Yoga,Electrónica,710.15
+3142,Smartwatch,Deportes,929.02
+3143,Poesía,Electrónica,162.35
+3144,Silla,Hogar,139.76
+3145,Thriller,Ropa,943.15
+3146,Raqueta de Tenis,Electrónica,707.98
+3147,Consola de Videojuegos,Deportes,862.85
+3148,Chaqueta,Ropa,663.83
+3149,Guantes de Boxeo,Libros,281.34
+3150,Libro de Cocina,Electrónica,89.08
+3151,Toalla de Microfibra,Electrónica,817.03
+3152,Consola de Videojuegos,Libros,525.95
+3153,Armario,Ropa,137.16
+3154,Consola de Videojuegos,Deportes,181.08
+3155,Misterio,Hogar,883.68
+3156,Mesa de Comedor,Electrónica,132.82
+3157,Disco Duro Externo,Hogar,715.9
+3158,Libro de Cocina,Deportes,985.89
+3159,Chaqueta,Hogar,192.64
+3160,Mesa de Comedor,Hogar,122.37
+3161,Armario,Ropa,446.98
+3162,Guantes de Boxeo,Ropa,220.12
+3163,Disco Duro Externo,Ropa,508.54
+3164,Cortinas,Hogar,10.46
+3165,Cuerda de Saltar,Deportes,988.19
+3166,Guantes de Boxeo,Ropa,914.89
+3167,Bufanda,Libros,868.25
+3168,Chaqueta,Libros,800.28
+3169,Vestido,Ropa,144.94
+3170,Gorra,Deportes,515.17
+3171,Espejo,Ropa,479.51
+3172,Cuerda de Saltar,Deportes,59.17
+3173,Camiseta,Deportes,258.69
+3174,Alfombra,Libros,399.56
+3175,Armario,Electrónica,125.86
+3176,Biografía,Libros,179.95
+3177,Tablet,Electrónica,502.87
+3178,Jersey,Hogar,183.13
+3179,Libro de Cocina,Ropa,405.11
+3180,Thriller,Ropa,674.09
+3181,Mancuernas,Electrónica,242.02
+3182,Pantalón Vaquero,Hogar,470.26
+3183,Televisor LED,Electrónica,726.69
+3184,Biografía,Deportes,848.43
+3185,Raqueta de Tenis,Electrónica,411.21
+3186,Romance,Ropa,229.83
+3187,Consola de Videojuegos,Libros,852.35
+3188,Guantes de Boxeo,Deportes,869.45
+3189,Bicicleta de Montaña,Ropa,714.86
+3190,Vestido,Ropa,351.26
+3191,Chaqueta,Electrónica,798.88
+3192,Cama,Ropa,32.32
+3193,Camiseta,Electrónica,667.0
+3194,Alfombra,Deportes,404.06
+3195,Misterio,Ropa,491.45
+3196,Altavoz Inteligente,Ropa,615.28
+3197,Botas de Senderismo,Electrónica,230.02
+3198,Auriculares Bluetooth,Libros,323.77
+3199,Smartwatch,Libros,269.5
+3200,Consola de Videojuegos,Electrónica,850.94
+3201,Thriller,Electrónica,116.68
+3202,Televisor LED,Libros,458.22
+3203,Cama,Hogar,68.13
+3204,Laptop,Libros,258.11
+3205,Espejo,Deportes,549.89
+3206,Raqueta de Tenis,Libros,455.94
+3207,Armario,Libros,973.1
+3208,Espejo,Deportes,854.42
+3209,Gorra,Hogar,698.49
+3210,Pantalón Vaquero,Ropa,773.5
+3211,Poesía,Electrónica,719.96
+3212,Camiseta,Electrónica,255.88
+3213,Consola de Videojuegos,Deportes,164.95
+3214,Vajilla,Libros,99.64
+3215,Espejo,Hogar,410.31
+3216,Vajilla,Deportes,893.54
+3217,Televisor LED,Libros,616.87
+3218,Raqueta de Tenis,Libros,179.04
+3219,Biografía,Hogar,932.74
+3220,Libro de Historia,Deportes,587.45
+3221,Silla,Libros,108.09
+3222,Biografía,Libros,128.52
+3223,Romance,Deportes,870.15
+3224,Romance,Ropa,707.3
+3225,Cuerda de Saltar,Hogar,34.91
+3226,Esterilla de Yoga,Deportes,438.98
+3227,Alfombra,Electrónica,725.9
+3228,Libro de Cocina,Deportes,122.05
+3229,Laptop,Libros,971.68
+3230,Romance,Ropa,397.14
+3231,Vajilla,Deportes,117.7
+3232,Biografía,Deportes,751.57
+3233,Laptop,Deportes,405.62
+3234,Armario,Deportes,162.86
+3235,Balón de Fútbol,Libros,11.89
+3236,Mancuernas,Hogar,466.94
+3237,Laptop,Libros,832.05
+3238,Smartphone,Ropa,156.97
+3239,Smartphone,Hogar,435.83
+3240,Gorra,Ropa,596.4
+3241,Espejo,Hogar,294.06
+3242,Vestido,Deportes,856.36
+3243,Cortinas,Hogar,528.35
+3244,Libro de Cocina,Ropa,791.78
+3245,Laptop,Deportes,186.42
+3246,Misterio,Ropa,918.87
+3247,Libro de Cocina,Deportes,971.77
+3248,Libro de Cocina,Libros,382.93
+3249,Camiseta,Deportes,421.53
+3250,Botas de Senderismo,Ropa,286.1
+3251,Disco Duro Externo,Electrónica,275.5
+3252,Calcetines,Libros,662.59
+3253,Cama,Libros,196.09
+3254,Vajilla,Ropa,120.39
+3255,Poesía,Hogar,995.01
+3256,Armario,Ropa,214.28
+3257,Poesía,Ropa,225.77
+3258,Silla,Hogar,731.45
+3259,Balón de Fútbol,Ropa,671.06
+3260,Cama,Ropa,42.74
+3261,Pantalón Vaquero,Libros,829.12
+3262,Traje de Baño,Electrónica,213.38
+3263,Mesa de Comedor,Ropa,532.74
+3264,Traje de Baño,Hogar,638.45
+3265,Mesa de Comedor,Hogar,487.11
+3266,Zapatillas Deportivas,Libros,796.28
+3267,Consola de Videojuegos,Libros,432.0
+3268,Disco Duro Externo,Libros,246.54
+3269,Pantalón Vaquero,Deportes,630.02
+3270,Misterio,Ropa,728.72
+3271,Libro de Historia,Hogar,629.13
+3272,Guantes de Boxeo,Libros,251.43
+3273,Chaqueta,Electrónica,117.55
+3274,Libro Infantil,Electrónica,399.78
+3275,Libro de Historia,Libros,694.06
+3276,Esterilla de Yoga,Libros,451.01
+3277,Bicicleta de Montaña,Hogar,181.58
+3278,Novela de Ficción,Electrónica,648.15
+3279,Sofá,Libros,876.72
+3280,Mancuernas,Deportes,808.06
+3281,Bufanda,Ropa,468.05
+3282,Guantes de Boxeo,Deportes,586.65
+3283,Cortinas,Ropa,382.8
+3284,Traje de Baño,Deportes,452.63
+3285,Poesía,Ropa,268.96
+3286,Mancuernas,Hogar,597.5
+3287,Vajilla,Libros,866.02
+3288,Romance,Deportes,946.09
+3289,Disco Duro Externo,Ropa,843.15
+3290,Cama,Electrónica,555.36
+3291,Toalla de Microfibra,Hogar,121.63
+3292,Mesa de Comedor,Deportes,732.46
+3293,Poesía,Deportes,712.84
+3294,Traje de Baño,Hogar,563.97
+3295,Cámara Digital,Deportes,663.25
+3296,Raqueta de Tenis,Hogar,546.7
+3297,Televisor LED,Hogar,623.02
+3298,Libro de Cocina,Electrónica,38.52
+3299,Gorra,Hogar,831.76
+3300,Vajilla,Electrónica,611.42
+3301,Jersey,Libros,952.49
+3302,Novela de Ficción,Deportes,359.71
+3303,Zapatillas Deportivas,Hogar,730.94
+3304,Libro de Historia,Libros,292.32
+3305,Pelota de Baloncesto,Ropa,34.09
+3306,Altavoz Inteligente,Hogar,330.92
+3307,Televisor LED,Ropa,554.34
+3308,Vestido,Ropa,813.8
+3309,Jersey,Electrónica,436.78
+3310,Armario,Libros,563.16
+3311,Novela de Ficción,Deportes,112.79
+3312,Chaqueta,Electrónica,454.89
+3313,Traje de Baño,Electrónica,606.18
+3314,Smartwatch,Deportes,858.92
+3315,Laptop,Ropa,686.9
+3316,Pelota de Baloncesto,Libros,90.94
+3317,Altavoz Inteligente,Hogar,497.12
+3318,Libro Infantil,Deportes,577.76
+3319,Espejo,Electrónica,568.01
+3320,Zapatillas Deportivas,Electrónica,834.64
+3321,Disco Duro Externo,Electrónica,743.77
+3322,Libro Infantil,Hogar,358.56
+3323,Cortinas,Hogar,459.05
+3324,Esterilla de Yoga,Electrónica,170.02
+3325,Cuerda de Saltar,Deportes,700.93
+3326,Silla,Electrónica,856.29
+3327,Misterio,Deportes,998.87
+3328,Laptop,Ropa,870.48
+3329,Mesa de Comedor,Hogar,351.46
+3330,Novela de Ficción,Electrónica,563.84
+3331,Cámara Digital,Deportes,104.74
+3332,Disco Duro Externo,Hogar,857.62
+3333,Alfombra,Hogar,311.26
+3334,Toalla de Microfibra,Libros,939.71
+3335,Misterio,Hogar,562.8
+3336,Jersey,Hogar,120.3
+3337,Altavoz Inteligente,Hogar,282.98
+3338,Tablet,Libros,904.71
+3339,Vestido,Electrónica,400.79
+3340,Biografía,Libros,817.0
+3341,Televisor LED,Ropa,224.51
+3342,Misterio,Libros,722.02
+3343,Bufanda,Hogar,101.23
+3344,Novela de Ficción,Deportes,238.16
+3345,Vestido,Libros,678.47
+3346,Bicicleta de Montaña,Deportes,451.0
+3347,Mesa de Comedor,Deportes,445.35
+3348,Vajilla,Hogar,667.23
+3349,Poesía,Libros,64.18
+3350,Mesa de Comedor,Electrónica,155.27
+3351,Bicicleta de Montaña,Deportes,686.21
+3352,Chaqueta,Deportes,899.01
+3353,Pelota de Baloncesto,Electrónica,80.43
+3354,Romance,Ropa,630.41
+3355,Silla,Deportes,54.34
+3356,Smartwatch,Electrónica,718.37
+3357,Televisor LED,Hogar,449.69
+3358,Sofá,Deportes,455.75
+3359,Biografía,Ropa,423.89
+3360,Libro de Historia,Deportes,28.19
+3361,Ciencia Ficción,Electrónica,580.84
+3362,Libro de Cocina,Ropa,185.44
+3363,Jersey,Ropa,319.35
+3364,Zapatillas Deportivas,Hogar,934.08
+3365,Thriller,Libros,642.82
+3366,Balón de Fútbol,Hogar,406.81
+3367,Tablet,Ropa,248.51
+3368,Mancuernas,Electrónica,677.07
+3369,Armario,Libros,369.83
+3370,Libro de Cocina,Deportes,530.16
+3371,Altavoz Inteligente,Deportes,280.01
+3372,Sofá,Electrónica,287.91
+3373,Bicicleta de Montaña,Libros,188.49
+3374,Raqueta de Tenis,Libros,350.7
+3375,Silla,Electrónica,247.3
+3376,Altavoz Inteligente,Hogar,528.99
+3377,Traje de Baño,Electrónica,823.63
+3378,Guantes de Boxeo,Deportes,441.67
+3379,Balón de Fútbol,Ropa,854.88
+3380,Calcetines,Hogar,499.58
+3381,Armario,Hogar,118.53
+3382,Alfombra,Electrónica,353.28
+3383,Biografía,Electrónica,852.02
+3384,Televisor LED,Libros,410.34
+3385,Libro de Cocina,Libros,245.8
+3386,Sofá,Deportes,665.84
+3387,Cama,Ropa,968.77
+3388,Smartphone,Deportes,150.01
+3389,Gorra,Deportes,538.81
+3390,Biografía,Electrónica,867.71
+3391,Mesa de Comedor,Hogar,706.13
+3392,Armario,Electrónica,988.4
+3393,Bicicleta de Montaña,Deportes,341.8
+3394,Libro de Historia,Ropa,952.7
+3395,Laptop,Libros,210.86
+3396,Novela de Ficción,Libros,845.1
+3397,Cama,Deportes,149.57
+3398,Mesa de Comedor,Hogar,631.32
+3399,Calcetines,Electrónica,652.48
+3400,Cuerda de Saltar,Deportes,642.78
+3401,Smartphone,Deportes,875.17
+3402,Altavoz Inteligente,Ropa,127.75
+3403,Cama,Electrónica,982.76
+3404,Ciencia Ficción,Ropa,370.71
+3405,Disco Duro Externo,Hogar,824.48
+3406,Cama,Hogar,724.29
+3407,Poesía,Libros,803.19
+3408,Espejo,Deportes,83.4
+3409,Toalla de Microfibra,Ropa,485.02
+3410,Smartwatch,Libros,683.98
+3411,Televisor LED,Libros,540.68
+3412,Raqueta de Tenis,Ropa,940.99
+3413,Toalla de Microfibra,Libros,866.62
+3414,Camiseta,Ropa,306.13
+3415,Pelota de Baloncesto,Ropa,669.6
+3416,Mesa de Comedor,Ropa,248.85
+3417,Alfombra,Electrónica,785.45
+3418,Traje de Baño,Ropa,603.34
+3419,Calcetines,Electrónica,11.94
+3420,Jersey,Ropa,677.02
+3421,Alfombra,Libros,837.05
+3422,Espejo,Hogar,845.18
+3423,Laptop,Hogar,206.26
+3424,Libro Infantil,Ropa,951.87
+3425,Raqueta de Tenis,Hogar,645.41
+3426,Jersey,Ropa,450.95
+3427,Cuerda de Saltar,Deportes,866.26
+3428,Ciencia Ficción,Deportes,394.72
+3429,Smartphone,Electrónica,479.26
+3430,Vestido,Ropa,16.35
+3431,Chaqueta,Electrónica,883.43
+3432,Bufanda,Electrónica,873.29
+3433,Cama,Ropa,702.78
+3434,Laptop,Electrónica,217.64
+3435,Laptop,Electrónica,299.68
+3436,Vestido,Hogar,782.08
+3437,Libro de Historia,Ropa,925.83
+3438,Bicicleta de Montaña,Electrónica,504.17
+3439,Cuerda de Saltar,Deportes,713.15
+3440,Cama,Libros,388.48
+3441,Cama,Ropa,183.95
+3442,Smartwatch,Electrónica,853.97
+3443,Thriller,Hogar,551.57
+3444,Consola de Videojuegos,Hogar,545.82
+3445,Cuerda de Saltar,Electrónica,383.45
+3446,Romance,Libros,398.97
+3447,Armario,Deportes,72.38
+3448,Balón de Fútbol,Libros,619.09
+3449,Esterilla de Yoga,Ropa,170.61
+3450,Silla,Deportes,609.07
+3451,Sofá,Libros,563.17
+3452,Pelota de Baloncesto,Ropa,146.07
+3453,Libro Infantil,Hogar,596.58
+3454,Libro de Historia,Ropa,24.21
+3455,Libro Infantil,Electrónica,984.98
+3456,Alfombra,Hogar,186.37
+3457,Guantes de Boxeo,Hogar,93.36
+3458,Tablet,Libros,733.92
+3459,Romance,Ropa,519.6
+3460,Vestido,Deportes,514.15
+3461,Cama,Libros,637.0
+3462,Smartphone,Libros,538.94
+3463,Bufanda,Deportes,370.91
+3464,Cortinas,Ropa,423.35
+3465,Toalla de Microfibra,Ropa,758.28
+3466,Libro Infantil,Ropa,609.82
+3467,Libro de Historia,Electrónica,26.76
+3468,Vajilla,Electrónica,187.82
+3469,Smartphone,Ropa,14.03
+3470,Pantalón Vaquero,Hogar,179.5
+3471,Mesa de Comedor,Deportes,185.59
+3472,Espejo,Deportes,585.86
+3473,Traje de Baño,Deportes,463.16
+3474,Camiseta,Hogar,593.21
+3475,Libro Infantil,Ropa,165.66
+3476,Cama,Hogar,262.42
+3477,Sofá,Ropa,421.66
+3478,Traje de Baño,Ropa,286.81
+3479,Libro de Historia,Hogar,657.54
+3480,Vajilla,Hogar,62.63
+3481,Cortinas,Deportes,486.7
+3482,Altavoz Inteligente,Electrónica,137.88
+3483,Libro Infantil,Electrónica,243.53
+3484,Chaqueta,Ropa,203.85
+3485,Traje de Baño,Deportes,246.86
+3486,Bicicleta de Montaña,Electrónica,790.83
+3487,Cámara Digital,Ropa,353.7
+3488,Libro de Cocina,Electrónica,105.36
+3489,Disco Duro Externo,Deportes,392.88
+3490,Smartwatch,Deportes,672.0
+3491,Botas de Senderismo,Ropa,96.76
+3492,Auriculares Bluetooth,Hogar,717.73
+3493,Silla,Libros,13.86
+3494,Botas de Senderismo,Electrónica,609.43
+3495,Esterilla de Yoga,Hogar,833.09
+3496,Romance,Hogar,302.66
+3497,Cama,Hogar,580.68
+3498,Botas de Senderismo,Electrónica,887.0
+3499,Televisor LED,Libros,350.08
+3500,Jersey,Hogar,853.13
+3501,Botas de Senderismo,Hogar,809.97
+3502,Televisor LED,Hogar,718.33
+3503,Chaqueta,Electrónica,133.26
+3504,Biografía,Hogar,74.64
+3505,Auriculares Bluetooth,Ropa,206.36
+3506,Camiseta,Hogar,859.88
+3507,Armario,Ropa,216.0
+3508,Jersey,Electrónica,769.6
+3509,Mancuernas,Ropa,255.03
+3510,Vestido,Hogar,434.63
+3511,Lámpara,Electrónica,631.25
+3512,Televisor LED,Libros,709.17
+3513,Alfombra,Ropa,804.84
+3514,Novela de Ficción,Deportes,601.89
+3515,Zapatillas Deportivas,Electrónica,715.15
+3516,Auriculares Bluetooth,Ropa,843.94
+3517,Lámpara,Electrónica,484.25
+3518,Traje de Baño,Ropa,220.39
+3519,Camiseta,Hogar,626.74
+3520,Vajilla,Deportes,715.86
+3521,Poesía,Libros,856.25
+3522,Pantalón Vaquero,Hogar,166.06
+3523,Pantalón Vaquero,Electrónica,415.69
+3524,Misterio,Deportes,765.16
+3525,Disco Duro Externo,Libros,360.32
+3526,Vajilla,Deportes,385.01
+3527,Toalla de Microfibra,Libros,155.33
+3528,Toalla de Microfibra,Deportes,179.57
+3529,Traje de Baño,Hogar,180.78
+3530,Pantalón Vaquero,Libros,763.44
+3531,Libro Infantil,Libros,685.42
+3532,Romance,Libros,474.33
+3533,Jersey,Electrónica,13.02
+3534,Novela de Ficción,Ropa,787.67
+3535,Laptop,Ropa,618.93
+3536,Tablet,Libros,617.19
+3537,Gorra,Electrónica,575.65
+3538,Lámpara,Electrónica,840.55
+3539,Altavoz Inteligente,Ropa,229.67
+3540,Lámpara,Electrónica,413.41
+3541,Silla,Ropa,18.21
+3542,Tablet,Libros,589.78
+3543,Traje de Baño,Libros,961.39
+3544,Libro de Historia,Deportes,551.95
+3545,Cuerda de Saltar,Deportes,132.45
+3546,Botas de Senderismo,Libros,687.66
+3547,Tablet,Hogar,714.97
+3548,Gorra,Hogar,741.46
+3549,Smartphone,Deportes,321.52
+3550,Guantes de Boxeo,Electrónica,745.92
+3551,Gorra,Deportes,282.39
+3552,Camiseta,Libros,578.27
+3553,Pelota de Baloncesto,Hogar,374.22
+3554,Alfombra,Ropa,550.78
+3555,Tablet,Hogar,324.27
+3556,Televisor LED,Deportes,362.61
+3557,Cama,Libros,346.4
+3558,Tablet,Libros,731.86
+3559,Toalla de Microfibra,Hogar,930.45
+3560,Pelota de Baloncesto,Libros,164.41
+3561,Zapatillas Deportivas,Deportes,215.3
+3562,Silla,Deportes,812.39
+3563,Traje de Baño,Hogar,806.58
+3564,Novela de Ficción,Hogar,75.51
+3565,Jersey,Electrónica,967.7
+3566,Libro Infantil,Deportes,405.38
+3567,Poesía,Deportes,928.94
+3568,Smartwatch,Ropa,341.15
+3569,Altavoz Inteligente,Deportes,196.27
+3570,Pantalón Vaquero,Electrónica,57.3
+3571,Sofá,Hogar,15.81
+3572,Televisor LED,Hogar,928.53
+3573,Thriller,Deportes,926.47
+3574,Novela de Ficción,Ropa,629.14
+3575,Thriller,Hogar,654.78
+3576,Altavoz Inteligente,Ropa,48.44
+3577,Espejo,Deportes,47.68
+3578,Camiseta,Electrónica,753.05
+3579,Mesa de Comedor,Hogar,427.57
+3580,Pelota de Baloncesto,Electrónica,284.12
+3581,Libro Infantil,Hogar,263.02
+3582,Chaqueta,Libros,297.33
+3583,Novela de Ficción,Ropa,94.97
+3584,Televisor LED,Ropa,726.74
+3585,Thriller,Deportes,13.61
+3586,Vestido,Electrónica,964.84
+3587,Espejo,Libros,177.24
+3588,Cama,Electrónica,423.7
+3589,Jersey,Deportes,111.78
+3590,Misterio,Libros,256.52
+3591,Smartphone,Ropa,912.81
+3592,Botas de Senderismo,Ropa,232.37
+3593,Romance,Libros,891.31
+3594,Calcetines,Electrónica,455.01
+3595,Libro Infantil,Electrónica,80.58
+3596,Raqueta de Tenis,Deportes,497.37
+3597,Sofá,Hogar,135.34
+3598,Lámpara,Ropa,710.52
+3599,Ciencia Ficción,Ropa,707.63
+3600,Silla,Ropa,290.28
+3601,Disco Duro Externo,Libros,273.36
+3602,Altavoz Inteligente,Electrónica,190.1
+3603,Bicicleta de Montaña,Libros,156.29
+3604,Zapatillas Deportivas,Ropa,133.0
+3605,Jersey,Deportes,686.3
+3606,Mesa de Comedor,Deportes,531.79
+3607,Alfombra,Ropa,858.43
+3608,Misterio,Ropa,288.84
+3609,Silla,Hogar,827.97
+3610,Thriller,Deportes,567.26
+3611,Botas de Senderismo,Ropa,32.08
+3612,Libro de Cocina,Hogar,652.62
+3613,Gorra,Ropa,226.54
+3614,Jersey,Deportes,606.04
+3615,Mancuernas,Ropa,588.63
+3616,Esterilla de Yoga,Deportes,26.81
+3617,Thriller,Hogar,314.72
+3618,Cuerda de Saltar,Electrónica,804.05
+3619,Pelota de Baloncesto,Hogar,39.05
+3620,Alfombra,Libros,431.68
+3621,Armario,Libros,642.79
+3622,Vajilla,Ropa,687.21
+3623,Chaqueta,Deportes,805.28
+3624,Calcetines,Libros,98.44
+3625,Raqueta de Tenis,Libros,736.02
+3626,Consola de Videojuegos,Electrónica,684.61
+3627,Televisor LED,Electrónica,433.93
+3628,Vestido,Libros,537.6
+3629,Jersey,Libros,288.68
+3630,Disco Duro Externo,Ropa,883.14
+3631,Toalla de Microfibra,Libros,683.73
+3632,Misterio,Electrónica,797.38
+3633,Esterilla de Yoga,Deportes,488.59
+3634,Mancuernas,Electrónica,743.6
+3635,Televisor LED,Deportes,322.91
+3636,Guantes de Boxeo,Ropa,748.85
+3637,Esterilla de Yoga,Hogar,105.87
+3638,Camiseta,Ropa,511.74
+3639,Auriculares Bluetooth,Hogar,26.8
+3640,Bufanda,Electrónica,66.18
+3641,Tablet,Hogar,77.04
+3642,Jersey,Deportes,454.95
+3643,Romance,Libros,299.4
+3644,Cama,Ropa,283.65
+3645,Alfombra,Hogar,296.21
+3646,Camiseta,Electrónica,40.24
+3647,Auriculares Bluetooth,Electrónica,681.13
+3648,Romance,Electrónica,486.46
+3649,Laptop,Ropa,997.71
+3650,Pantalón Vaquero,Ropa,379.02
+3651,Cortinas,Ropa,790.5
+3652,Televisor LED,Deportes,353.2
+3653,Disco Duro Externo,Ropa,634.07
+3654,Chaqueta,Libros,843.07
+3655,Ciencia Ficción,Hogar,127.45
+3656,Bufanda,Ropa,998.02
+3657,Calcetines,Deportes,358.03
+3658,Guantes de Boxeo,Ropa,854.56
+3659,Zapatillas Deportivas,Hogar,19.47
+3660,Novela de Ficción,Ropa,82.53
+3661,Cámara Digital,Deportes,214.05
+3662,Televisor LED,Deportes,753.92
+3663,Camiseta,Ropa,476.08
+3664,Toalla de Microfibra,Libros,754.84
+3665,Libro de Cocina,Ropa,408.57
+3666,Silla,Electrónica,221.59
+3667,Poesía,Ropa,298.21
+3668,Camiseta,Hogar,189.83
+3669,Disco Duro Externo,Electrónica,514.72
+3670,Chaqueta,Hogar,648.52
+3671,Jersey,Libros,454.69
+3672,Guantes de Boxeo,Ropa,437.07
+3673,Libro Infantil,Ropa,948.25
+3674,Televisor LED,Deportes,121.5
+3675,Libro Infantil,Ropa,57.34
+3676,Camiseta,Ropa,475.15
+3677,Traje de Baño,Hogar,120.35
+3678,Televisor LED,Deportes,159.75
+3679,Botas de Senderismo,Hogar,407.54
+3680,Raqueta de Tenis,Ropa,795.07
+3681,Bicicleta de Montaña,Deportes,321.25
+3682,Toalla de Microfibra,Hogar,550.75
+3683,Cámara Digital,Libros,55.97
+3684,Jersey,Libros,294.46
+3685,Botas de Senderismo,Libros,582.52
+3686,Balón de Fútbol,Hogar,863.43
+3687,Libro de Historia,Ropa,739.66
+3688,Bicicleta de Montaña,Electrónica,32.13
+3689,Smartwatch,Ropa,537.82
+3690,Sofá,Libros,737.8
+3691,Vestido,Ropa,508.14
+3692,Pantalón Vaquero,Electrónica,233.86
+3693,Pelota de Baloncesto,Ropa,453.92
+3694,Camiseta,Deportes,512.55
+3695,Tablet,Ropa,440.83
+3696,Smartwatch,Deportes,704.38
+3697,Toalla de Microfibra,Electrónica,743.85
+3698,Mancuernas,Hogar,413.32
+3699,Mesa de Comedor,Libros,97.25
+3700,Botas de Senderismo,Electrónica,871.9
+3701,Guantes de Boxeo,Electrónica,832.73
+3702,Botas de Senderismo,Deportes,856.04
+3703,Cámara Digital,Hogar,782.24
+3704,Altavoz Inteligente,Libros,655.76
+3705,Mesa de Comedor,Hogar,47.36
+3706,Biografía,Electrónica,440.08
+3707,Cuerda de Saltar,Deportes,72.42
+3708,Laptop,Libros,789.95
+3709,Pelota de Baloncesto,Libros,239.96
+3710,Auriculares Bluetooth,Hogar,829.56
+3711,Smartphone,Libros,272.49
+3712,Libro de Cocina,Deportes,610.35
+3713,Laptop,Libros,172.03
+3714,Toalla de Microfibra,Hogar,826.66
+3715,Ciencia Ficción,Libros,285.1
+3716,Auriculares Bluetooth,Ropa,447.88
+3717,Vajilla,Deportes,296.29
+3718,Thriller,Deportes,297.28
+3719,Jersey,Hogar,648.62
+3720,Misterio,Ropa,473.21
+3721,Bicicleta de Montaña,Deportes,213.08
+3722,Libro de Cocina,Hogar,826.96
+3723,Silla,Libros,552.35
+3724,Bicicleta de Montaña,Libros,161.43
+3725,Balón de Fútbol,Electrónica,338.83
+3726,Poesía,Deportes,278.71
+3727,Libro de Cocina,Hogar,291.59
+3728,Esterilla de Yoga,Hogar,399.41
+3729,Sofá,Hogar,862.77
+3730,Balón de Fútbol,Electrónica,628.86
+3731,Libro de Cocina,Deportes,988.67
+3732,Zapatillas Deportivas,Libros,225.29
+3733,Guantes de Boxeo,Electrónica,979.42
+3734,Disco Duro Externo,Libros,723.54
+3735,Bicicleta de Montaña,Ropa,992.01
+3736,Chaqueta,Deportes,208.33
+3737,Tablet,Libros,754.8
+3738,Smartwatch,Deportes,94.14
+3739,Silla,Electrónica,781.17
+3740,Alfombra,Electrónica,586.44
+3741,Chaqueta,Hogar,974.78
+3742,Smartphone,Ropa,847.24
+3743,Cuerda de Saltar,Hogar,836.92
+3744,Alfombra,Deportes,167.6
+3745,Raqueta de Tenis,Hogar,571.76
+3746,Gorra,Ropa,195.11
+3747,Ciencia Ficción,Libros,135.59
+3748,Vajilla,Hogar,632.9
+3749,Mancuernas,Libros,761.16
+3750,Balón de Fútbol,Ropa,360.15
+3751,Sofá,Hogar,623.16
+3752,Raqueta de Tenis,Libros,868.84
+3753,Raqueta de Tenis,Electrónica,708.87
+3754,Ciencia Ficción,Ropa,521.1
+3755,Altavoz Inteligente,Ropa,106.02
+3756,Mesa de Comedor,Electrónica,639.75
+3757,Guantes de Boxeo,Hogar,308.02
+3758,Botas de Senderismo,Libros,931.15
+3759,Disco Duro Externo,Hogar,942.66
+3760,Tablet,Hogar,921.64
+3761,Romance,Ropa,250.79
+3762,Biografía,Deportes,788.1
+3763,Libro Infantil,Ropa,522.37
+3764,Ciencia Ficción,Electrónica,775.12
+3765,Vestido,Hogar,952.06
+3766,Thriller,Deportes,399.47
+3767,Libro de Historia,Ropa,976.86
+3768,Disco Duro Externo,Ropa,419.67
+3769,Armario,Deportes,592.2
+3770,Chaqueta,Ropa,175.9
+3771,Biografía,Hogar,745.74
+3772,Biografía,Hogar,988.88
+3773,Raqueta de Tenis,Libros,484.7
+3774,Vestido,Electrónica,236.71
+3775,Biografía,Libros,763.16
+3776,Biografía,Deportes,754.18
+3777,Altavoz Inteligente,Ropa,752.7
+3778,Cortinas,Libros,621.67
+3779,Sofá,Electrónica,328.53
+3780,Poesía,Ropa,14.57
+3781,Bicicleta de Montaña,Hogar,750.33
+3782,Poesía,Hogar,71.03
+3783,Laptop,Hogar,484.63
+3784,Biografía,Ropa,437.01
+3785,Mancuernas,Ropa,445.99
+3786,Balón de Fútbol,Hogar,999.41
+3787,Calcetines,Deportes,960.95
+3788,Altavoz Inteligente,Ropa,715.5
+3789,Sofá,Hogar,956.17
+3790,Camiseta,Libros,398.72
+3791,Consola de Videojuegos,Ropa,445.61
+3792,Esterilla de Yoga,Libros,96.99
+3793,Cortinas,Electrónica,923.45
+3794,Raqueta de Tenis,Electrónica,679.12
+3795,Pantalón Vaquero,Deportes,887.94
+3796,Guantes de Boxeo,Deportes,163.02
+3797,Botas de Senderismo,Deportes,889.56
+3798,Consola de Videojuegos,Deportes,609.92
+3799,Biografía,Libros,608.72
+3800,Poesía,Libros,715.25
+3801,Silla,Ropa,25.06
+3802,Romance,Hogar,467.49
+3803,Bufanda,Hogar,542.7
+3804,Vajilla,Ropa,673.39
+3805,Smartphone,Ropa,551.97
+3806,Poesía,Hogar,860.67
+3807,Jersey,Deportes,25.88
+3808,Pantalón Vaquero,Libros,306.67
+3809,Pelota de Baloncesto,Hogar,705.97
+3810,Cama,Electrónica,208.61
+3811,Thriller,Hogar,417.69
+3812,Gorra,Libros,770.91
+3813,Biografía,Hogar,106.18
+3814,Libro Infantil,Libros,92.11
+3815,Botas de Senderismo,Electrónica,269.5
+3816,Televisor LED,Libros,599.65
+3817,Mancuernas,Electrónica,280.17
+3818,Alfombra,Libros,583.16
+3819,Libro de Historia,Ropa,389.76
+3820,Televisor LED,Libros,204.26
+3821,Raqueta de Tenis,Ropa,197.29
+3822,Thriller,Electrónica,428.38
+3823,Jersey,Electrónica,580.74
+3824,Raqueta de Tenis,Hogar,492.5
+3825,Armario,Libros,91.91
+3826,Espejo,Deportes,343.42
+3827,Gorra,Hogar,25.7
+3828,Chaqueta,Libros,62.9
+3829,Consola de Videojuegos,Deportes,628.8
+3830,Botas de Senderismo,Deportes,385.36
+3831,Chaqueta,Deportes,542.19
+3832,Lámpara,Hogar,304.92
+3833,Auriculares Bluetooth,Libros,500.58
+3834,Esterilla de Yoga,Hogar,929.93
+3835,Disco Duro Externo,Ropa,116.39
+3836,Traje de Baño,Libros,347.46
+3837,Cortinas,Deportes,890.83
+3838,Biografía,Deportes,303.54
+3839,Smartwatch,Electrónica,67.4
+3840,Biografía,Electrónica,481.0
+3841,Pelota de Baloncesto,Libros,651.96
+3842,Jersey,Ropa,23.67
+3843,Mesa de Comedor,Electrónica,28.0
+3844,Chaqueta,Ropa,379.5
+3845,Cortinas,Electrónica,564.26
+3846,Cama,Deportes,341.24
+3847,Smartwatch,Libros,250.8
+3848,Balón de Fútbol,Hogar,911.87
+3849,Cámara Digital,Hogar,469.68
+3850,Ciencia Ficción,Ropa,490.17
+3851,Guantes de Boxeo,Ropa,53.57
+3852,Silla,Hogar,469.29
+3853,Bicicleta de Montaña,Hogar,784.29
+3854,Sofá,Libros,797.62
+3855,Misterio,Deportes,198.2
+3856,Libro Infantil,Hogar,88.24
+3857,Libro de Historia,Hogar,586.02
+3858,Romance,Electrónica,505.59
+3859,Sofá,Ropa,522.34
+3860,Bicicleta de Montaña,Deportes,161.14
+3861,Cámara Digital,Deportes,64.64
+3862,Libro de Historia,Hogar,980.21
+3863,Mancuernas,Hogar,990.24
+3864,Smartphone,Hogar,82.96
+3865,Vestido,Electrónica,235.09
+3866,Vajilla,Libros,830.16
+3867,Misterio,Electrónica,119.46
+3868,Calcetines,Libros,820.06
+3869,Espejo,Deportes,538.45
+3870,Chaqueta,Libros,907.27
+3871,Vajilla,Libros,185.13
+3872,Bicicleta de Montaña,Libros,472.42
+3873,Traje de Baño,Deportes,114.96
+3874,Biografía,Ropa,712.61
+3875,Tablet,Libros,88.62
+3876,Gorra,Ropa,376.07
+3877,Libro de Cocina,Libros,103.67
+3878,Consola de Videojuegos,Ropa,985.46
+3879,Calcetines,Deportes,665.97
+3880,Biografía,Hogar,487.72
+3881,Laptop,Deportes,972.96
+3882,Vestido,Ropa,722.74
+3883,Mancuernas,Hogar,877.49
+3884,Thriller,Libros,144.5
+3885,Libro de Cocina,Deportes,996.99
+3886,Cámara Digital,Hogar,316.73
+3887,Vajilla,Hogar,614.71
+3888,Vestido,Hogar,25.08
+3889,Consola de Videojuegos,Libros,798.42
+3890,Raqueta de Tenis,Deportes,97.27
+3891,Novela de Ficción,Deportes,380.28
+3892,Tablet,Deportes,902.34
+3893,Chaqueta,Hogar,731.09
+3894,Calcetines,Libros,648.58
+3895,Guantes de Boxeo,Hogar,512.7
+3896,Disco Duro Externo,Hogar,997.01
+3897,Vajilla,Hogar,34.06
+3898,Cuerda de Saltar,Libros,279.7
+3899,Smartphone,Deportes,214.9
+3900,Armario,Electrónica,943.25
+3901,Silla,Ropa,170.7
+3902,Romance,Ropa,399.82
+3903,Armario,Ropa,542.8
+3904,Misterio,Deportes,481.58
+3905,Mesa de Comedor,Hogar,329.34
+3906,Cama,Hogar,280.43
+3907,Disco Duro Externo,Hogar,523.77
+3908,Disco Duro Externo,Deportes,668.89
+3909,Espejo,Deportes,40.0
+3910,Camiseta,Electrónica,342.66
+3911,Pantalón Vaquero,Ropa,449.37
+3912,Novela de Ficción,Ropa,650.71
+3913,Vestido,Electrónica,20.72
+3914,Pantalón Vaquero,Electrónica,587.57
+3915,Smartphone,Electrónica,233.99
+3916,Chaqueta,Ropa,364.32
+3917,Mancuernas,Hogar,179.07
+3918,Silla,Electrónica,527.32
+3919,Vajilla,Hogar,507.34
+3920,Alfombra,Hogar,205.65
+3921,Cuerda de Saltar,Hogar,520.23
+3922,Romance,Ropa,39.84
+3923,Bicicleta de Montaña,Deportes,405.36
+3924,Sofá,Deportes,165.48
+3925,Camiseta,Electrónica,435.62
+3926,Consola de Videojuegos,Ropa,745.51
+3927,Libro de Cocina,Ropa,629.27
+3928,Auriculares Bluetooth,Electrónica,621.71
+3929,Botas de Senderismo,Hogar,73.39
+3930,Espejo,Ropa,804.33
+3931,Libro de Cocina,Electrónica,792.76
+3932,Smartphone,Electrónica,349.48
+3933,Thriller,Deportes,48.94
+3934,Libro de Cocina,Hogar,802.99
+3935,Biografía,Deportes,307.11
+3936,Mancuernas,Hogar,428.32
+3937,Cortinas,Electrónica,925.07
+3938,Pelota de Baloncesto,Electrónica,471.25
+3939,Esterilla de Yoga,Electrónica,316.71
+3940,Raqueta de Tenis,Electrónica,296.35
+3941,Gorra,Electrónica,928.95
+3942,Armario,Hogar,668.64
+3943,Vestido,Ropa,509.98
+3944,Bicicleta de Montaña,Hogar,168.75
+3945,Disco Duro Externo,Libros,826.18
+3946,Thriller,Electrónica,284.86
+3947,Poesía,Libros,780.35
+3948,Libro de Cocina,Ropa,769.69
+3949,Pantalón Vaquero,Ropa,881.56
+3950,Tablet,Ropa,45.93
+3951,Lámpara,Electrónica,931.53
+3952,Cámara Digital,Ropa,454.67
+3953,Camiseta,Deportes,304.88
+3954,Guantes de Boxeo,Ropa,565.51
+3955,Vestido,Hogar,264.05
+3956,Raqueta de Tenis,Electrónica,393.62
+3957,Cama,Libros,945.38
+3958,Gorra,Ropa,886.86
+3959,Mancuernas,Ropa,438.26
+3960,Pantalón Vaquero,Electrónica,417.36
+3961,Libro de Cocina,Electrónica,605.09
+3962,Lámpara,Hogar,999.42
+3963,Libro Infantil,Ropa,835.52
+3964,Camiseta,Hogar,854.48
+3965,Zapatillas Deportivas,Electrónica,646.26
+3966,Bicicleta de Montaña,Deportes,225.48
+3967,Toalla de Microfibra,Libros,740.14
+3968,Romance,Libros,977.35
+3969,Tablet,Deportes,241.68
+3970,Consola de Videojuegos,Libros,607.23
+3971,Calcetines,Ropa,49.88
+3972,Biografía,Deportes,980.48
+3973,Espejo,Electrónica,347.0
+3974,Gorra,Hogar,870.18
+3975,Bufanda,Ropa,915.69
+3976,Bufanda,Deportes,879.69
+3977,Vajilla,Libros,384.96
+3978,Smartphone,Libros,334.68
+3979,Libro de Cocina,Hogar,707.73
+3980,Pelota de Baloncesto,Libros,98.01
+3981,Laptop,Deportes,375.57
+3982,Bicicleta de Montaña,Hogar,423.27
+3983,Misterio,Deportes,647.21
+3984,Vestido,Deportes,695.87
+3985,Altavoz Inteligente,Hogar,973.92
+3986,Alfombra,Libros,923.06
+3987,Cámara Digital,Electrónica,912.81
+3988,Cuerda de Saltar,Hogar,747.86
+3989,Guantes de Boxeo,Ropa,454.98
+3990,Mesa de Comedor,Ropa,669.75
+3991,Cama,Deportes,922.5
+3992,Camiseta,Ropa,652.02
+3993,Tablet,Libros,221.12
+3994,Botas de Senderismo,Ropa,191.17
+3995,Alfombra,Deportes,32.47
+3996,Cama,Hogar,263.97
+3997,Bufanda,Hogar,99.03
+3998,Bicicleta de Montaña,Libros,367.76
+3999,Ciencia Ficción,Electrónica,600.67
+4000,Altavoz Inteligente,Electrónica,488.4
+4001,Tablet,Electrónica,669.81
+4002,Bufanda,Deportes,343.74
+4003,Pantalón Vaquero,Deportes,112.81
+4004,Silla,Hogar,624.54
+4005,Silla,Hogar,623.23
+4006,Romance,Libros,703.81
+4007,Altavoz Inteligente,Libros,879.06
+4008,Bicicleta de Montaña,Libros,258.39
+4009,Cortinas,Deportes,140.65
+4010,Tablet,Deportes,210.37
+4011,Silla,Hogar,660.7
+4012,Novela de Ficción,Libros,400.3
+4013,Misterio,Hogar,384.84
+4014,Sofá,Deportes,965.88
+4015,Poesía,Electrónica,94.48
+4016,Romance,Electrónica,769.7
+4017,Tablet,Ropa,422.39
+4018,Calcetines,Hogar,967.72
+4019,Novela de Ficción,Deportes,209.74
+4020,Ciencia Ficción,Deportes,100.09
+4021,Libro de Historia,Libros,111.18
+4022,Pantalón Vaquero,Hogar,289.53
+4023,Jersey,Libros,573.36
+4024,Espejo,Ropa,519.36
+4025,Cámara Digital,Ropa,924.01
+4026,Altavoz Inteligente,Electrónica,720.71
+4027,Libro de Historia,Electrónica,931.02
+4028,Espejo,Ropa,177.64
+4029,Thriller,Deportes,791.88
+4030,Thriller,Electrónica,90.06
+4031,Sofá,Deportes,820.87
+4032,Silla,Ropa,396.88
+4033,Armario,Deportes,695.19
+4034,Ciencia Ficción,Electrónica,877.62
+4035,Gorra,Deportes,26.09
+4036,Guantes de Boxeo,Libros,131.14
+4037,Mesa de Comedor,Hogar,679.46
+4038,Smartphone,Electrónica,661.94
+4039,Sofá,Libros,353.65
+4040,Cámara Digital,Electrónica,124.79
+4041,Novela de Ficción,Ropa,354.37
+4042,Auriculares Bluetooth,Electrónica,698.16
+4043,Poesía,Hogar,328.61
+4044,Libro de Cocina,Deportes,527.28
+4045,Cortinas,Electrónica,10.77
+4046,Pantalón Vaquero,Ropa,632.78
+4047,Cortinas,Hogar,868.37
+4048,Bufanda,Hogar,524.41
+4049,Armario,Libros,25.84
+4050,Libro de Cocina,Hogar,565.85
+4051,Televisor LED,Libros,509.29
+4052,Toalla de Microfibra,Deportes,844.06
+4053,Botas de Senderismo,Deportes,804.34
+4054,Traje de Baño,Hogar,990.35
+4055,Smartwatch,Ropa,269.02
+4056,Zapatillas Deportivas,Ropa,290.23
+4057,Libro de Historia,Hogar,588.75
+4058,Smartphone,Hogar,387.76
+4059,Guantes de Boxeo,Hogar,12.59
+4060,Esterilla de Yoga,Hogar,215.68
+4061,Libro de Historia,Ropa,579.76
+4062,Traje de Baño,Ropa,871.3
+4063,Botas de Senderismo,Hogar,376.67
+4064,Poesía,Deportes,983.52
+4065,Televisor LED,Ropa,741.56
+4066,Mesa de Comedor,Electrónica,143.5
+4067,Botas de Senderismo,Electrónica,193.06
+4068,Thriller,Ropa,971.15
+4069,Mancuernas,Libros,570.94
+4070,Consola de Videojuegos,Electrónica,798.4
+4071,Tablet,Libros,177.97
+4072,Mesa de Comedor,Hogar,333.86
+4073,Raqueta de Tenis,Electrónica,666.79
+4074,Pantalón Vaquero,Libros,404.7
+4075,Cama,Electrónica,52.99
+4076,Balón de Fútbol,Electrónica,410.59
+4077,Libro de Historia,Electrónica,536.09
+4078,Consola de Videojuegos,Deportes,513.65
+4079,Laptop,Electrónica,486.02
+4080,Raqueta de Tenis,Deportes,924.67
+4081,Bufanda,Ropa,461.75
+4082,Televisor LED,Libros,296.58
+4083,Ciencia Ficción,Electrónica,982.6
+4084,Guantes de Boxeo,Deportes,108.01
+4085,Camiseta,Hogar,387.82
+4086,Raqueta de Tenis,Libros,482.26
+4087,Toalla de Microfibra,Deportes,989.23
+4088,Mesa de Comedor,Ropa,834.97
+4089,Cama,Deportes,960.24
+4090,Thriller,Ropa,570.35
+4091,Silla,Hogar,520.1
+4092,Toalla de Microfibra,Libros,547.97
+4093,Armario,Hogar,968.91
+4094,Libro Infantil,Hogar,323.75
+4095,Armario,Deportes,876.23
+4096,Tablet,Deportes,206.74
+4097,Libro Infantil,Electrónica,630.45
+4098,Bufanda,Ropa,23.63
+4099,Balón de Fútbol,Ropa,728.75
+4100,Mancuernas,Libros,462.61
+4101,Laptop,Electrónica,273.04
+4102,Guantes de Boxeo,Hogar,305.84
+4103,Romance,Hogar,473.44
+4104,Bufanda,Deportes,89.75
+4105,Camiseta,Ropa,385.11
+4106,Smartphone,Ropa,815.12
+4107,Armario,Electrónica,822.99
+4108,Toalla de Microfibra,Electrónica,308.5
+4109,Tablet,Ropa,249.56
+4110,Disco Duro Externo,Deportes,364.89
+4111,Novela de Ficción,Ropa,470.68
+4112,Disco Duro Externo,Hogar,74.19
+4113,Botas de Senderismo,Ropa,540.5
+4114,Libro de Historia,Libros,668.98
+4115,Misterio,Electrónica,422.84
+4116,Smartphone,Hogar,54.25
+4117,Pelota de Baloncesto,Libros,669.72
+4118,Auriculares Bluetooth,Hogar,103.94
+4119,Libro Infantil,Ropa,191.4
+4120,Romance,Ropa,483.79
+4121,Televisor LED,Deportes,217.93
+4122,Cámara Digital,Hogar,648.16
+4123,Cama,Deportes,873.27
+4124,Bufanda,Electrónica,464.99
+4125,Guantes de Boxeo,Hogar,564.03
+4126,Toalla de Microfibra,Electrónica,802.24
+4127,Gorra,Libros,892.35
+4128,Guantes de Boxeo,Hogar,625.76
+4129,Biografía,Libros,323.24
+4130,Laptop,Electrónica,521.12
+4131,Tablet,Electrónica,236.2
+4132,Consola de Videojuegos,Ropa,969.99
+4133,Auriculares Bluetooth,Hogar,730.24
+4134,Laptop,Deportes,179.11
+4135,Libro de Cocina,Deportes,250.28
+4136,Pelota de Baloncesto,Deportes,177.05
+4137,Zapatillas Deportivas,Deportes,800.23
+4138,Camiseta,Electrónica,392.82
+4139,Gorra,Deportes,945.05
+4140,Alfombra,Ropa,400.96
+4141,Tablet,Ropa,472.7
+4142,Thriller,Hogar,800.6
+4143,Romance,Libros,298.47
+4144,Smartphone,Libros,596.24
+4145,Calcetines,Hogar,940.05
+4146,Smartwatch,Libros,436.44
+4147,Disco Duro Externo,Ropa,466.45
+4148,Laptop,Ropa,25.4
+4149,Bicicleta de Montaña,Libros,162.93
+4150,Libro Infantil,Libros,734.87
+4151,Chaqueta,Electrónica,718.68
+4152,Televisor LED,Electrónica,829.09
+4153,Libro de Historia,Ropa,826.49
+4154,Cortinas,Libros,573.42
+4155,Pantalón Vaquero,Libros,695.14
+4156,Televisor LED,Deportes,736.66
+4157,Esterilla de Yoga,Hogar,121.68
+4158,Pelota de Baloncesto,Deportes,300.46
+4159,Vestido,Hogar,368.13
+4160,Silla,Libros,552.84
+4161,Balón de Fútbol,Ropa,278.7
+4162,Biografía,Ropa,792.24
+4163,Cuerda de Saltar,Electrónica,907.25
+4164,Guantes de Boxeo,Deportes,401.63
+4165,Ciencia Ficción,Deportes,296.54
+4166,Laptop,Libros,555.71
+4167,Chaqueta,Deportes,572.04
+4168,Misterio,Ropa,914.63
+4169,Auriculares Bluetooth,Ropa,573.43
+4170,Misterio,Deportes,223.87
+4171,Auriculares Bluetooth,Hogar,439.68
+4172,Ciencia Ficción,Electrónica,251.16
+4173,Cuerda de Saltar,Libros,438.84
+4174,Libro de Cocina,Libros,906.11
+4175,Libro de Cocina,Electrónica,687.32
+4176,Calcetines,Ropa,798.57
+4177,Disco Duro Externo,Libros,893.14
+4178,Altavoz Inteligente,Deportes,883.84
+4179,Auriculares Bluetooth,Hogar,252.81
+4180,Pelota de Baloncesto,Electrónica,33.11
+4181,Bufanda,Hogar,68.12
+4182,Espejo,Deportes,556.03
+4183,Mancuernas,Deportes,258.67
+4184,Balón de Fútbol,Electrónica,655.7
+4185,Mesa de Comedor,Hogar,825.79
+4186,Sofá,Deportes,337.16
+4187,Cama,Deportes,10.18
+4188,Guantes de Boxeo,Ropa,695.72
+4189,Ciencia Ficción,Deportes,794.15
+4190,Sofá,Libros,703.05
+4191,Gorra,Electrónica,671.72
+4192,Mesa de Comedor,Libros,919.09
+4193,Libro de Historia,Electrónica,500.61
+4194,Pantalón Vaquero,Ropa,752.98
+4195,Esterilla de Yoga,Electrónica,820.47
+4196,Cámara Digital,Libros,705.47
+4197,Raqueta de Tenis,Ropa,531.85
+4198,Espejo,Hogar,84.99
+4199,Gorra,Ropa,931.62
+4200,Ciencia Ficción,Libros,674.64
+4201,Disco Duro Externo,Deportes,159.26
+4202,Jersey,Ropa,899.0
+4203,Jersey,Libros,531.24
+4204,Calcetines,Libros,217.43
+4205,Cama,Hogar,194.64
+4206,Cama,Ropa,555.48
+4207,Libro Infantil,Electrónica,574.03
+4208,Disco Duro Externo,Hogar,928.54
+4209,Botas de Senderismo,Deportes,913.08
+4210,Disco Duro Externo,Libros,918.58
+4211,Camiseta,Electrónica,552.93
+4212,Espejo,Hogar,309.91
+4213,Calcetines,Electrónica,490.86
+4214,Cama,Libros,811.07
+4215,Ciencia Ficción,Libros,959.35
+4216,Novela de Ficción,Deportes,454.42
+4217,Pantalón Vaquero,Libros,193.75
+4218,Smartphone,Electrónica,563.07
+4219,Poesía,Electrónica,898.97
+4220,Misterio,Ropa,983.04
+4221,Jersey,Ropa,26.54
+4222,Alfombra,Deportes,604.28
+4223,Sofá,Ropa,130.3
+4224,Camiseta,Deportes,157.94
+4225,Consola de Videojuegos,Deportes,210.52
+4226,Bicicleta de Montaña,Hogar,423.02
+4227,Pelota de Baloncesto,Electrónica,818.71
+4228,Cortinas,Hogar,786.95
+4229,Cámara Digital,Electrónica,269.3
+4230,Tablet,Hogar,607.32
+4231,Mancuernas,Ropa,914.64
+4232,Esterilla de Yoga,Electrónica,501.38
+4233,Laptop,Hogar,541.65
+4234,Biografía,Libros,732.12
+4235,Gorra,Ropa,482.38
+4236,Libro de Historia,Ropa,784.55
+4237,Misterio,Libros,738.89
+4238,Smartphone,Electrónica,136.85
+4239,Libro de Cocina,Hogar,166.55
+4240,Smartwatch,Libros,692.74
+4241,Smartwatch,Electrónica,473.11
+4242,Biografía,Electrónica,314.71
+4243,Cama,Deportes,27.42
+4244,Vestido,Libros,386.77
+4245,Libro de Cocina,Ropa,914.82
+4246,Guantes de Boxeo,Electrónica,342.99
+4247,Altavoz Inteligente,Hogar,334.88
+4248,Smartwatch,Deportes,970.97
+4249,Ciencia Ficción,Electrónica,314.68
+4250,Cámara Digital,Hogar,552.7
+4251,Armario,Deportes,870.28
+4252,Toalla de Microfibra,Ropa,119.82
+4253,Altavoz Inteligente,Ropa,658.23
+4254,Cámara Digital,Deportes,283.34
+4255,Gorra,Libros,394.98
+4256,Armario,Hogar,703.76
+4257,Altavoz Inteligente,Electrónica,899.74
+4258,Cámara Digital,Electrónica,521.0
+4259,Bufanda,Deportes,384.94
+4260,Bufanda,Libros,83.86
+4261,Auriculares Bluetooth,Deportes,982.81
+4262,Pantalón Vaquero,Deportes,138.45
+4263,Vestido,Electrónica,121.05
+4264,Consola de Videojuegos,Libros,260.82
+4265,Cortinas,Hogar,147.47
+4266,Esterilla de Yoga,Ropa,489.43
+4267,Toalla de Microfibra,Deportes,153.51
+4268,Libro de Cocina,Deportes,495.37
+4269,Chaqueta,Ropa,102.58
+4270,Televisor LED,Deportes,340.97
+4271,Pantalón Vaquero,Ropa,649.73
+4272,Sofá,Libros,753.61
+4273,Libro de Cocina,Electrónica,353.15
+4274,Biografía,Deportes,451.38
+4275,Raqueta de Tenis,Ropa,799.79
+4276,Biografía,Hogar,613.75
+4277,Libro de Cocina,Ropa,669.78
+4278,Alfombra,Deportes,912.19
+4279,Gorra,Libros,880.04
+4280,Sofá,Ropa,551.08
+4281,Auriculares Bluetooth,Electrónica,51.18
+4282,Poesía,Ropa,834.41
+4283,Libro Infantil,Libros,868.88
+4284,Misterio,Hogar,931.16
+4285,Zapatillas Deportivas,Deportes,422.4
+4286,Biografía,Libros,799.7
+4287,Cama,Libros,389.74
+4288,Smartphone,Libros,519.32
+4289,Armario,Hogar,933.91
+4290,Tablet,Libros,724.37
+4291,Bicicleta de Montaña,Libros,628.03
+4292,Mesa de Comedor,Ropa,314.54
+4293,Libro de Cocina,Electrónica,435.82
+4294,Consola de Videojuegos,Ropa,300.52
+4295,Cámara Digital,Ropa,119.48
+4296,Libro de Cocina,Libros,485.03
+4297,Bicicleta de Montaña,Deportes,164.03
+4298,Traje de Baño,Deportes,640.99
+4299,Misterio,Hogar,655.11
+4300,Poesía,Electrónica,999.15
+4301,Botas de Senderismo,Hogar,335.29
+4302,Cámara Digital,Hogar,525.07
+4303,Toalla de Microfibra,Ropa,896.91
+4304,Ciencia Ficción,Libros,448.05
+4305,Thriller,Libros,505.68
+4306,Cuerda de Saltar,Libros,478.14
+4307,Misterio,Libros,603.8
+4308,Espejo,Electrónica,465.82
+4309,Jersey,Ropa,396.99
+4310,Cuerda de Saltar,Libros,117.76
+4311,Mancuernas,Electrónica,82.73
+4312,Alfombra,Ropa,267.96
+4313,Pantalón Vaquero,Electrónica,761.5
+4314,Consola de Videojuegos,Hogar,352.76
+4315,Libro de Historia,Deportes,835.55
+4316,Lámpara,Electrónica,427.93
+4317,Romance,Ropa,592.17
+4318,Laptop,Hogar,101.46
+4319,Cortinas,Electrónica,906.67
+4320,Laptop,Libros,569.17
+4321,Mancuernas,Hogar,109.87
+4322,Pelota de Baloncesto,Ropa,297.88
+4323,Consola de Videojuegos,Electrónica,921.26
+4324,Alfombra,Hogar,652.67
+4325,Armario,Libros,721.44
+4326,Libro de Historia,Libros,689.25
+4327,Calcetines,Electrónica,911.16
+4328,Botas de Senderismo,Ropa,464.58
+4329,Smartwatch,Electrónica,90.03
+4330,Smartwatch,Ropa,860.98
+4331,Chaqueta,Libros,404.58
+4332,Zapatillas Deportivas,Deportes,667.13
+4333,Chaqueta,Ropa,986.57
+4334,Libro de Historia,Libros,725.66
+4335,Altavoz Inteligente,Ropa,315.7
+4336,Libro de Historia,Hogar,521.4
+4337,Armario,Libros,834.09
+4338,Mesa de Comedor,Deportes,350.89
+4339,Disco Duro Externo,Ropa,141.8
+4340,Gorra,Electrónica,242.7
+4341,Cama,Hogar,394.78
+4342,Altavoz Inteligente,Hogar,598.89
+4343,Pelota de Baloncesto,Hogar,367.21
+4344,Raqueta de Tenis,Hogar,405.98
+4345,Calcetines,Ropa,576.98
+4346,Camiseta,Ropa,490.08
+4347,Balón de Fútbol,Deportes,926.59
+4348,Toalla de Microfibra,Ropa,92.48
+4349,Balón de Fútbol,Electrónica,34.89
+4350,Lámpara,Ropa,360.36
+4351,Libro de Historia,Hogar,147.94
+4352,Bicicleta de Montaña,Ropa,423.39
+4353,Camiseta,Libros,290.14
+4354,Libro de Historia,Deportes,516.95
+4355,Consola de Videojuegos,Libros,17.11
+4356,Auriculares Bluetooth,Ropa,819.1
+4357,Toalla de Microfibra,Ropa,449.78
+4358,Bicicleta de Montaña,Deportes,30.59
+4359,Laptop,Ropa,618.31
+4360,Armario,Libros,16.64
+4361,Mesa de Comedor,Electrónica,373.44
+4362,Novela de Ficción,Libros,333.35
+4363,Toalla de Microfibra,Deportes,340.92
+4364,Alfombra,Hogar,871.73
+4365,Smartwatch,Hogar,563.34
+4366,Thriller,Electrónica,312.62
+4367,Zapatillas Deportivas,Ropa,457.37
+4368,Silla,Hogar,782.04
+4369,Esterilla de Yoga,Hogar,686.51
+4370,Libro de Cocina,Electrónica,269.28
+4371,Chaqueta,Electrónica,670.98
+4372,Mesa de Comedor,Libros,69.22
+4373,Auriculares Bluetooth,Hogar,860.51
+4374,Botas de Senderismo,Electrónica,657.3
+4375,Silla,Ropa,415.73
+4376,Libro de Historia,Deportes,763.4
+4377,Pelota de Baloncesto,Electrónica,17.91
+4378,Consola de Videojuegos,Hogar,547.59
+4379,Bicicleta de Montaña,Deportes,695.43
+4380,Espejo,Ropa,479.31
+4381,Smartwatch,Electrónica,102.77
+4382,Jersey,Ropa,243.36
+4383,Libro de Cocina,Deportes,165.34
+4384,Ciencia Ficción,Libros,587.11
+4385,Cuerda de Saltar,Libros,688.45
+4386,Pelota de Baloncesto,Deportes,68.44
+4387,Misterio,Hogar,165.3
+4388,Vestido,Ropa,901.61
+4389,Cámara Digital,Ropa,958.26
+4390,Bicicleta de Montaña,Libros,675.32
+4391,Pelota de Baloncesto,Libros,69.38
+4392,Thriller,Libros,833.72
+4393,Libro de Historia,Electrónica,54.77
+4394,Lámpara,Ropa,957.85
+4395,Zapatillas Deportivas,Hogar,732.53
+4396,Vajilla,Electrónica,681.82
+4397,Auriculares Bluetooth,Ropa,951.56
+4398,Bufanda,Hogar,629.17
+4399,Cama,Ropa,197.61
+4400,Biografía,Hogar,616.21
+4401,Armario,Electrónica,745.9
+4402,Smartphone,Hogar,480.01
+4403,Zapatillas Deportivas,Ropa,713.28
+4404,Pantalón Vaquero,Libros,788.18
+4405,Chaqueta,Ropa,573.61
+4406,Misterio,Hogar,806.6
+4407,Armario,Hogar,29.82
+4408,Camiseta,Libros,496.23
+4409,Esterilla de Yoga,Electrónica,797.02
+4410,Smartphone,Electrónica,183.1
+4411,Raqueta de Tenis,Ropa,618.07
+4412,Romance,Electrónica,315.44
+4413,Disco Duro Externo,Deportes,312.02
+4414,Tablet,Ropa,720.84
+4415,Libro de Historia,Libros,438.41
+4416,Cámara Digital,Libros,381.05
+4417,Cortinas,Libros,857.54
+4418,Traje de Baño,Electrónica,949.4
+4419,Smartphone,Electrónica,711.31
+4420,Ciencia Ficción,Ropa,175.23
+4421,Romance,Hogar,983.51
+4422,Armario,Libros,222.32
+4423,Alfombra,Electrónica,379.85
+4424,Cámara Digital,Deportes,285.56
+4425,Toalla de Microfibra,Libros,396.18
+4426,Pelota de Baloncesto,Electrónica,960.65
+4427,Laptop,Hogar,172.58
+4428,Traje de Baño,Deportes,379.9
+4429,Laptop,Libros,722.43
+4430,Disco Duro Externo,Electrónica,636.78
+4431,Espejo,Deportes,834.01
+4432,Sofá,Electrónica,424.34
+4433,Esterilla de Yoga,Ropa,63.52
+4434,Toalla de Microfibra,Ropa,614.04
+4435,Mancuernas,Hogar,12.7
+4436,Tablet,Libros,104.59
+4437,Camiseta,Electrónica,761.88
+4438,Bicicleta de Montaña,Deportes,349.11
+4439,Televisor LED,Ropa,810.47
+4440,Espejo,Ropa,309.71
+4441,Esterilla de Yoga,Deportes,288.91
+4442,Zapatillas Deportivas,Libros,923.97
+4443,Balón de Fútbol,Ropa,227.31
+4444,Libro de Cocina,Deportes,956.47
+4445,Chaqueta,Libros,140.78
+4446,Lámpara,Hogar,985.09
+4447,Thriller,Hogar,610.27
+4448,Bufanda,Deportes,218.35
+4449,Sofá,Hogar,167.68
+4450,Camiseta,Electrónica,88.1
+4451,Disco Duro Externo,Hogar,770.97
+4452,Libro de Historia,Ropa,815.82
+4453,Libro de Historia,Electrónica,398.16
+4454,Disco Duro Externo,Electrónica,643.98
+4455,Mancuernas,Electrónica,953.99
+4456,Cámara Digital,Hogar,950.76
+4457,Cortinas,Hogar,750.88
+4458,Bufanda,Electrónica,913.75
+4459,Televisor LED,Ropa,26.26
+4460,Thriller,Deportes,278.45
+4461,Cuerda de Saltar,Libros,444.42
+4462,Sofá,Deportes,538.94
+4463,Biografía,Libros,474.51
+4464,Romance,Deportes,137.88
+4465,Libro de Cocina,Electrónica,744.23
+4466,Romance,Deportes,275.4
+4467,Libro Infantil,Deportes,482.12
+4468,Biografía,Hogar,176.31
+4469,Silla,Ropa,487.2
+4470,Gorra,Hogar,751.75
+4471,Cuerda de Saltar,Deportes,90.04
+4472,Romance,Hogar,66.23
+4473,Pelota de Baloncesto,Ropa,767.89
+4474,Ciencia Ficción,Electrónica,151.31
+4475,Smartwatch,Ropa,859.3
+4476,Poesía,Hogar,849.27
+4477,Bicicleta de Montaña,Libros,117.58
+4478,Armario,Ropa,496.77
+4479,Smartphone,Deportes,60.48
+4480,Guantes de Boxeo,Libros,252.66
+4481,Libro de Cocina,Deportes,606.48
+4482,Disco Duro Externo,Libros,365.1
+4483,Guantes de Boxeo,Electrónica,148.05
+4484,Mancuernas,Libros,846.54
+4485,Laptop,Electrónica,444.06
+4486,Cuerda de Saltar,Ropa,107.66
+4487,Novela de Ficción,Electrónica,236.67
+4488,Traje de Baño,Hogar,799.11
+4489,Camiseta,Ropa,923.05
+4490,Traje de Baño,Deportes,871.14
+4491,Libro Infantil,Electrónica,833.66
+4492,Novela de Ficción,Deportes,69.7
+4493,Televisor LED,Deportes,784.87
+4494,Ciencia Ficción,Hogar,721.08
+4495,Guantes de Boxeo,Libros,462.55
+4496,Jersey,Electrónica,566.2
+4497,Vajilla,Deportes,91.51
+4498,Novela de Ficción,Electrónica,443.76
+4499,Tablet,Hogar,422.98
+4500,Smartphone,Ropa,167.81
+4501,Laptop,Libros,204.97
+4502,Biografía,Deportes,902.74
+4503,Novela de Ficción,Electrónica,456.83
+4504,Armario,Ropa,46.4
+4505,Disco Duro Externo,Hogar,700.64
+4506,Libro de Historia,Ropa,456.34
+4507,Calcetines,Libros,486.57
+4508,Armario,Electrónica,244.81
+4509,Romance,Deportes,846.02
+4510,Thriller,Electrónica,928.42
+4511,Ciencia Ficción,Deportes,101.97
+4512,Espejo,Deportes,371.11
+4513,Romance,Libros,544.47
+4514,Libro de Cocina,Libros,366.04
+4515,Guantes de Boxeo,Ropa,371.02
+4516,Sofá,Electrónica,46.38
+4517,Espejo,Ropa,212.69
+4518,Bufanda,Deportes,838.37
+4519,Smartwatch,Deportes,908.11
+4520,Toalla de Microfibra,Electrónica,157.42
+4521,Cortinas,Deportes,394.65
+4522,Disco Duro Externo,Electrónica,169.64
+4523,Misterio,Deportes,270.27
+4524,Disco Duro Externo,Libros,176.01
+4525,Pantalón Vaquero,Libros,873.51
+4526,Lámpara,Libros,667.3
+4527,Pantalón Vaquero,Libros,594.57
+4528,Lámpara,Ropa,735.18
+4529,Cuerda de Saltar,Hogar,822.17
+4530,Libro Infantil,Deportes,963.64
+4531,Tablet,Libros,696.33
+4532,Toalla de Microfibra,Ropa,564.47
+4533,Misterio,Ropa,842.07
+4534,Espejo,Deportes,760.83
+4535,Ciencia Ficción,Hogar,202.98
+4536,Pelota de Baloncesto,Ropa,672.51
+4537,Consola de Videojuegos,Deportes,398.61
+4538,Novela de Ficción,Ropa,645.12
+4539,Bicicleta de Montaña,Electrónica,16.27
+4540,Auriculares Bluetooth,Deportes,433.91
+4541,Cuerda de Saltar,Libros,983.03
+4542,Tablet,Ropa,473.87
+4543,Misterio,Electrónica,341.77
+4544,Smartwatch,Libros,925.49
+4545,Cortinas,Hogar,465.41
+4546,Esterilla de Yoga,Hogar,596.8
+4547,Espejo,Deportes,258.13
+4548,Mancuernas,Hogar,104.72
+4549,Zapatillas Deportivas,Deportes,96.4
+4550,Consola de Videojuegos,Ropa,151.96
+4551,Calcetines,Ropa,466.94
+4552,Camiseta,Deportes,547.18
+4553,Camiseta,Libros,211.39
+4554,Lámpara,Ropa,170.25
+4555,Espejo,Electrónica,245.68
+4556,Pelota de Baloncesto,Electrónica,859.35
+4557,Novela de Ficción,Hogar,687.77
+4558,Traje de Baño,Hogar,913.41
+4559,Esterilla de Yoga,Deportes,989.34
+4560,Smartwatch,Libros,344.6
+4561,Misterio,Hogar,745.91
+4562,Romance,Hogar,930.34
+4563,Cámara Digital,Electrónica,26.9
+4564,Cama,Deportes,363.34
+4565,Cámara Digital,Libros,735.1
+4566,Traje de Baño,Hogar,288.49
+4567,Sofá,Deportes,268.75
+4568,Chaqueta,Electrónica,731.9
+4569,Sofá,Hogar,687.64
+4570,Laptop,Electrónica,32.7
+4571,Jersey,Hogar,605.19
+4572,Traje de Baño,Ropa,658.48
+4573,Raqueta de Tenis,Deportes,255.45
+4574,Pantalón Vaquero,Ropa,932.32
+4575,Esterilla de Yoga,Electrónica,939.25
+4576,Traje de Baño,Hogar,635.65
+4577,Libro de Historia,Hogar,657.58
+4578,Vestido,Electrónica,757.67
+4579,Tablet,Electrónica,696.47
+4580,Tablet,Hogar,371.03
+4581,Poesía,Deportes,602.61
+4582,Pantalón Vaquero,Libros,376.67
+4583,Jersey,Hogar,893.69
+4584,Laptop,Deportes,608.42
+4585,Balón de Fútbol,Ropa,257.32
+4586,Smartphone,Libros,911.27
+4587,Televisor LED,Electrónica,352.71
+4588,Auriculares Bluetooth,Ropa,891.24
+4589,Novela de Ficción,Electrónica,991.41
+4590,Libro de Cocina,Ropa,828.7
+4591,Altavoz Inteligente,Libros,258.72
+4592,Libro de Cocina,Hogar,437.64
+4593,Consola de Videojuegos,Hogar,465.96
+4594,Sofá,Deportes,678.28
+4595,Laptop,Deportes,864.56
+4596,Vestido,Hogar,965.75
+4597,Guantes de Boxeo,Electrónica,542.87
+4598,Bufanda,Libros,251.76
+4599,Toalla de Microfibra,Libros,890.93
+4600,Cama,Ropa,178.2
+4601,Mesa de Comedor,Ropa,929.99
+4602,Cama,Libros,98.02
+4603,Libro de Cocina,Electrónica,854.47
+4604,Novela de Ficción,Ropa,678.91
+4605,Thriller,Deportes,274.65
+4606,Botas de Senderismo,Hogar,344.29
+4607,Lámpara,Libros,498.24
+4608,Auriculares Bluetooth,Deportes,419.54
+4609,Cuerda de Saltar,Hogar,756.11
+4610,Poesía,Libros,797.4
+4611,Novela de Ficción,Hogar,203.09
+4612,Auriculares Bluetooth,Deportes,993.94
+4613,Cama,Ropa,990.73
+4614,Cuerda de Saltar,Ropa,646.16
+4615,Cortinas,Hogar,551.45
+4616,Chaqueta,Libros,309.09
+4617,Jersey,Libros,29.8
+4618,Auriculares Bluetooth,Electrónica,270.86
+4619,Mancuernas,Ropa,894.98
+4620,Bicicleta de Montaña,Ropa,167.28
+4621,Altavoz Inteligente,Libros,611.75
+4622,Jersey,Hogar,709.46
+4623,Biografía,Ropa,993.28
+4624,Camiseta,Electrónica,323.33
+4625,Chaqueta,Electrónica,163.14
+4626,Alfombra,Ropa,455.44
+4627,Traje de Baño,Libros,948.77
+4628,Mesa de Comedor,Deportes,664.1
+4629,Espejo,Deportes,642.18
+4630,Calcetines,Electrónica,470.79
+4631,Smartphone,Hogar,936.36
+4632,Raqueta de Tenis,Ropa,337.69
+4633,Jersey,Ropa,526.63
+4634,Sofá,Ropa,403.94
+4635,Misterio,Ropa,601.16
+4636,Smartwatch,Deportes,173.94
+4637,Laptop,Libros,86.69
+4638,Silla,Electrónica,198.7
+4639,Pantalón Vaquero,Libros,942.26
+4640,Auriculares Bluetooth,Electrónica,756.85
+4641,Guantes de Boxeo,Libros,117.17
+4642,Televisor LED,Electrónica,303.58
+4643,Altavoz Inteligente,Hogar,452.22
+4644,Silla,Deportes,802.34
+4645,Espejo,Libros,353.34
+4646,Espejo,Libros,581.45
+4647,Auriculares Bluetooth,Libros,988.75
+4648,Mesa de Comedor,Hogar,628.12
+4649,Smartwatch,Hogar,872.77
+4650,Smartphone,Deportes,859.38
+4651,Botas de Senderismo,Ropa,197.2
+4652,Mesa de Comedor,Libros,835.94
+4653,Disco Duro Externo,Ropa,807.9
+4654,Mesa de Comedor,Libros,461.68
+4655,Silla,Libros,864.49
+4656,Bufanda,Deportes,151.93
+4657,Cuerda de Saltar,Deportes,885.75
+4658,Mancuernas,Libros,390.0
+4659,Libro de Cocina,Libros,786.59
+4660,Espejo,Ropa,183.15
+4661,Libro de Cocina,Deportes,158.3
+4662,Cortinas,Libros,439.09
+4663,Tablet,Hogar,691.3
+4664,Chaqueta,Electrónica,23.66
+4665,Libro Infantil,Hogar,463.58
+4666,Libro de Cocina,Ropa,591.07
+4667,Laptop,Deportes,666.51
+4668,Thriller,Ropa,495.62
+4669,Cama,Hogar,864.2
+4670,Smartwatch,Libros,489.2
+4671,Smartphone,Hogar,20.41
+4672,Alfombra,Electrónica,948.92
+4673,Smartwatch,Deportes,888.84
+4674,Vajilla,Libros,698.87
+4675,Balón de Fútbol,Electrónica,167.22
+4676,Balón de Fútbol,Deportes,332.15
+4677,Calcetines,Hogar,69.23
+4678,Ciencia Ficción,Deportes,611.88
+4679,Cortinas,Hogar,152.05
+4680,Cámara Digital,Ropa,55.88
+4681,Auriculares Bluetooth,Deportes,112.71
+4682,Sofá,Libros,384.39
+4683,Vajilla,Ropa,555.9
+4684,Libro de Cocina,Ropa,181.01
+4685,Camiseta,Deportes,317.27
+4686,Espejo,Ropa,404.87
+4687,Gorra,Deportes,607.8
+4688,Libro de Cocina,Deportes,82.93
+4689,Gorra,Deportes,146.21
+4690,Smartphone,Electrónica,605.62
+4691,Gorra,Libros,758.76
+4692,Thriller,Hogar,64.11
+4693,Mesa de Comedor,Ropa,721.73
+4694,Disco Duro Externo,Deportes,555.37
+4695,Libro de Cocina,Electrónica,180.17
+4696,Tablet,Deportes,62.97
+4697,Camiseta,Libros,668.75
+4698,Guantes de Boxeo,Electrónica,165.46
+4699,Smartwatch,Deportes,909.49
+4700,Silla,Deportes,485.32
+4701,Libro de Historia,Libros,76.44
+4702,Calcetines,Hogar,552.78
+4703,Novela de Ficción,Ropa,555.99
+4704,Laptop,Hogar,22.12
+4705,Libro de Cocina,Libros,212.59
+4706,Balón de Fútbol,Ropa,801.27
+4707,Esterilla de Yoga,Ropa,299.05
+4708,Libro de Historia,Electrónica,329.87
+4709,Cama,Deportes,681.07
+4710,Smartphone,Electrónica,633.66
+4711,Ciencia Ficción,Libros,59.64
+4712,Tablet,Hogar,533.67
+4713,Chaqueta,Hogar,193.72
+4714,Balón de Fútbol,Deportes,514.05
+4715,Lámpara,Electrónica,358.35
+4716,Jersey,Hogar,169.45
+4717,Altavoz Inteligente,Electrónica,219.68
+4718,Bufanda,Libros,950.59
+4719,Pantalón Vaquero,Hogar,277.78
+4720,Misterio,Deportes,132.4
+4721,Lámpara,Ropa,90.04
+4722,Smartphone,Deportes,501.79
+4723,Auriculares Bluetooth,Libros,532.02
+4724,Cámara Digital,Libros,996.45
+4725,Calcetines,Electrónica,911.02
+4726,Chaqueta,Libros,761.54
+4727,Calcetines,Electrónica,640.51
+4728,Smartwatch,Libros,996.57
+4729,Tablet,Electrónica,221.9
+4730,Bufanda,Hogar,465.96
+4731,Altavoz Inteligente,Ropa,894.54
+4732,Cortinas,Hogar,82.76
+4733,Gorra,Libros,843.7
+4734,Zapatillas Deportivas,Ropa,257.35
+4735,Romance,Hogar,926.19
+4736,Gorra,Ropa,106.68
+4737,Botas de Senderismo,Deportes,634.66
+4738,Cortinas,Hogar,869.22
+4739,Ciencia Ficción,Electrónica,491.93
+4740,Calcetines,Electrónica,791.06
+4741,Armario,Libros,665.88
+4742,Misterio,Hogar,445.04
+4743,Gorra,Hogar,904.27
+4744,Televisor LED,Ropa,542.53
+4745,Cortinas,Deportes,333.62
+4746,Tablet,Libros,914.35
+4747,Pelota de Baloncesto,Hogar,919.89
+4748,Cámara Digital,Deportes,373.79
+4749,Romance,Electrónica,565.45
+4750,Sofá,Libros,394.38
+4751,Cortinas,Ropa,760.91
+4752,Bicicleta de Montaña,Electrónica,91.95
+4753,Laptop,Electrónica,354.01
+4754,Lámpara,Ropa,621.42
+4755,Guantes de Boxeo,Hogar,905.12
+4756,Toalla de Microfibra,Electrónica,797.8
+4757,Altavoz Inteligente,Deportes,388.93
+4758,Ciencia Ficción,Hogar,450.05
+4759,Raqueta de Tenis,Ropa,106.9
+4760,Balón de Fútbol,Hogar,596.75
+4761,Disco Duro Externo,Ropa,259.48
+4762,Raqueta de Tenis,Libros,473.12
+4763,Toalla de Microfibra,Electrónica,29.06
+4764,Calcetines,Ropa,209.07
+4765,Laptop,Electrónica,261.7
+4766,Espejo,Electrónica,811.41
+4767,Jersey,Ropa,143.75
+4768,Raqueta de Tenis,Ropa,474.47
+4769,Televisor LED,Libros,759.21
+4770,Cuerda de Saltar,Hogar,56.57
+4771,Sofá,Ropa,716.86
+4772,Pantalón Vaquero,Libros,722.61
+4773,Altavoz Inteligente,Ropa,172.13
+4774,Poesía,Deportes,164.79
+4775,Balón de Fútbol,Electrónica,683.16
+4776,Raqueta de Tenis,Electrónica,798.94
+4777,Alfombra,Electrónica,698.28
+4778,Botas de Senderismo,Ropa,740.47
+4779,Cortinas,Ropa,640.81
+4780,Camiseta,Libros,292.93
+4781,Calcetines,Libros,184.74
+4782,Guantes de Boxeo,Hogar,272.4
+4783,Romance,Libros,939.01
+4784,Gorra,Electrónica,717.32
+4785,Tablet,Hogar,976.9
+4786,Alfombra,Electrónica,839.84
+4787,Libro Infantil,Ropa,779.21
+4788,Libro de Cocina,Libros,715.23
+4789,Novela de Ficción,Ropa,69.93
+4790,Mancuernas,Libros,248.77
+4791,Balón de Fútbol,Hogar,821.59
+4792,Thriller,Libros,325.67
+4793,Pelota de Baloncesto,Hogar,509.39
+4794,Pantalón Vaquero,Hogar,987.59
+4795,Altavoz Inteligente,Electrónica,490.58
+4796,Thriller,Ropa,66.33
+4797,Thriller,Electrónica,996.08
+4798,Balón de Fútbol,Ropa,882.34
+4799,Cuerda de Saltar,Libros,95.64
+4800,Vestido,Hogar,776.28
+4801,Botas de Senderismo,Libros,667.64
+4802,Televisor LED,Hogar,416.7
+4803,Bufanda,Electrónica,240.6
+4804,Lámpara,Deportes,874.99
+4805,Smartwatch,Hogar,237.16
+4806,Poesía,Hogar,153.26
+4807,Sofá,Hogar,655.84
+4808,Camiseta,Ropa,118.12
+4809,Misterio,Libros,340.74
+4810,Pelota de Baloncesto,Electrónica,834.76
+4811,Silla,Ropa,384.97
+4812,Silla,Libros,955.42
+4813,Gorra,Libros,57.89
+4814,Libro Infantil,Ropa,755.08
+4815,Ciencia Ficción,Deportes,653.75
+4816,Smartwatch,Libros,653.04
+4817,Libro de Cocina,Electrónica,45.2
+4818,Lámpara,Libros,227.94
+4819,Jersey,Deportes,183.77
+4820,Armario,Libros,655.9
+4821,Cortinas,Deportes,645.83
+4822,Toalla de Microfibra,Electrónica,513.11
+4823,Bufanda,Hogar,91.01
+4824,Balón de Fútbol,Electrónica,773.58
+4825,Toalla de Microfibra,Deportes,988.93
+4826,Raqueta de Tenis,Libros,131.91
+4827,Romance,Hogar,288.58
+4828,Guantes de Boxeo,Hogar,124.97
+4829,Thriller,Hogar,982.87
+4830,Bicicleta de Montaña,Electrónica,459.08
+4831,Bicicleta de Montaña,Deportes,328.81
+4832,Gorra,Electrónica,683.09
+4833,Espejo,Ropa,661.37
+4834,Silla,Electrónica,141.18
+4835,Gorra,Hogar,366.03
+4836,Poesía,Hogar,77.51
+4837,Romance,Hogar,383.43
+4838,Toalla de Microfibra,Libros,106.9
+4839,Vajilla,Libros,537.86
+4840,Laptop,Hogar,426.46
+4841,Toalla de Microfibra,Ropa,18.35
+4842,Pelota de Baloncesto,Hogar,777.66
+4843,Cámara Digital,Libros,367.31
+4844,Smartwatch,Ropa,266.8
+4845,Camiseta,Deportes,707.68
+4846,Tablet,Ropa,390.09
+4847,Bufanda,Deportes,703.47
+4848,Poesía,Deportes,282.11
+4849,Pelota de Baloncesto,Libros,352.84
+4850,Bufanda,Deportes,18.45
+4851,Libro Infantil,Libros,508.04
+4852,Cámara Digital,Ropa,948.26
+4853,Jersey,Ropa,138.14
+4854,Thriller,Deportes,864.71
+4855,Silla,Deportes,800.21
+4856,Traje de Baño,Ropa,258.75
+4857,Cámara Digital,Ropa,135.01
+4858,Thriller,Libros,37.01
+4859,Altavoz Inteligente,Hogar,425.01
+4860,Cortinas,Deportes,626.01
+4861,Laptop,Deportes,690.36
+4862,Balón de Fútbol,Deportes,256.26
+4863,Vajilla,Libros,226.78
+4864,Auriculares Bluetooth,Libros,657.92
+4865,Smartphone,Libros,300.8
+4866,Sofá,Hogar,62.86
+4867,Televisor LED,Hogar,536.11
+4868,Raqueta de Tenis,Libros,340.68
+4869,Traje de Baño,Ropa,863.05
+4870,Jersey,Libros,728.21
+4871,Bicicleta de Montaña,Electrónica,718.99
+4872,Vajilla,Hogar,772.92
+4873,Zapatillas Deportivas,Hogar,149.32
+4874,Alfombra,Electrónica,366.15
+4875,Cuerda de Saltar,Hogar,747.36
+4876,Pelota de Baloncesto,Electrónica,875.92
+4877,Ciencia Ficción,Deportes,457.5
+4878,Novela de Ficción,Libros,784.53
+4879,Lámpara,Deportes,656.44
+4880,Libro de Cocina,Libros,665.33
+4881,Mancuernas,Deportes,109.8
+4882,Thriller,Libros,824.31
+4883,Poesía,Electrónica,885.4
+4884,Laptop,Hogar,291.63
+4885,Raqueta de Tenis,Libros,361.58
+4886,Romance,Hogar,789.16
+4887,Botas de Senderismo,Hogar,780.03
+4888,Botas de Senderismo,Libros,719.42
+4889,Raqueta de Tenis,Libros,347.3
+4890,Silla,Electrónica,176.63
+4891,Laptop,Ropa,688.26
+4892,Disco Duro Externo,Libros,958.08
+4893,Smartphone,Ropa,931.05
+4894,Smartphone,Electrónica,150.65
+4895,Silla,Hogar,794.77
+4896,Traje de Baño,Electrónica,852.08
+4897,Poesía,Ropa,285.61
+4898,Ciencia Ficción,Ropa,623.7
+4899,Romance,Electrónica,897.46
+4900,Armario,Deportes,852.85
+4901,Altavoz Inteligente,Ropa,199.8
+4902,Consola de Videojuegos,Ropa,779.83
+4903,Armario,Electrónica,554.64
+4904,Cortinas,Libros,284.93
+4905,Calcetines,Hogar,609.71
+4906,Mancuernas,Deportes,957.49
+4907,Jersey,Electrónica,572.56
+4908,Thriller,Libros,872.1
+4909,Mancuernas,Hogar,152.18
+4910,Biografía,Libros,261.58
+4911,Toalla de Microfibra,Hogar,696.13
+4912,Cámara Digital,Electrónica,551.56
+4913,Raqueta de Tenis,Ropa,200.3
+4914,Smartphone,Deportes,248.48
+4915,Esterilla de Yoga,Electrónica,376.9
+4916,Auriculares Bluetooth,Hogar,545.33
+4917,Armario,Electrónica,381.14
+4918,Vestido,Ropa,125.67
+4919,Pantalón Vaquero,Deportes,313.24
+4920,Lámpara,Deportes,964.7
+4921,Silla,Electrónica,357.89
+4922,Pelota de Baloncesto,Libros,468.64
+4923,Balón de Fútbol,Deportes,255.18
+4924,Bicicleta de Montaña,Libros,201.1
+4925,Silla,Electrónica,990.2
+4926,Poesía,Libros,558.1
+4927,Toalla de Microfibra,Libros,610.01
+4928,Calcetines,Electrónica,628.42
+4929,Libro Infantil,Electrónica,628.21
+4930,Calcetines,Hogar,274.42
+4931,Balón de Fútbol,Deportes,652.64
+4932,Armario,Electrónica,869.76
+4933,Biografía,Deportes,167.89
+4934,Ciencia Ficción,Hogar,407.95
+4935,Misterio,Electrónica,254.3
+4936,Cámara Digital,Libros,656.59
+4937,Cuerda de Saltar,Libros,720.09
+4938,Consola de Videojuegos,Electrónica,815.2
+4939,Chaqueta,Libros,625.85
+4940,Silla,Libros,470.07
+4941,Chaqueta,Libros,590.38
+4942,Cortinas,Hogar,115.83
+4943,Alfombra,Electrónica,341.19
+4944,Tablet,Ropa,821.96
+4945,Bicicleta de Montaña,Electrónica,895.96
+4946,Silla,Ropa,412.15
+4947,Pantalón Vaquero,Ropa,226.44
+4948,Guantes de Boxeo,Electrónica,503.81
+4949,Cortinas,Electrónica,419.49
+4950,Ciencia Ficción,Deportes,41.25
+4951,Cama,Ropa,744.43
+4952,Smartwatch,Deportes,257.72
+4953,Bicicleta de Montaña,Deportes,772.72
+4954,Smartphone,Ropa,994.57
+4955,Misterio,Deportes,33.14
+4956,Auriculares Bluetooth,Electrónica,287.69
+4957,Gorra,Libros,246.47
+4958,Traje de Baño,Hogar,431.74
+4959,Vajilla,Deportes,936.42
+4960,Zapatillas Deportivas,Electrónica,565.59
+4961,Raqueta de Tenis,Hogar,367.8
+4962,Chaqueta,Libros,19.6
+4963,Smartphone,Libros,91.17
+4964,Vestido,Electrónica,204.9
+4965,Mancuernas,Ropa,216.59
+4966,Guantes de Boxeo,Ropa,187.51
+4967,Auriculares Bluetooth,Ropa,79.0
+4968,Auriculares Bluetooth,Hogar,100.97
+4969,Misterio,Libros,661.65
+4970,Cortinas,Electrónica,621.39
+4971,Romance,Libros,668.53
+4972,Silla,Ropa,410.24
+4973,Chaqueta,Deportes,462.81
+4974,Toalla de Microfibra,Deportes,179.83
+4975,Pelota de Baloncesto,Deportes,117.12
+4976,Smartphone,Libros,642.1
+4977,Vajilla,Deportes,821.41
+4978,Cuerda de Saltar,Libros,474.61
+4979,Cuerda de Saltar,Electrónica,554.53
+4980,Misterio,Hogar,405.49
+4981,Gorra,Hogar,381.19
+4982,Cámara Digital,Electrónica,917.97
+4983,Bicicleta de Montaña,Electrónica,436.16
+4984,Raqueta de Tenis,Electrónica,634.91
+4985,Esterilla de Yoga,Hogar,825.52
+4986,Mesa de Comedor,Deportes,619.71
+4987,Mesa de Comedor,Deportes,963.81
+4988,Sofá,Hogar,862.43
+4989,Traje de Baño,Electrónica,553.13
+4990,Consola de Videojuegos,Electrónica,952.7
+4991,Botas de Senderismo,Electrónica,137.03
+4992,Bufanda,Hogar,783.99
+4993,Thriller,Hogar,951.95
+4994,Balón de Fútbol,Electrónica,803.77
+4995,Esterilla de Yoga,Ropa,391.94
+4996,Cortinas,Electrónica,837.79
+4997,Smartwatch,Deportes,225.81
+4998,Pelota de Baloncesto,Libros,858.73
+4999,Botas de Senderismo,Hogar,285.24
+5000,Silla,Ropa,729.96
